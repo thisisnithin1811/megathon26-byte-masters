@@ -1,0 +1,165 @@
+{
+  "_doc": "Retrofit catalogue. Effects are computed per home by the savings engine; this file says HOW and FROM WHAT EVIDENCE. Built by training/build_reference_data.py. 'install_order' encodes interaction sequencing (fabric -> controls -> heating system -> generation).",
+  "retrofits": [
+    {
+      "id": "loft_insulation",
+      "name": "Roof or loft insulation (to 270 mm)",
+      "install_order": 1,
+      "impact": {
+        "quantity": "space_heating_demand",
+        "method": "epc_counterfactual",
+        "change": {
+          "loft_mm": 270
+        },
+        "calibration_k": 0.862
+      },
+      "target_state": {
+        "loft_mm": 270
+      },
+      "indicative_cost_gbp": {
+        "low": 190.0,
+        "high": 440.0
+      },
+      "cost_source": "EPC recommendations 2021-2026 'indicative_cost' (count-weighted median low/high over all recommendation rows)",
+      "impact_source": "Home-specific: EPC heating-demand model (1.22M homes) with loft 270 mm vs today, scaled by k=0.86 so the average matches the METERED NEED before/after effect (4.8% of annual gas, 95% CI 3.6-5.8%, n=3040)",
+      "status": "implemented"
+    },
+    {
+      "id": "cavity_wall_insulation",
+      "name": "Cavity wall insulation",
+      "install_order": 1,
+      "impact": {
+        "quantity": "space_heating_demand",
+        "method": "epc_counterfactual",
+        "change": {
+          "wall_type": "cavity_filled"
+        },
+        "calibration_k": 0.787
+      },
+      "target_state": {
+        "wall_type": "cavity_filled"
+      },
+      "indicative_cost_gbp": {
+        "low": 550.0,
+        "high": 1500.0
+      },
+      "cost_source": "EPC recommendations 2021-2026 'indicative_cost' (count-weighted median low/high over all recommendation rows)",
+      "impact_source": "Home-specific: EPC heating-demand model, filled vs unfilled cavity, scaled by k=0.79 to the METERED NEED effect (12.4% of annual gas, 95% CI 11.2-13.5%, n=2010)",
+      "status": "implemented"
+    },
+    {
+      "id": "solid_wall_insulation",
+      "name": "Solid wall insulation (internal or external)",
+      "install_order": 1,
+      "impact": {
+        "quantity": "space_heating_demand",
+        "method": "epc_counterfactual",
+        "change": {
+          "wall_type": "solid_insulated"
+        },
+        "calibration_k": 0.824
+      },
+      "target_state": {
+        "wall_type": "solid_insulated"
+      },
+      "indicative_cost_gbp": {
+        "low": 4470.0,
+        "high": 13590.0
+      },
+      "cost_source": "EPC recommendations 2021-2026 'indicative_cost' (count-weighted median low/high over all recommendation rows)",
+      "impact_source": "Home-specific: EPC heating-demand model, insulated vs uninsulated solid wall, scaled by k=0.82 (mean of the loft and cavity metered calibrations; no metered evidence for this measure in NEED)",
+      "status": "implemented"
+    },
+    {
+      "id": "double_glazing",
+      "name": "Double glazing",
+      "install_order": 2,
+      "impact": {
+        "quantity": "space_heating_demand",
+        "method": "epc_counterfactual",
+        "change": {
+          "glazing_type": "double",
+          "glazed_proportion_pct": 100
+        },
+        "calibration_k": 0.824
+      },
+      "target_state": {
+        "glazing_type": "double",
+        "glazed_proportion_pct": 100
+      },
+      "indicative_cost_gbp": {
+        "low": 2740.0,
+        "high": 4980.0
+      },
+      "cost_source": "EPC recommendations 2021-2026 'indicative_cost' (count-weighted median low/high over all recommendation rows)",
+      "impact_source": "Home-specific: EPC heating-demand model, full double glazing vs today, scaled by k=0.82 (mean metered calibration; no metered evidence for glazing in NEED)",
+      "status": "implemented"
+    },
+    {
+      "id": "smart_thermostat",
+      "name": "Heating controls upgrade (smart thermostat, room thermostat and TRVs)",
+      "install_order": 3,
+      "impact": {
+        "quantity": "space_heating_demand",
+        "method": "epc_counterfactual",
+        "change": {
+          "smart_controls": "smart_thermostat"
+        },
+        "calibration_k": 0.824
+      },
+      "target_state": {
+        "smart_controls": "smart_thermostat"
+      },
+      "indicative_cost_gbp": {
+        "low": 330.0,
+        "high": 430.0
+      },
+      "cost_source": "EPC recommendations 2021-2026 'indicative_cost' (count-weighted median low/high over all recommendation rows)",
+      "impact_source": "Home-specific: EPC heating-demand model, today's controls vs full standard controls (programmer, room thermostat and TRVs; RdSAP's level for a smart thermostat), scaled by k=0.82. The EPC top level 'time and temperature zone control' is NOT used as the target: it occurs mostly in new builds, so its learned effect is confounded. Extra savings from smart features (learning, occupancy) are not measurable in our data.",
+      "status": "implemented"
+    },
+    {
+      "id": "heat_pump",
+      "name": "Air source heat pump",
+      "install_order": 4,
+      "impact": {
+        "quantity": "heating_fuel_switch",
+        "boiler_efficiency": 0.84,
+        "scop": 2.8
+      },
+      "target_state": {
+        "heating_system": "heat_pump",
+        "heating_fuel": "electricity"
+      },
+      "indicative_cost_gbp": {
+        "median": 13041
+      },
+      "cost_source": "Median installed cost of an air source heat pump under the Boiler Upgrade Scheme, before grant (Nesta analysis of DESNZ BUS statistics, 'Four years of the Boiler Upgrade Scheme in four charts'). Not from our datasets.",
+      "impact_source": "Per-fuel physics: heat delivered = gas x 0.84 (typical fossil heating efficiency quoted by the Heat Pump Association from the DESNZ Electrification of Heat demonstration); added electricity = heat / 2.80 (median air-source heat pump SPF, H4 boundary, Electrification of Heat interim data, Energy Systems Catapult). Not measured in our datasets.",
+      "status": "implemented"
+    },
+    {
+      "id": "solar_pv",
+      "name": "Solar panels (PV)",
+      "install_order": 5,
+      "impact": {
+        "quantity": "grid_electricity_imports",
+        "reduction_frac": 0.1249,
+        "range": [
+          0.0848,
+          0.1627
+        ]
+      },
+      "target_state": {
+        "solar_pv_kwp": 4.0
+      },
+      "indicative_cost_gbp": {
+        "low": 4100.0,
+        "high": 6100.0
+      },
+      "cost_source": "EPC recommendations 2021-2026 'indicative_cost' (count-weighted median low/high over all recommendation rows) (EPC recommendation is typically a 2.5 kWp system)",
+      "impact_source": "METERED: NEED before/after effect of PV installs on annual grid electricity (12.5% of annual grid electricity, 95% CI 8.5-16.3%, n=280). System size is not recorded in NEED; the 4 kWp target is used only for the score and rating.",
+      "status": "implemented"
+    }
+  ]
+}

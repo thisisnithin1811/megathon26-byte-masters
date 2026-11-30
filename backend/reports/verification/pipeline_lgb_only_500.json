@@ -1,0 +1,12 @@
+{
+  "config": "lgb_only",
+  "lightgbm_backend": "lightgbm",
+  "stack_active": false,
+  "n": 500,
+  "latency_s": {
+    "p50": 0.2598483489998671,
+    "p95": 0.40363590499994184,
+    "max": 0.4990560259998347
+  },
+  "api_vs_batch_sap_max_abs_diff": 10.2452539923136
+}

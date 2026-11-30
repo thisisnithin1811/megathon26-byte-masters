@@ -1,0 +1,1196 @@
+{
+  "$defs": {
+    "BaselineEnergy": {
+      "properties": {
+        "electricity_kwh_yr": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Electricity Kwh Yr"
+        },
+        "gas_kwh_yr": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Gas Kwh Yr"
+        },
+        "purchased_kwh_yr": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Grid electricity imported + gas",
+          "title": "Purchased Kwh Yr"
+        },
+        "demand_kwh_yr": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Purchased + PV self-consumption",
+          "title": "Demand Kwh Yr"
+        },
+        "intensity_kwh_m2": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Intensity Kwh M2"
+        },
+        "source": {
+          "default": "metered",
+          "description": "metered = annualised meter data; modelled = NEED model typical use",
+          "enum": [
+            "metered",
+            "modelled",
+            "unavailable"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "modelled_range_10_90": {
+          "anyOf": [
+            {
+              "additionalProperties": {
+                "items": {
+                  "type": "number"
+                },
+                "type": "array"
+              },
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "10-90% range when the baseline is modelled",
+          "title": "Modelled Range 10 90"
+        },
+        "space_heating_kwh_yr": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Space-heating part of the heating fuel",
+          "title": "Space Heating Kwh Yr"
+        },
+        "gas_space_heating_kwh_yr": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Gas Space Heating Kwh Yr"
+        },
+        "gas_space_heating_method": {
+          "title": "Gas Space Heating Method",
+          "type": "string"
+        }
+      },
+      "required": [
+        "electricity_kwh_yr",
+        "gas_kwh_yr",
+        "intensity_kwh_m2",
+        "gas_space_heating_kwh_yr",
+        "gas_space_heating_method"
+      ],
+      "title": "BaselineEnergy",
+      "type": "object"
+    },
+    "Carbon": {
+      "properties": {
+        "available": {
+          "title": "Available",
+          "type": "boolean"
+        },
+        "factors": {
+          "items": {
+            "$ref": "#/$defs/CarbonFactor"
+          },
+          "title": "Factors",
+          "type": "array"
+        },
+        "per_fuel": {
+          "items": {
+            "$ref": "#/$defs/CarbonPerFuel"
+          },
+          "title": "Per Fuel",
+          "type": "array"
+        },
+        "total_kg_co2e_yr": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Total Kg Co2E Yr"
+        },
+        "total_t_co2e_yr": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Total T Co2E Yr"
+        },
+        "formula": {
+          "title": "Formula",
+          "type": "string"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        }
+      },
+      "required": [
+        "available",
+        "factors",
+        "per_fuel",
+        "total_kg_co2e_yr",
+        "total_t_co2e_yr",
+        "formula",
+        "label"
+      ],
+      "title": "Carbon",
+      "type": "object"
+    },
+    "CarbonFactor": {
+      "properties": {
+        "fuel": {
+          "title": "Fuel",
+          "type": "string"
+        },
+        "kg_co2e_per_kwh": {
+          "title": "Kg Co2E Per Kwh",
+          "type": "number"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "fuel",
+        "kg_co2e_per_kwh",
+        "source",
+        "status"
+      ],
+      "title": "CarbonFactor",
+      "type": "object"
+    },
+    "CarbonPerFuel": {
+      "properties": {
+        "fuel": {
+          "title": "Fuel",
+          "type": "string"
+        },
+        "delta_kwh": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Delta Kwh"
+        },
+        "delta_kg_co2e": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Delta Kg Co2E"
+        }
+      },
+      "required": [
+        "fuel",
+        "delta_kwh",
+        "delta_kg_co2e"
+      ],
+      "title": "CarbonPerFuel",
+      "type": "object"
+    },
+    "CustomerMemory": {
+      "properties": {
+        "customer_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Customer Id"
+        },
+        "rejected_retrofits": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Rejected Retrofits",
+          "type": "array"
+        },
+        "notes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Notes",
+          "type": "array"
+        },
+        "effect": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Effect",
+          "type": "array"
+        }
+      },
+      "required": [
+        "customer_id",
+        "rejected_retrofits",
+        "notes",
+        "effect"
+      ],
+      "title": "CustomerMemory",
+      "type": "object"
+    },
+    "DataQuality": {
+      "properties": {
+        "months_available": {
+          "title": "Months Available",
+          "type": "integer"
+        },
+        "months_missing": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Months Missing",
+          "type": "array"
+        },
+        "annualisation": {
+          "title": "Annualisation",
+          "type": "string"
+        },
+        "imputed_fields": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Imputed Fields",
+          "type": "array"
+        },
+        "warnings": {
+          "description": "Data problems (missing months, zero readings)",
+          "items": {
+            "type": "string"
+          },
+          "title": "Warnings",
+          "type": "array"
+        },
+        "scenario_notes": {
+          "description": "What-if items that could not be applied, and why",
+          "items": {
+            "type": "string"
+          },
+          "title": "Scenario Notes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "months_available",
+        "months_missing",
+        "annualisation",
+        "imputed_fields",
+        "warnings"
+      ],
+      "title": "DataQuality",
+      "type": "object"
+    },
+    "Excluded": {
+      "properties": {
+        "retrofit_id": {
+          "title": "Retrofit Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "retrofit_id",
+        "name",
+        "reason"
+      ],
+      "title": "Excluded",
+      "type": "object"
+    },
+    "Explanation": {
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "generator": {
+          "enum": [
+            "template",
+            "llm"
+          ],
+          "title": "Generator",
+          "type": "string"
+        },
+        "question": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Question"
+        },
+        "grounding": {
+          "$ref": "#/$defs/Grounding"
+        },
+        "model": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model"
+        },
+        "attempts": {
+          "description": "LLM attempts and their grounding checks",
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Attempts",
+          "type": "array"
+        }
+      },
+      "required": [
+        "text",
+        "generator",
+        "question",
+        "grounding"
+      ],
+      "title": "Explanation",
+      "type": "object"
+    },
+    "FuelKwh": {
+      "properties": {
+        "electricity_kwh": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Electricity Kwh"
+        },
+        "gas_kwh": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Gas Kwh"
+        },
+        "total_kwh": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Total Kwh"
+        }
+      },
+      "title": "FuelKwh",
+      "type": "object"
+    },
+    "GreenHomeScore": {
+      "properties": {
+        "score": {
+          "title": "Score",
+          "type": "integer"
+        },
+        "score_unrounded": {
+          "title": "Score Unrounded",
+          "type": "number"
+        },
+        "classification": {
+          "enum": [
+            "Highly efficient",
+            "Good",
+            "Moderate",
+            "Poor",
+            "Very poor"
+          ],
+          "title": "Classification",
+          "type": "string"
+        },
+        "score_range": {
+          "additionalProperties": {
+            "type": "integer"
+          },
+          "description": "low/high when inputs were imputed",
+          "title": "Score Range",
+          "type": "object"
+        },
+        "components": {
+          "items": {
+            "$ref": "#/$defs/ScoreComponent"
+          },
+          "title": "Components",
+          "type": "array"
+        }
+      },
+      "required": [
+        "score",
+        "score_unrounded",
+        "classification",
+        "score_range",
+        "components"
+      ],
+      "title": "GreenHomeScore",
+      "type": "object"
+    },
+    "Grounding": {
+      "properties": {
+        "numbers_found": {
+          "title": "Numbers Found",
+          "type": "integer"
+        },
+        "numbers_verified": {
+          "title": "Numbers Verified",
+          "type": "integer"
+        },
+        "grounded_pct": {
+          "title": "Grounded Pct",
+          "type": "number"
+        },
+        "unsupported": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Unsupported",
+          "type": "array"
+        }
+      },
+      "required": [
+        "numbers_found",
+        "numbers_verified",
+        "grounded_pct",
+        "unsupported"
+      ],
+      "title": "Grounding",
+      "type": "object"
+    },
+    "ImprovementPotential": {
+      "properties": {
+        "available": {
+          "title": "Available",
+          "type": "boolean"
+        },
+        "pct": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Pct"
+        },
+        "reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Reason"
+        }
+      },
+      "required": [
+        "available",
+        "pct",
+        "reason"
+      ],
+      "title": "ImprovementPotential",
+      "type": "object"
+    },
+    "Issue": {
+      "properties": {
+        "code": {
+          "title": "Code",
+          "type": "string"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "text"
+      ],
+      "title": "Issue",
+      "type": "object"
+    },
+    "Meta": {
+      "properties": {
+        "report_id": {
+          "title": "Report Id",
+          "type": "string"
+        },
+        "property_id": {
+          "title": "Property Id",
+          "type": "string"
+        },
+        "generated_at": {
+          "title": "Generated At",
+          "type": "string"
+        },
+        "data_as_of": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Data As Of"
+        },
+        "data_label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Data Label"
+        },
+        "methods": {
+          "additionalProperties": {
+            "enum": [
+              "implemented",
+              "placeholder",
+              "pending_evidence",
+              "not_built"
+            ],
+            "type": "string"
+          },
+          "title": "Methods",
+          "type": "object"
+        },
+        "disclaimer": {
+          "title": "Disclaimer",
+          "type": "string"
+        }
+      },
+      "required": [
+        "report_id",
+        "property_id",
+        "generated_at",
+        "data_as_of",
+        "data_label",
+        "methods",
+        "disclaimer"
+      ],
+      "title": "Meta",
+      "type": "object"
+    },
+    "Package": {
+      "properties": {
+        "retrofits": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Retrofits",
+          "type": "array"
+        },
+        "after_energy": {
+          "$ref": "#/$defs/FuelKwh"
+        },
+        "savings": {
+          "$ref": "#/$defs/FuelKwh",
+          "description": "Package vs baseline, with interactions; negative = increase"
+        },
+        "sum_of_individual_kwh": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Sum Of Individual Kwh"
+        },
+        "interaction_adjustment_kwh": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Interaction Adjustment Kwh"
+        },
+        "steps": {
+          "description": "Per-step effect used in the sequential simulation",
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Steps",
+          "type": "array"
+        },
+        "label": {
+          "default": "Estimate, not a guarantee",
+          "title": "Label",
+          "type": "string"
+        }
+      },
+      "required": [
+        "retrofits",
+        "after_energy",
+        "savings",
+        "sum_of_individual_kwh",
+        "interaction_adjustment_kwh"
+      ],
+      "title": "Package",
+      "type": "object"
+    },
+    "PoorPerformance": {
+      "properties": {
+        "is_poor": {
+          "title": "Is Poor",
+          "type": "boolean"
+        },
+        "key_issues": {
+          "items": {
+            "$ref": "#/$defs/Issue"
+          },
+          "title": "Key Issues",
+          "type": "array"
+        }
+      },
+      "required": [
+        "is_poor",
+        "key_issues"
+      ],
+      "title": "PoorPerformance",
+      "type": "object"
+    },
+    "PropertyValue": {
+      "properties": {
+        "available": {
+          "title": "Available",
+          "type": "boolean"
+        },
+        "baseline_gbp": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Baseline Gbp"
+        },
+        "baseline_source": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Baseline Source"
+        },
+        "rating_before": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rating Before"
+        },
+        "rating_after": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Rating After"
+        },
+        "sap_before": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sap Before"
+        },
+        "sap_after": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sap After"
+        },
+        "uplift_pct": {
+          "anyOf": [
+            {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Uplift Pct"
+        },
+        "value_range_gbp": {
+          "anyOf": [
+            {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Value Range Gbp"
+        },
+        "method_status": {
+          "enum": [
+            "implemented",
+            "placeholder",
+            "pending_evidence",
+            "not_built"
+          ],
+          "title": "Method Status",
+          "type": "string"
+        },
+        "caveat": {
+          "title": "Caveat",
+          "type": "string"
+        }
+      },
+      "required": [
+        "available",
+        "baseline_gbp",
+        "baseline_source",
+        "rating_before",
+        "rating_after",
+        "uplift_pct",
+        "value_range_gbp",
+        "method_status",
+        "caveat"
+      ],
+      "title": "PropertyValue",
+      "type": "object"
+    },
+    "Recommendation": {
+      "properties": {
+        "rank": {
+          "title": "Rank",
+          "type": "integer"
+        },
+        "retrofit_id": {
+          "title": "Retrofit Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "suitability": {
+          "enum": [
+            "High",
+            "Medium",
+            "Low"
+          ],
+          "title": "Suitability",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "order_rationale": {
+          "title": "Order Rationale",
+          "type": "string"
+        },
+        "individual_saving": {
+          "$ref": "#/$defs/FuelKwh",
+          "description": "This retrofit alone vs baseline; negative = increase"
+        },
+        "indicative_cost_gbp": {
+          "anyOf": [
+            {
+              "additionalProperties": {
+                "type": "number"
+              },
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Indicative Cost Gbp"
+        },
+        "cost_source": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cost Source"
+        },
+        "model_probability": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Share of similar EPC homes for which this measure was recommended",
+          "title": "Model Probability"
+        },
+        "impact_source": {
+          "title": "Impact Source",
+          "type": "string"
+        },
+        "method_status": {
+          "enum": [
+            "implemented",
+            "placeholder",
+            "pending_evidence",
+            "not_built"
+          ],
+          "title": "Method Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "rank",
+        "retrofit_id",
+        "name",
+        "suitability",
+        "reason",
+        "order_rationale",
+        "individual_saving",
+        "indicative_cost_gbp",
+        "impact_source",
+        "method_status"
+      ],
+      "title": "Recommendation",
+      "type": "object"
+    },
+    "ScoreAfter": {
+      "properties": {
+        "score": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Score"
+        },
+        "classification": {
+          "anyOf": [
+            {
+              "enum": [
+                "Highly efficient",
+                "Good",
+                "Moderate",
+                "Poor",
+                "Very poor"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Classification"
+        },
+        "sap_after": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sap After"
+        },
+        "method_status": {
+          "enum": [
+            "implemented",
+            "placeholder",
+            "pending_evidence",
+            "not_built"
+          ],
+          "title": "Method Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "score",
+        "classification",
+        "method_status"
+      ],
+      "title": "ScoreAfter",
+      "type": "object"
+    },
+    "ScoreComponent": {
+      "properties": {
+        "key": {
+          "title": "Key",
+          "type": "string"
+        },
+        "label": {
+          "title": "Label",
+          "type": "string"
+        },
+        "weight": {
+          "title": "Weight",
+          "type": "number"
+        },
+        "sub_score": {
+          "title": "Sub Score",
+          "type": "number"
+        },
+        "contribution": {
+          "description": "weight x sub_score, in score points",
+          "title": "Contribution",
+          "type": "number"
+        },
+        "points_lost": {
+          "description": "weight x (100 - sub_score)",
+          "title": "Points Lost",
+          "type": "number"
+        },
+        "input_summary": {
+          "title": "Input Summary",
+          "type": "string"
+        },
+        "imputed": {
+          "title": "Imputed",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "key",
+        "label",
+        "weight",
+        "sub_score",
+        "contribution",
+        "points_lost",
+        "input_summary",
+        "imputed"
+      ],
+      "title": "ScoreComponent",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "meta": {
+      "$ref": "#/$defs/Meta"
+    },
+    "property_summary": {
+      "additionalProperties": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "title": "Property Summary",
+      "type": "object"
+    },
+    "data_quality": {
+      "$ref": "#/$defs/DataQuality"
+    },
+    "baseline_energy": {
+      "$ref": "#/$defs/BaselineEnergy"
+    },
+    "green_home_score": {
+      "$ref": "#/$defs/GreenHomeScore"
+    },
+    "poor_performance": {
+      "$ref": "#/$defs/PoorPerformance"
+    },
+    "improvement_potential": {
+      "$ref": "#/$defs/ImprovementPotential"
+    },
+    "recommendations": {
+      "items": {
+        "$ref": "#/$defs/Recommendation"
+      },
+      "title": "Recommendations",
+      "type": "array"
+    },
+    "excluded_retrofits": {
+      "items": {
+        "$ref": "#/$defs/Excluded"
+      },
+      "title": "Excluded Retrofits",
+      "type": "array"
+    },
+    "package": {
+      "$ref": "#/$defs/Package"
+    },
+    "carbon": {
+      "$ref": "#/$defs/Carbon"
+    },
+    "score_after": {
+      "$ref": "#/$defs/ScoreAfter"
+    },
+    "property_value": {
+      "$ref": "#/$defs/PropertyValue"
+    },
+    "explanation": {
+      "$ref": "#/$defs/Explanation"
+    },
+    "customer_memory": {
+      "$ref": "#/$defs/CustomerMemory"
+    }
+  },
+  "required": [
+    "meta",
+    "property_summary",
+    "data_quality",
+    "baseline_energy",
+    "green_home_score",
+    "poor_performance",
+    "improvement_potential",
+    "recommendations",
+    "excluded_retrofits",
+    "package",
+    "carbon",
+    "score_after",
+    "property_value",
+    "explanation",
+    "customer_memory"
+  ],
+  "title": "PropertyReport",
+  "type": "object"
+}

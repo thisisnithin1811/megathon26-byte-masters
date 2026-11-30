@@ -1,0 +1,2146 @@
+{
+  "_doc": "Median share of (space heating + hot water) cost that is space heating, from EPC heating_cost_current and hot_water_cost_current (same fuel and price, so the cost share equals the energy share). Train split only. Used when monthly meter data cannot separate space heating.",
+  "overall": {
+    "electricity": 0.659,
+    "gas": 0.826,
+    "other": 0.749
+  },
+  "groups": [
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 1,
+      "fa_band": 1,
+      "share": 0.818,
+      "n": 108
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 1,
+      "fa_band": 2,
+      "share": 0.83,
+      "n": 210
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 1,
+      "fa_band": 3,
+      "share": 0.856,
+      "n": 43
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 2,
+      "fa_band": 1,
+      "share": 0.723,
+      "n": 977
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 2,
+      "fa_band": 2,
+      "share": 0.781,
+      "n": 1925
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 2,
+      "fa_band": 3,
+      "share": 0.841,
+      "n": 269
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 2,
+      "fa_band": 4,
+      "share": 0.848,
+      "n": 53
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 2,
+      "fa_band": 5,
+      "share": 0.882,
+      "n": 38
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 3,
+      "fa_band": 1,
+      "share": 0.745,
+      "n": 547
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 3,
+      "fa_band": 2,
+      "share": 0.793,
+      "n": 1067
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 3,
+      "fa_band": 3,
+      "share": 0.833,
+      "n": 154
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 3,
+      "fa_band": 4,
+      "share": 0.838,
+      "n": 35
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 4,
+      "fa_band": 1,
+      "share": 0.677,
+      "n": 281
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 4,
+      "fa_band": 2,
+      "share": 0.612,
+      "n": 671
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 4,
+      "fa_band": 3,
+      "share": 0.664,
+      "n": 293
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 4,
+      "fa_band": 4,
+      "share": 0.726,
+      "n": 145
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "bungalow",
+      "age_band": 4,
+      "fa_band": 5,
+      "share": 0.824,
+      "n": 92
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 1,
+      "fa_band": 1,
+      "share": 0.839,
+      "n": 42
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 1,
+      "fa_band": 2,
+      "share": 0.855,
+      "n": 399
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 1,
+      "fa_band": 3,
+      "share": 0.861,
+      "n": 455
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 1,
+      "fa_band": 4,
+      "share": 0.868,
+      "n": 268
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 1,
+      "fa_band": 5,
+      "share": 0.913,
+      "n": 340
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 2,
+      "fa_band": 2,
+      "share": 0.828,
+      "n": 184
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 2,
+      "fa_band": 3,
+      "share": 0.848,
+      "n": 288
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 2,
+      "fa_band": 4,
+      "share": 0.856,
+      "n": 146
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 2,
+      "fa_band": 5,
+      "share": 0.872,
+      "n": 163
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 3,
+      "fa_band": 2,
+      "share": 0.81,
+      "n": 221
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 3,
+      "fa_band": 3,
+      "share": 0.824,
+      "n": 221
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 3,
+      "fa_band": 4,
+      "share": 0.841,
+      "n": 131
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 3,
+      "fa_band": 5,
+      "share": 0.88,
+      "n": 135
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 4,
+      "fa_band": 1,
+      "share": 0.695,
+      "n": 37
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 4,
+      "fa_band": 2,
+      "share": 0.565,
+      "n": 500
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 4,
+      "fa_band": 3,
+      "share": 0.606,
+      "n": 1082
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 4,
+      "fa_band": 4,
+      "share": 0.675,
+      "n": 853
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "detached",
+      "age_band": 4,
+      "fa_band": 5,
+      "share": 0.771,
+      "n": 1395
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 1,
+      "fa_band": 1,
+      "share": 0.722,
+      "n": 6031
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 1,
+      "fa_band": 2,
+      "share": 0.769,
+      "n": 3335
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 1,
+      "fa_band": 3,
+      "share": 0.832,
+      "n": 338
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 1,
+      "fa_band": 4,
+      "share": 0.865,
+      "n": 56
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 2,
+      "fa_band": 1,
+      "share": 0.672,
+      "n": 5960
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 2,
+      "fa_band": 2,
+      "share": 0.707,
+      "n": 6258
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 2,
+      "fa_band": 3,
+      "share": 0.805,
+      "n": 131
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 3,
+      "fa_band": 1,
+      "share": 0.622,
+      "n": 11129
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 3,
+      "fa_band": 2,
+      "share": 0.659,
+      "n": 8200
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 3,
+      "fa_band": 3,
+      "share": 0.734,
+      "n": 305
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 3,
+      "fa_band": 4,
+      "share": 0.813,
+      "n": 34
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 4,
+      "fa_band": 1,
+      "share": 0.485,
+      "n": 11666
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 4,
+      "fa_band": 2,
+      "share": 0.516,
+      "n": 18103
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 4,
+      "fa_band": 3,
+      "share": 0.661,
+      "n": 846
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 4,
+      "fa_band": 4,
+      "share": 0.732,
+      "n": 95
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "flat",
+      "age_band": 4,
+      "fa_band": 5,
+      "share": 0.842,
+      "n": 38
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 1,
+      "fa_band": 1,
+      "share": 0.819,
+      "n": 73
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 1,
+      "fa_band": 2,
+      "share": 0.818,
+      "n": 839
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 1,
+      "fa_band": 3,
+      "share": 0.851,
+      "n": 319
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 1,
+      "fa_band": 4,
+      "share": 0.878,
+      "n": 104
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 1,
+      "fa_band": 5,
+      "share": 0.909,
+      "n": 82
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 2,
+      "fa_band": 2,
+      "share": 0.778,
+      "n": 2327
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 2,
+      "fa_band": 3,
+      "share": 0.823,
+      "n": 363
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 2,
+      "fa_band": 4,
+      "share": 0.835,
+      "n": 45
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 3,
+      "fa_band": 1,
+      "share": 0.738,
+      "n": 120
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 3,
+      "fa_band": 2,
+      "share": 0.776,
+      "n": 970
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 3,
+      "fa_band": 3,
+      "share": 0.82,
+      "n": 77
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 4,
+      "fa_band": 1,
+      "share": 0.63,
+      "n": 35
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 4,
+      "fa_band": 2,
+      "share": 0.488,
+      "n": 1565
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 4,
+      "fa_band": 3,
+      "share": 0.572,
+      "n": 479
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 4,
+      "fa_band": 4,
+      "share": 0.668,
+      "n": 85
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "semi_detached",
+      "age_band": 4,
+      "fa_band": 5,
+      "share": 0.801,
+      "n": 63
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 1,
+      "fa_band": 1,
+      "share": 0.778,
+      "n": 339
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 1,
+      "fa_band": 2,
+      "share": 0.803,
+      "n": 1976
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 1,
+      "fa_band": 3,
+      "share": 0.854,
+      "n": 418
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 1,
+      "fa_band": 4,
+      "share": 0.891,
+      "n": 99
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 1,
+      "fa_band": 5,
+      "share": 0.926,
+      "n": 56
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 2,
+      "fa_band": 1,
+      "share": 0.761,
+      "n": 76
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 2,
+      "fa_band": 2,
+      "share": 0.77,
+      "n": 1936
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 2,
+      "fa_band": 3,
+      "share": 0.817,
+      "n": 168
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 3,
+      "fa_band": 1,
+      "share": 0.735,
+      "n": 908
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 3,
+      "fa_band": 2,
+      "share": 0.76,
+      "n": 1956
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 3,
+      "fa_band": 3,
+      "share": 0.818,
+      "n": 135
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 4,
+      "fa_band": 1,
+      "share": 0.587,
+      "n": 81
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 4,
+      "fa_band": 2,
+      "share": 0.526,
+      "n": 1461
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 4,
+      "fa_band": 3,
+      "share": 0.587,
+      "n": 518
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 4,
+      "fa_band": 4,
+      "share": 0.695,
+      "n": 70
+    },
+    {
+      "fuel_group": "electricity",
+      "ptype": "terraced",
+      "age_band": 4,
+      "fa_band": 5,
+      "share": 0.82,
+      "n": 30
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 1,
+      "fa_band": 1,
+      "share": 0.852,
+      "n": 229
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 1,
+      "fa_band": 2,
+      "share": 0.873,
+      "n": 997
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 1,
+      "fa_band": 3,
+      "share": 0.893,
+      "n": 421
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 1,
+      "fa_band": 4,
+      "share": 0.899,
+      "n": 121
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 1,
+      "fa_band": 5,
+      "share": 0.92,
+      "n": 52
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 2,
+      "fa_band": 1,
+      "share": 0.829,
+      "n": 6887
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 2,
+      "fa_band": 2,
+      "share": 0.844,
+      "n": 24102
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 2,
+      "fa_band": 3,
+      "share": 0.875,
+      "n": 6109
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 2,
+      "fa_band": 4,
+      "share": 0.894,
+      "n": 1165
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 2,
+      "fa_band": 5,
+      "share": 0.907,
+      "n": 365
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 3,
+      "fa_band": 1,
+      "share": 0.812,
+      "n": 2444
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 3,
+      "fa_band": 2,
+      "share": 0.824,
+      "n": 8673
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 3,
+      "fa_band": 3,
+      "share": 0.853,
+      "n": 1825
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 3,
+      "fa_band": 4,
+      "share": 0.879,
+      "n": 418
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 3,
+      "fa_band": 5,
+      "share": 0.901,
+      "n": 183
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 4,
+      "fa_band": 1,
+      "share": 0.762,
+      "n": 303
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 4,
+      "fa_band": 2,
+      "share": 0.762,
+      "n": 2610
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 4,
+      "fa_band": 3,
+      "share": 0.792,
+      "n": 564
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 4,
+      "fa_band": 4,
+      "share": 0.83,
+      "n": 181
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "bungalow",
+      "age_band": 4,
+      "fa_band": 5,
+      "share": 0.873,
+      "n": 123
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 1,
+      "fa_band": 1,
+      "share": 0.887,
+      "n": 36
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 1,
+      "fa_band": 2,
+      "share": 0.888,
+      "n": 1309
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 1,
+      "fa_band": 3,
+      "share": 0.898,
+      "n": 3092
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 1,
+      "fa_band": 4,
+      "share": 0.912,
+      "n": 2349
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 1,
+      "fa_band": 5,
+      "share": 0.935,
+      "n": 3020
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 2,
+      "fa_band": 2,
+      "share": 0.855,
+      "n": 5947
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 2,
+      "fa_band": 3,
+      "share": 0.873,
+      "n": 12652
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 2,
+      "fa_band": 4,
+      "share": 0.891,
+      "n": 5655
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 2,
+      "fa_band": 5,
+      "share": 0.913,
+      "n": 3471
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 3,
+      "fa_band": 1,
+      "share": 0.819,
+      "n": 39
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 3,
+      "fa_band": 2,
+      "share": 0.818,
+      "n": 10026
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 3,
+      "fa_band": 3,
+      "share": 0.84,
+      "n": 16273
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 3,
+      "fa_band": 4,
+      "share": 0.867,
+      "n": 5107
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 3,
+      "fa_band": 5,
+      "share": 0.896,
+      "n": 2609
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 4,
+      "fa_band": 1,
+      "share": 0.762,
+      "n": 55
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 4,
+      "fa_band": 2,
+      "share": 0.763,
+      "n": 7613
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 4,
+      "fa_band": 3,
+      "share": 0.771,
+      "n": 15975
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 4,
+      "fa_band": 4,
+      "share": 0.801,
+      "n": 4966
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "detached",
+      "age_band": 4,
+      "fa_band": 5,
+      "share": 0.857,
+      "n": 3295
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 1,
+      "fa_band": 1,
+      "share": 0.816,
+      "n": 10828
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 1,
+      "fa_band": 2,
+      "share": 0.836,
+      "n": 21327
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 1,
+      "fa_band": 3,
+      "share": 0.874,
+      "n": 2955
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 1,
+      "fa_band": 4,
+      "share": 0.892,
+      "n": 480
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 1,
+      "fa_band": 5,
+      "share": 0.919,
+      "n": 229
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 2,
+      "fa_band": 1,
+      "share": 0.792,
+      "n": 17326
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 2,
+      "fa_band": 2,
+      "share": 0.801,
+      "n": 32294
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 2,
+      "fa_band": 3,
+      "share": 0.842,
+      "n": 921
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 2,
+      "fa_band": 4,
+      "share": 0.884,
+      "n": 82
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 3,
+      "fa_band": 1,
+      "share": 0.759,
+      "n": 11147
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 3,
+      "fa_band": 2,
+      "share": 0.757,
+      "n": 13308
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 3,
+      "fa_band": 3,
+      "share": 0.761,
+      "n": 665
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 3,
+      "fa_band": 4,
+      "share": 0.809,
+      "n": 109
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 3,
+      "fa_band": 5,
+      "share": 0.859,
+      "n": 43
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 4,
+      "fa_band": 1,
+      "share": 0.714,
+      "n": 7196
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 4,
+      "fa_band": 2,
+      "share": 0.708,
+      "n": 21597
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 4,
+      "fa_band": 3,
+      "share": 0.734,
+      "n": 1081
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 4,
+      "fa_band": 4,
+      "share": 0.795,
+      "n": 168
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "flat",
+      "age_band": 4,
+      "fa_band": 5,
+      "share": 0.838,
+      "n": 73
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 1,
+      "fa_band": 1,
+      "share": 0.859,
+      "n": 165
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 1,
+      "fa_band": 2,
+      "share": 0.869,
+      "n": 10251
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 1,
+      "fa_band": 3,
+      "share": 0.892,
+      "n": 6963
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 1,
+      "fa_band": 4,
+      "share": 0.912,
+      "n": 2647
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 1,
+      "fa_band": 5,
+      "share": 0.932,
+      "n": 1851
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 2,
+      "fa_band": 1,
+      "share": 0.828,
+      "n": 252
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 2,
+      "fa_band": 2,
+      "share": 0.845,
+      "n": 74257
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 2,
+      "fa_band": 3,
+      "share": 0.87,
+      "n": 21403
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 2,
+      "fa_band": 4,
+      "share": 0.891,
+      "n": 2592
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 2,
+      "fa_band": 5,
+      "share": 0.912,
+      "n": 503
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 3,
+      "fa_band": 1,
+      "share": 0.797,
+      "n": 488
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 3,
+      "fa_band": 2,
+      "share": 0.803,
+      "n": 18993
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 3,
+      "fa_band": 3,
+      "share": 0.831,
+      "n": 2424
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 3,
+      "fa_band": 4,
+      "share": 0.864,
+      "n": 227
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 3,
+      "fa_band": 5,
+      "share": 0.892,
+      "n": 78
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 4,
+      "fa_band": 1,
+      "share": 0.742,
+      "n": 195
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 4,
+      "fa_band": 2,
+      "share": 0.743,
+      "n": 20491
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 4,
+      "fa_band": 3,
+      "share": 0.756,
+      "n": 6111
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 4,
+      "fa_band": 4,
+      "share": 0.799,
+      "n": 441
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "semi_detached",
+      "age_band": 4,
+      "fa_band": 5,
+      "share": 0.846,
+      "n": 172
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 1,
+      "fa_band": 1,
+      "share": 0.844,
+      "n": 1565
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 1,
+      "fa_band": 2,
+      "share": 0.862,
+      "n": 51951
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 1,
+      "fa_band": 3,
+      "share": 0.891,
+      "n": 17462
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 1,
+      "fa_band": 4,
+      "share": 0.911,
+      "n": 3963
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 1,
+      "fa_band": 5,
+      "share": 0.927,
+      "n": 1725
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 2,
+      "fa_band": 1,
+      "share": 0.815,
+      "n": 427
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 2,
+      "fa_band": 2,
+      "share": 0.829,
+      "n": 58438
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 2,
+      "fa_band": 3,
+      "share": 0.86,
+      "n": 7826
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 2,
+      "fa_band": 4,
+      "share": 0.888,
+      "n": 579
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 2,
+      "fa_band": 5,
+      "share": 0.911,
+      "n": 135
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 3,
+      "fa_band": 1,
+      "share": 0.786,
+      "n": 1888
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 3,
+      "fa_band": 2,
+      "share": 0.788,
+      "n": 23566
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 3,
+      "fa_band": 3,
+      "share": 0.812,
+      "n": 3120
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 3,
+      "fa_band": 4,
+      "share": 0.837,
+      "n": 326
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 3,
+      "fa_band": 5,
+      "share": 0.877,
+      "n": 73
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 4,
+      "fa_band": 1,
+      "share": 0.743,
+      "n": 515
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 4,
+      "fa_band": 2,
+      "share": 0.738,
+      "n": 18954
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 4,
+      "fa_band": 3,
+      "share": 0.761,
+      "n": 6905
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 4,
+      "fa_band": 4,
+      "share": 0.798,
+      "n": 612
+    },
+    {
+      "fuel_group": "gas",
+      "ptype": "terraced",
+      "age_band": 4,
+      "fa_band": 5,
+      "share": 0.849,
+      "n": 172
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 1,
+      "fa_band": 1,
+      "share": 0.81,
+      "n": 104
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 1,
+      "fa_band": 2,
+      "share": 0.831,
+      "n": 426
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 1,
+      "fa_band": 3,
+      "share": 0.871,
+      "n": 231
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 1,
+      "fa_band": 4,
+      "share": 0.901,
+      "n": 87
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 1,
+      "fa_band": 5,
+      "share": 0.909,
+      "n": 51
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 2,
+      "fa_band": 1,
+      "share": 0.764,
+      "n": 305
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 2,
+      "fa_band": 2,
+      "share": 0.786,
+      "n": 2137
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 2,
+      "fa_band": 3,
+      "share": 0.839,
+      "n": 1220
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 2,
+      "fa_band": 4,
+      "share": 0.873,
+      "n": 393
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 2,
+      "fa_band": 5,
+      "share": 0.899,
+      "n": 167
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 3,
+      "fa_band": 1,
+      "share": 0.755,
+      "n": 233
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 3,
+      "fa_band": 2,
+      "share": 0.775,
+      "n": 988
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 3,
+      "fa_band": 3,
+      "share": 0.817,
+      "n": 791
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 3,
+      "fa_band": 4,
+      "share": 0.859,
+      "n": 294
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 3,
+      "fa_band": 5,
+      "share": 0.885,
+      "n": 140
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 4,
+      "fa_band": 1,
+      "share": 0.676,
+      "n": 135
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 4,
+      "fa_band": 2,
+      "share": 0.719,
+      "n": 452
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 4,
+      "fa_band": 3,
+      "share": 0.775,
+      "n": 261
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 4,
+      "fa_band": 4,
+      "share": 0.826,
+      "n": 109
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "bungalow",
+      "age_band": 4,
+      "fa_band": 5,
+      "share": 0.861,
+      "n": 73
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 1,
+      "fa_band": 2,
+      "share": 0.844,
+      "n": 888
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 1,
+      "fa_band": 3,
+      "share": 0.872,
+      "n": 2215
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 1,
+      "fa_band": 4,
+      "share": 0.893,
+      "n": 1859
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 1,
+      "fa_band": 5,
+      "share": 0.926,
+      "n": 2895
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 2,
+      "fa_band": 2,
+      "share": 0.812,
+      "n": 336
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 2,
+      "fa_band": 3,
+      "share": 0.843,
+      "n": 1120
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 2,
+      "fa_band": 4,
+      "share": 0.87,
+      "n": 834
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 2,
+      "fa_band": 5,
+      "share": 0.905,
+      "n": 766
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 3,
+      "fa_band": 2,
+      "share": 0.78,
+      "n": 328
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 3,
+      "fa_band": 3,
+      "share": 0.814,
+      "n": 1145
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 3,
+      "fa_band": 4,
+      "share": 0.85,
+      "n": 1041
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 3,
+      "fa_band": 5,
+      "share": 0.89,
+      "n": 1073
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 4,
+      "fa_band": 2,
+      "share": 0.7,
+      "n": 306
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 4,
+      "fa_band": 3,
+      "share": 0.747,
+      "n": 738
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 4,
+      "fa_band": 4,
+      "share": 0.802,
+      "n": 632
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "detached",
+      "age_band": 4,
+      "fa_band": 5,
+      "share": 0.858,
+      "n": 852
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 1,
+      "fa_band": 1,
+      "share": 0.706,
+      "n": 1891
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 1,
+      "fa_band": 2,
+      "share": 0.778,
+      "n": 894
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 1,
+      "fa_band": 3,
+      "share": 0.827,
+      "n": 228
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 1,
+      "fa_band": 4,
+      "share": 0.88,
+      "n": 65
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 1,
+      "fa_band": 5,
+      "share": 0.919,
+      "n": 54
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 2,
+      "fa_band": 1,
+      "share": 0.689,
+      "n": 3419
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 2,
+      "fa_band": 2,
+      "share": 0.724,
+      "n": 2730
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 2,
+      "fa_band": 3,
+      "share": 0.802,
+      "n": 160
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 3,
+      "fa_band": 1,
+      "share": 0.648,
+      "n": 4931
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 3,
+      "fa_band": 2,
+      "share": 0.685,
+      "n": 1130
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 3,
+      "fa_band": 3,
+      "share": 0.755,
+      "n": 61
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 4,
+      "fa_band": 1,
+      "share": 0.609,
+      "n": 5170
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 4,
+      "fa_band": 2,
+      "share": 0.626,
+      "n": 15026
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 4,
+      "fa_band": 3,
+      "share": 0.695,
+      "n": 1138
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 4,
+      "fa_band": 4,
+      "share": 0.77,
+      "n": 151
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "flat",
+      "age_band": 4,
+      "fa_band": 5,
+      "share": 0.842,
+      "n": 93
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 1,
+      "fa_band": 1,
+      "share": 0.808,
+      "n": 39
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 1,
+      "fa_band": 2,
+      "share": 0.822,
+      "n": 1578
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 1,
+      "fa_band": 3,
+      "share": 0.856,
+      "n": 1227
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 1,
+      "fa_band": 4,
+      "share": 0.881,
+      "n": 501
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 1,
+      "fa_band": 5,
+      "share": 0.923,
+      "n": 394
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 2,
+      "fa_band": 2,
+      "share": 0.782,
+      "n": 2337
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 2,
+      "fa_band": 3,
+      "share": 0.827,
+      "n": 915
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 2,
+      "fa_band": 4,
+      "share": 0.856,
+      "n": 141
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 2,
+      "fa_band": 5,
+      "share": 0.908,
+      "n": 32
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 3,
+      "fa_band": 2,
+      "share": 0.744,
+      "n": 440
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 3,
+      "fa_band": 3,
+      "share": 0.804,
+      "n": 231
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 3,
+      "fa_band": 4,
+      "share": 0.848,
+      "n": 88
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 3,
+      "fa_band": 5,
+      "share": 0.876,
+      "n": 75
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 4,
+      "fa_band": 2,
+      "share": 0.671,
+      "n": 495
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 4,
+      "fa_band": 3,
+      "share": 0.735,
+      "n": 235
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 4,
+      "fa_band": 4,
+      "share": 0.823,
+      "n": 75
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "semi_detached",
+      "age_band": 4,
+      "fa_band": 5,
+      "share": 0.869,
+      "n": 95
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 1,
+      "fa_band": 1,
+      "share": 0.768,
+      "n": 112
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 1,
+      "fa_band": 2,
+      "share": 0.803,
+      "n": 1533
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 1,
+      "fa_band": 3,
+      "share": 0.851,
+      "n": 657
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 1,
+      "fa_band": 4,
+      "share": 0.886,
+      "n": 184
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 1,
+      "fa_band": 5,
+      "share": 0.913,
+      "n": 117
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 2,
+      "fa_band": 2,
+      "share": 0.767,
+      "n": 1005
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 2,
+      "fa_band": 3,
+      "share": 0.821,
+      "n": 182
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 2,
+      "fa_band": 4,
+      "share": 0.856,
+      "n": 33
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 3,
+      "fa_band": 1,
+      "share": 0.742,
+      "n": 45
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 3,
+      "fa_band": 2,
+      "share": 0.749,
+      "n": 400
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 3,
+      "fa_band": 3,
+      "share": 0.788,
+      "n": 103
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 3,
+      "fa_band": 4,
+      "share": 0.843,
+      "n": 45
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 4,
+      "fa_band": 1,
+      "share": 0.662,
+      "n": 33
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 4,
+      "fa_band": 2,
+      "share": 0.666,
+      "n": 426
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 4,
+      "fa_band": 3,
+      "share": 0.737,
+      "n": 282
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 4,
+      "fa_band": 4,
+      "share": 0.798,
+      "n": 86
+    },
+    {
+      "fuel_group": "other",
+      "ptype": "terraced",
+      "age_band": 4,
+      "fa_band": 5,
+      "share": 0.853,
+      "n": 53
+    }
+  ]
+}

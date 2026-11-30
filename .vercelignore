@@ -1,0 +1,37 @@
+# Secrets never leave the machine (set them in Vercel → Project → Settings → Environment Variables)
+.env
+.env.*
+**/.env
+!**/.env.example
+!.env.local.example
+
+# Offline training pipeline: not deployed. Hiding pyproject.toml / uv.lock makes the backend service
+# install only backend/requirements.txt (the slim API set) instead of the full training stack.
+backend/pyproject.toml
+backend/uv.lock
+backend/src
+backend/migrations
+backend/alembic.ini
+backend/Makefile
+backend/scripts
+backend/training
+backend/experiments
+backend/tests
+backend/data/raw
+backend/data/interim
+backend/data/processed
+backend/data/cache
+backend/data/*.json
+!backend/app/data
+backend/reports/*.csv
+backend/reports/*.csv.gz
+backend/requirements-training.txt
+backend/requirements-stack.txt
+# XGBoost stack models (~290 MB): too large for a function; the engine falls back to LightGBM-only
+backend/models/*.ubj
+
+# Local artefacts
+**/__pycache__
+**/.pytest_cache
+backend/.venv
+deliverables

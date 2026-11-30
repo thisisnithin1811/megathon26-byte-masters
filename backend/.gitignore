@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+
+# Data (user-downloaded or generated; never committed)
+data/raw/
+data/interim/
+data/processed/
+data/cache/
+app/data/memory.json
+.work/
+
+# Model artifacts
+artifacts/
+
+# Local secrets
+.env
+app/data/local_store.json

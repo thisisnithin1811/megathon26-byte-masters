@@ -1,0 +1,69 @@
+{
+  "features": [
+    "ptype",
+    "age_band",
+    "fa_band",
+    "region",
+    "epc_ord",
+    "li_flag",
+    "cwi_flag",
+    "pv_flag",
+    "gas_heated"
+  ],
+  "categorical": [
+    "ptype",
+    "region"
+  ],
+  "categories": {
+    "ptype": [
+      "detached",
+      "semi_detached",
+      "terraced",
+      "flat",
+      "bungalow"
+    ],
+    "region": [
+      "E12000001",
+      "E12000002",
+      "E12000003",
+      "E12000004",
+      "E12000005",
+      "E12000006",
+      "E12000007",
+      "E12000008",
+      "E12000009",
+      "W92000004"
+    ]
+  },
+  "epc_ordinal": {
+    "A/B": 1,
+    "C": 2,
+    "D": 3,
+    "E": 4,
+    "F/G": 5
+  },
+  "floor_area_band_midpoints": {
+    "1": 40,
+    "2": 75,
+    "3": 125,
+    "4": 175,
+    "5": 250
+  },
+  "intensity_anchors_kwh_m2": [
+    62.0,
+    303.0
+  ],
+  "residual_ratio_quantiles_val": {
+    "electricity": [
+      0.46197585095903443,
+      0.99556874161069,
+      2.1287972092232774
+    ],
+    "gas": [
+      0.5006386142081095,
+      1.0609700257696213,
+      1.8333825015888994
+    ]
+  },
+  "target_year": 2023
+}

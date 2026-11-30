@@ -1,0 +1,83 @@
+{
+  "_doc": "Measured effect of scheme-installed measures on metered annual consumption in NEED (difference-in-differences vs never-treated homes in the same property type x age x floor-area x region stratum, 2 years before vs 2 years after the install year, valid readings only). reduction_frac is the share of ANNUAL gas (loft, cavity) or ANNUAL grid electricity (PV) removed. Observational: not a randomised trial.",
+  "effects": {
+    "loft_insulation": {
+      "available": true,
+      "fuel": "gas",
+      "n_treated": 3040,
+      "treated_by_install_year": {
+        "2007": 189,
+        "2008": 377,
+        "2009": 405,
+        "2010": 429,
+        "2011": 546,
+        "2012": 916,
+        "2013": 90,
+        "2014": 88
+      },
+      "change_frac": -0.0475,
+      "ci95_frac": [
+        -0.0578,
+        -0.0363
+      ],
+      "reduction_frac": 0.0475,
+      "reduction_ci95_frac": [
+        0.0363,
+        0.0578
+      ]
+    },
+    "cavity_wall_insulation": {
+      "available": true,
+      "fuel": "gas",
+      "n_treated": 2010,
+      "treated_by_install_year": {
+        "2007": 167,
+        "2008": 245,
+        "2009": 364,
+        "2010": 268,
+        "2011": 282,
+        "2012": 374,
+        "2013": 104,
+        "2014": 146,
+        "2015": 60
+      },
+      "change_frac": -0.1237,
+      "ci95_frac": [
+        -0.1346,
+        -0.1124
+      ],
+      "reduction_frac": 0.1237,
+      "reduction_ci95_frac": [
+        0.1124,
+        0.1346
+      ]
+    },
+    "solar_pv": {
+      "available": true,
+      "fuel": "elec",
+      "n_treated": 280,
+      "treated_by_install_year": {
+        "2011": 72,
+        "2012": 45,
+        "2013": 24,
+        "2014": 36,
+        "2015": 78,
+        "2016": 10,
+        "2017": 4,
+        "2018": 3,
+        "2019": 7,
+        "2021": 1
+      },
+      "change_frac": -0.1249,
+      "ci95_frac": [
+        -0.1627,
+        -0.0848
+      ],
+      "reduction_frac": 0.1249,
+      "reduction_ci95_frac": [
+        0.0848,
+        0.1627
+      ]
+    }
+  }
+}

@@ -1,0 +1,5705 @@
+{
+ "_doc": "Held-out EPC test-split homes, address removed (postcode district only), no meter data. Public EPC open data under the Open Government Licence v3.0. Built by training/make_portfolio_and_eval.py.",
+ "properties": [
+  {
+   "property_id": "EPC-T00000",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in SE13",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2014,
+   "floor_area_m2": 64.0,
+   "region": "London",
+   "postcode_district": "SE13",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 85
+   },
+   "heating": {
+    "system": "community",
+    "fuel": "none"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00001",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in LL57",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1890,
+   "floor_area_m2": 187.0,
+   "region": "Wales",
+   "postcode_district": "LL57",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 61
+   },
+   "heating": {
+    "system": "oil_boiler",
+    "fuel": "oil"
+   },
+   "insulation": {
+    "roof_type": "flat",
+    "loft_mm": null,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00002",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in SM7",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1958,
+   "floor_area_m2": 72.0,
+   "region": "South East",
+   "postcode_district": "SM7",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 56
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00003",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in WF4",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1914,
+   "floor_area_m2": 68.0,
+   "region": "Yorkshire and The Humber",
+   "postcode_district": "WF4",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 69
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": null,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00004",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in IP27",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1958,
+   "floor_area_m2": 61.0,
+   "region": "East of England",
+   "postcode_district": "IP27",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 39
+   },
+   "heating": {
+    "system": "oil_boiler",
+    "fuel": "oil"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 270,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00005",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in RG4",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1890,
+   "floor_area_m2": 52.0,
+   "region": "South East",
+   "postcode_district": "RG4",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 68
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 0,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00006",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in LL53",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1958,
+   "floor_area_m2": 94.0,
+   "region": "Wales",
+   "postcode_district": "LL53",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 65
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "flat",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00007",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in BA12",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1939,
+   "floor_area_m2": 120.0,
+   "region": "South West",
+   "postcode_district": "BA12",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 68
+   },
+   "heating": {
+    "system": "heat_pump",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 200,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00008",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in WD19",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1939,
+   "floor_area_m2": 57.0,
+   "region": "East of England",
+   "postcode_district": "WD19",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 54
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 0,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00009",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in E14",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2004,
+   "floor_area_m2": 53.0,
+   "region": "London",
+   "postcode_district": "E14",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 71
+   },
+   "heating": {
+    "system": "direct_electric",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00010",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in OX1",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1939,
+   "floor_area_m2": 85.0,
+   "region": "South East",
+   "postcode_district": "OX1",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 64
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 250,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "partial_double",
+    "glazed_proportion_pct": 90.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00011",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in SM2",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1958,
+   "floor_area_m2": 67.0,
+   "region": "London",
+   "postcode_district": "SM2",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 79
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00012",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in W1H",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1939,
+   "floor_area_m2": 26.0,
+   "region": "London",
+   "postcode_district": "W1H",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 71
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "partial_double",
+    "glazed_proportion_pct": 51.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00013",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in NW5",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1890,
+   "floor_area_m2": 106.0,
+   "region": "London",
+   "postcode_district": "NW5",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 61
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "partial_double",
+    "glazed_proportion_pct": 66.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00014",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in GL51",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1958,
+   "floor_area_m2": 75.0,
+   "region": "South West",
+   "postcode_district": "GL51",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 72
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 250,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00015",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in B31",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1939,
+   "floor_area_m2": 60.0,
+   "region": "West Midlands",
+   "postcode_district": "B31",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 69
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 150,
+    "wall_type": "solid_insulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00016",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in CV1",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1914,
+   "floor_area_m2": 56.0,
+   "region": "West Midlands",
+   "postcode_district": "CV1",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 70
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 150,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00017",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in N16",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1914,
+   "floor_area_m2": 41.0,
+   "region": "London",
+   "postcode_district": "N16",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 60
+   },
+   "heating": {
+    "system": "direct_electric",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00018",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in LE7",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1958,
+   "floor_area_m2": 150.0,
+   "region": "East Midlands",
+   "postcode_district": "LE7",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 62
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 250,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00019",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in SE3",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1958,
+   "floor_area_m2": 105.0,
+   "region": "London",
+   "postcode_district": "SE3",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 52
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 0,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00020",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in LS26",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1979,
+   "floor_area_m2": 92.0,
+   "region": "Yorkshire and The Humber",
+   "postcode_district": "LS26",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 62
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 100,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00021",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in BA8",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 1890,
+   "floor_area_m2": 126.0,
+   "region": "South West",
+   "postcode_district": "BA8",
+   "energy_rating": {
+    "band": "F",
+    "sap_score": 28
+   },
+   "heating": {
+    "system": "electric_storage",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": null,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "secondary",
+    "glazed_proportion_pct": 64.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "none",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00022",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in NN16",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2018,
+   "floor_area_m2": 35.0,
+   "region": "East Midlands",
+   "postcode_district": "NN16",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 62
+   },
+   "heating": {
+    "system": "direct_electric",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00023",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in SK9",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2004,
+   "floor_area_m2": 67.0,
+   "region": "North West",
+   "postcode_district": "SK9",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 81
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00024",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in BL1",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 2004,
+   "floor_area_m2": 124.0,
+   "region": "North West",
+   "postcode_district": "BL1",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 78
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 200,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00025",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in RH11",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1979,
+   "floor_area_m2": 46.0,
+   "region": "South East",
+   "postcode_district": "RH11",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 71
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 270,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00026",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in HP9",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1971,
+   "floor_area_m2": 117.0,
+   "region": "South East",
+   "postcode_district": "HP9",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 59
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 250,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00027",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in OX13",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 2019,
+   "floor_area_m2": 190.0,
+   "region": "South East",
+   "postcode_district": "OX13",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 90
+   },
+   "heating": {
+    "system": "direct_electric",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00028",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in AL10",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2023,
+   "floor_area_m2": 52.0,
+   "region": "East of England",
+   "postcode_district": "AL10",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 82
+   },
+   "heating": {
+    "system": "community",
+    "fuel": "none"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00029",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in CF14",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1979,
+   "floor_area_m2": 49.0,
+   "region": "Wales",
+   "postcode_district": "CF14",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 77
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 25,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00030",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in HA1",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2024,
+   "floor_area_m2": 55.0,
+   "region": "London",
+   "postcode_district": "HA1",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 70
+   },
+   "heating": {
+    "system": "direct_electric",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00031",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in BH5",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2009,
+   "floor_area_m2": 75.0,
+   "region": "South West",
+   "postcode_district": "BH5",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 75
+   },
+   "heating": {
+    "system": "direct_electric",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00032",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in CV34",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 2009,
+   "floor_area_m2": 129.0,
+   "region": "West Midlands",
+   "postcode_district": "CV34",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 73
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00033",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in GU1",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 1939,
+   "floor_area_m2": 96.0,
+   "region": "South East",
+   "postcode_district": "GU1",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 52
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 100,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00034",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in GU24",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1986,
+   "floor_area_m2": 57.0,
+   "region": "South East",
+   "postcode_district": "GU24",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 60
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 270,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00035",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in RG9",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1890,
+   "floor_area_m2": 353.0,
+   "region": "South East",
+   "postcode_district": "RG9",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 44
+   },
+   "heating": {
+    "system": "oil_boiler",
+    "fuel": "oil"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": null,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "partial_double",
+    "glazed_proportion_pct": 45.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00036",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in BD19",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1939,
+   "floor_area_m2": 78.0,
+   "region": "Yorkshire and The Humber",
+   "postcode_district": "BD19",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 54
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 150,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00037",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in LN5",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 1979,
+   "floor_area_m2": 90.0,
+   "region": "East Midlands",
+   "postcode_district": "LN5",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 64
+   },
+   "heating": {
+    "system": "oil_boiler",
+    "fuel": "oil"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 300,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00038",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in CM6",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 1993,
+   "floor_area_m2": 111.0,
+   "region": "East of England",
+   "postcode_district": "CM6",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 65
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 300,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00039",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in SO30",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1979,
+   "floor_area_m2": 84.0,
+   "region": "South East",
+   "postcode_district": "SO30",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 62
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 75,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00040",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in PL14",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1971,
+   "floor_area_m2": 61.0,
+   "region": "South West",
+   "postcode_district": "PL14",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 70
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 300,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00041",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in WS12",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1999,
+   "floor_area_m2": 55.0,
+   "region": "West Midlands",
+   "postcode_district": "WS12",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 67
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 100,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00042",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in SK7",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1979,
+   "floor_area_m2": 40.0,
+   "region": "North West",
+   "postcode_district": "SK7",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 74
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00043",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in E5",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1914,
+   "floor_area_m2": 79.0,
+   "region": "London",
+   "postcode_district": "E5",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 74
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00044",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in BL4",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1986,
+   "floor_area_m2": 55.0,
+   "region": "North West",
+   "postcode_district": "BL4",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 73
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 200,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00045",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in OL7",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1958,
+   "floor_area_m2": 82.0,
+   "region": "North West",
+   "postcode_district": "OL7",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 52
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 50,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00046",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in WA7",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 2019,
+   "floor_area_m2": 99.0,
+   "region": "North West",
+   "postcode_district": "WA7",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 85
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00047",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in PO12",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1971,
+   "floor_area_m2": 91.0,
+   "region": "South East",
+   "postcode_district": "PO12",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 83
+   },
+   "heating": {
+    "system": "heat_pump",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 200,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00048",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in TQ1",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1890,
+   "floor_area_m2": 207.0,
+   "region": "South West",
+   "postcode_district": "TQ1",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 73
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00049",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in DN22",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 2004,
+   "floor_area_m2": 110.0,
+   "region": "East Midlands",
+   "postcode_district": "DN22",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 78
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00050",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in CF44",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1914,
+   "floor_area_m2": 113.0,
+   "region": "Wales",
+   "postcode_district": "CF44",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 62
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 75,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00051",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in DE65",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2018,
+   "floor_area_m2": 57.0,
+   "region": "East Midlands",
+   "postcode_district": "DE65",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 83
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00052",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in SE13",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1914,
+   "floor_area_m2": 65.0,
+   "region": "London",
+   "postcode_district": "SE13",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 67
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "single",
+    "glazed_proportion_pct": 0.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00053",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in SK10",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1890,
+   "floor_area_m2": 82.0,
+   "region": "North West",
+   "postcode_district": "SK10",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 61
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 0,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "partial_double",
+    "glazed_proportion_pct": 95.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00054",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in M26",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1914,
+   "floor_area_m2": 86.0,
+   "region": "North West",
+   "postcode_district": "M26",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 61
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 75,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00055",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in BH4",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1971,
+   "floor_area_m2": 65.0,
+   "region": "South West",
+   "postcode_district": "BH4",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 57
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00056",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in LL30",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1890,
+   "floor_area_m2": 46.0,
+   "region": "Wales",
+   "postcode_district": "LL30",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 74
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00057",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in EX9",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 2009,
+   "floor_area_m2": 133.0,
+   "region": "South West",
+   "postcode_district": "EX9",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 77
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00058",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in HG4",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1971,
+   "floor_area_m2": 49.0,
+   "region": "Yorkshire and The Humber",
+   "postcode_district": "HG4",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 77
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 250,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00059",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in E14",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2014,
+   "floor_area_m2": 70.0,
+   "region": "London",
+   "postcode_district": "E14",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 83
+   },
+   "heating": {
+    "system": "community",
+    "fuel": "none"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00060",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in RG20",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1958,
+   "floor_area_m2": 104.0,
+   "region": "South East",
+   "postcode_district": "RG20",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 44
+   },
+   "heating": {
+    "system": "lpg_boiler",
+    "fuel": "lpg"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 300,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00061",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in W14",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1890,
+   "floor_area_m2": 39.0,
+   "region": "London",
+   "postcode_district": "W14",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 69
+   },
+   "heating": {
+    "system": "community",
+    "fuel": "community"
+   },
+   "insulation": {
+    "roof_type": "flat",
+    "loft_mm": null,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00062",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in S43",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1958,
+   "floor_area_m2": 43.0,
+   "region": "East Midlands",
+   "postcode_district": "S43",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 72
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00063",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in TS26",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1890,
+   "floor_area_m2": 247.0,
+   "region": "North East",
+   "postcode_district": "TS26",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 54
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 150,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00064",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in PR4",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1971,
+   "floor_area_m2": 72.0,
+   "region": "North West",
+   "postcode_district": "PR4",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 62
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 100,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "partial_double",
+    "glazed_proportion_pct": 80.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00065",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in CB10",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1986,
+   "floor_area_m2": 34.0,
+   "region": "East of England",
+   "postcode_district": "CB10",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 74
+   },
+   "heating": {
+    "system": "community",
+    "fuel": "community"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "none",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00066",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in TN16",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1958,
+   "floor_area_m2": 104.0,
+   "region": "South East",
+   "postcode_district": "TN16",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 57
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 50,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00067",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in L8",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1986,
+   "floor_area_m2": 43.0,
+   "region": "North West",
+   "postcode_district": "L8",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 75
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 150,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00068",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in DN16",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1914,
+   "floor_area_m2": 52.0,
+   "region": "Yorkshire and The Humber",
+   "postcode_district": "DN16",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 71
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 200,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00069",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in CA6",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 2021,
+   "floor_area_m2": 81.0,
+   "region": "North West",
+   "postcode_district": "CA6",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 88
+   },
+   "heating": {
+    "system": "heat_pump",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00070",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in HA2",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2019,
+   "floor_area_m2": 59.0,
+   "region": "London",
+   "postcode_district": "HA2",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 83
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00071",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in NG16",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1993,
+   "floor_area_m2": 51.0,
+   "region": "East Midlands",
+   "postcode_district": "NG16",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 73
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 270,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00072",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in PO4",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1890,
+   "floor_area_m2": 32.0,
+   "region": "South East",
+   "postcode_district": "PO4",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 63
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00073",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in RG41",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2020,
+   "floor_area_m2": 73.0,
+   "region": "South East",
+   "postcode_district": "RG41",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 86
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00074",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in OX7",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1986,
+   "floor_area_m2": 109.0,
+   "region": "South West",
+   "postcode_district": "OX7",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 42
+   },
+   "heating": {
+    "system": "direct_electric",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 250,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00075",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in PL6",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 2016,
+   "floor_area_m2": 85.0,
+   "region": "South West",
+   "postcode_district": "PL6",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 83
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00076",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in WA3",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1979,
+   "floor_area_m2": 95.0,
+   "region": "North West",
+   "postcode_district": "WA3",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 70
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 25,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00077",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in KT16",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1986,
+   "floor_area_m2": 68.0,
+   "region": "South East",
+   "postcode_district": "KT16",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 72
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 270,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00078",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in CR7",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1958,
+   "floor_area_m2": 47.0,
+   "region": "London",
+   "postcode_district": "CR7",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 57
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "flat",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00079",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in CT11",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2004,
+   "floor_area_m2": 65.0,
+   "region": "South East",
+   "postcode_district": "CT11",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 79
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 300,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00080",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in GL18",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 2017,
+   "floor_area_m2": 93.0,
+   "region": "South West",
+   "postcode_district": "GL18",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 83
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00081",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in OX12",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 1979,
+   "floor_area_m2": 356.0,
+   "region": "South East",
+   "postcode_district": "OX12",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 60
+   },
+   "heating": {
+    "system": "oil_boiler",
+    "fuel": "oil"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 150,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00082",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in SK13",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1971,
+   "floor_area_m2": 91.0,
+   "region": "East Midlands",
+   "postcode_district": "SK13",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 65
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 200,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00083",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in E14",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2018,
+   "floor_area_m2": 103.0,
+   "region": "London",
+   "postcode_district": "E14",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 83
+   },
+   "heating": {
+    "system": "community",
+    "fuel": "none"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00084",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in M30",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1914,
+   "floor_area_m2": 86.0,
+   "region": "North West",
+   "postcode_district": "M30",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 62
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 0,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00085",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in SE17",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 2004,
+   "floor_area_m2": 104.0,
+   "region": "London",
+   "postcode_district": "SE17",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 78
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00086",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in DA16",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1958,
+   "floor_area_m2": 92.0,
+   "region": "London",
+   "postcode_district": "DA16",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 47
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 250,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00087",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in IG6",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1939,
+   "floor_area_m2": 70.0,
+   "region": "London",
+   "postcode_district": "IG6",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 74
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00088",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in RG41",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2004,
+   "floor_area_m2": 45.0,
+   "region": "South East",
+   "postcode_district": "RG41",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 82
+   },
+   "heating": {
+    "system": "electric_storage",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00089",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in PE1",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1958,
+   "floor_area_m2": 87.0,
+   "region": "East of England",
+   "postcode_district": "PE1",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 70
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 300,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00090",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in GU3",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 2009,
+   "floor_area_m2": 138.0,
+   "region": "South East",
+   "postcode_district": "GU3",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 79
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 300,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00091",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in E1W",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1999,
+   "floor_area_m2": 65.0,
+   "region": "London",
+   "postcode_district": "E1W",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 71
+   },
+   "heating": {
+    "system": "community",
+    "fuel": "community"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00092",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in NW6",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1914,
+   "floor_area_m2": 203.0,
+   "region": "London",
+   "postcode_district": "NW6",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 67
+   },
+   "heating": {
+    "system": "community",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "single",
+    "glazed_proportion_pct": 0.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00093",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in DT2",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2021,
+   "floor_area_m2": 62.0,
+   "region": "South West",
+   "postcode_district": "DT2",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 82
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00094",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in BH5",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1890,
+   "floor_area_m2": 41.0,
+   "region": "South West",
+   "postcode_district": "BH5",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 48
+   },
+   "heating": {
+    "system": "electric_storage",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 0,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "none",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00095",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in E10",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1914,
+   "floor_area_m2": 116.0,
+   "region": "London",
+   "postcode_district": "E10",
+   "energy_rating": {
+    "band": "G",
+    "sap_score": 1
+   },
+   "heating": {
+    "system": "other",
+    "fuel": "solid"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 0,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "single",
+    "glazed_proportion_pct": 0.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "none",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00096",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in L36",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 2004,
+   "floor_area_m2": 75.0,
+   "region": "North West",
+   "postcode_district": "L36",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 74
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 300,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00097",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in BS2",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2017,
+   "floor_area_m2": 42.0,
+   "region": "South West",
+   "postcode_district": "BS2",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 74
+   },
+   "heating": {
+    "system": "direct_electric",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00098",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in GU27",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1986,
+   "floor_area_m2": 136.0,
+   "region": "South East",
+   "postcode_district": "GU27",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 61
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 300,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "partial_double",
+    "glazed_proportion_pct": 79.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00099",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in HX1",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1999,
+   "floor_area_m2": 152.0,
+   "region": "Yorkshire and The Humber",
+   "postcode_district": "HX1",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 73
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00100",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in RG30",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1971,
+   "floor_area_m2": 82.0,
+   "region": "South East",
+   "postcode_district": "RG30",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 85
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 25,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 9.5,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00101",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in RM15",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1979,
+   "floor_area_m2": 88.0,
+   "region": "East of England",
+   "postcode_district": "RM15",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 75
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 300,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00102",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in BR1",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 1939,
+   "floor_area_m2": 189.0,
+   "region": "London",
+   "postcode_district": "BR1",
+   "energy_rating": {
+    "band": "F",
+    "sap_score": 28
+   },
+   "heating": {
+    "system": "non_condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 25,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "partial_double",
+    "glazed_proportion_pct": 85.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00103",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in CO1",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 2022,
+   "floor_area_m2": 110.0,
+   "region": "East of England",
+   "postcode_district": "CO1",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 84
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00104",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in BL0",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 2024,
+   "floor_area_m2": 216.0,
+   "region": "North West",
+   "postcode_district": "BL0",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 82
+   },
+   "heating": {
+    "system": "heat_pump",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00105",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in SM4",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 2019,
+   "floor_area_m2": 109.0,
+   "region": "London",
+   "postcode_district": "SM4",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 84
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00106",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in CH66",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 2021,
+   "floor_area_m2": 96.0,
+   "region": "North West",
+   "postcode_district": "CH66",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 84
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00107",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in HX1",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1914,
+   "floor_area_m2": 79.0,
+   "region": "Yorkshire and The Humber",
+   "postcode_district": "HX1",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 61
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00108",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in HX4",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 2004,
+   "floor_area_m2": 92.0,
+   "region": "Yorkshire and The Humber",
+   "postcode_district": "HX4",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 72
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 100,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00109",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in SE22",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2004,
+   "floor_area_m2": 46.0,
+   "region": "London",
+   "postcode_district": "SE22",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 78
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00110",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in NR4",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 1971,
+   "floor_area_m2": 135.0,
+   "region": "East of England",
+   "postcode_district": "NR4",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 68
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 100,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00111",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in TS24",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1993,
+   "floor_area_m2": 72.0,
+   "region": "North East",
+   "postcode_district": "TS24",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 83
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 250,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 4.5,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00112",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in GL52",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 2025,
+   "floor_area_m2": 130.0,
+   "region": "South West",
+   "postcode_district": "GL52",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 87
+   },
+   "heating": {
+    "system": "heat_pump",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00113",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in SN14",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1993,
+   "floor_area_m2": 55.0,
+   "region": "South West",
+   "postcode_district": "SN14",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 74
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 100,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00114",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in DN2",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1914,
+   "floor_area_m2": 85.0,
+   "region": "Yorkshire and The Humber",
+   "postcode_district": "DN2",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 58
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 100,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00115",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in DN11",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 2026,
+   "floor_area_m2": 123.0,
+   "region": "Yorkshire and The Humber",
+   "postcode_district": "DN11",
+   "energy_rating": {
+    "band": "A",
+    "sap_score": 94
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00116",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in RM12",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1939,
+   "floor_area_m2": 29.0,
+   "region": "London",
+   "postcode_district": "RM12",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 61
+   },
+   "heating": {
+    "system": "electric_storage",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00117",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in SL6",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1971,
+   "floor_area_m2": 139.0,
+   "region": "South East",
+   "postcode_district": "SL6",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 72
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 300,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00118",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in LS19",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 1971,
+   "floor_area_m2": 126.0,
+   "region": "Yorkshire and The Humber",
+   "postcode_district": "LS19",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 58
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 25,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00119",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in SG4",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1999,
+   "floor_area_m2": 30.0,
+   "region": "East of England",
+   "postcode_district": "SG4",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 74
+   },
+   "heating": {
+    "system": "direct_electric",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00120",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in CA15",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1958,
+   "floor_area_m2": 85.0,
+   "region": "North West",
+   "postcode_district": "CA15",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 65
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 200,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00121",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in DT9",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 2004,
+   "floor_area_m2": 53.0,
+   "region": "South West",
+   "postcode_district": "DT9",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 81
+   },
+   "heating": {
+    "system": "community",
+    "fuel": "community"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 300,
+    "wall_type": "solid_insulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00122",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in WS14",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1958,
+   "floor_area_m2": 59.0,
+   "region": "West Midlands",
+   "postcode_district": "WS14",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 74
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 300,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00123",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in M5",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1958,
+   "floor_area_m2": 109.0,
+   "region": "North West",
+   "postcode_district": "M5",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 72
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 300,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00124",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in BB7",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1999,
+   "floor_area_m2": 51.0,
+   "region": "North West",
+   "postcode_district": "BB7",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 73
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 250,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00125",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in SS0",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2004,
+   "floor_area_m2": 46.0,
+   "region": "East of England",
+   "postcode_district": "SS0",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 72
+   },
+   "heating": {
+    "system": "direct_electric",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00126",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in E15",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1979,
+   "floor_area_m2": 51.0,
+   "region": "London",
+   "postcode_district": "E15",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 39
+   },
+   "heating": {
+    "system": "direct_electric",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 100,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "single",
+    "glazed_proportion_pct": 0.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "none",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00127",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in CF37",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1914,
+   "floor_area_m2": 79.0,
+   "region": "Wales",
+   "postcode_district": "CF37",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 54
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 100,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "single",
+    "glazed_proportion_pct": 0.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00128",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in HU19",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1971,
+   "floor_area_m2": 43.0,
+   "region": "Yorkshire and The Humber",
+   "postcode_district": "HU19",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 69
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 300,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00129",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in WF8",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1999,
+   "floor_area_m2": 60.0,
+   "region": "Yorkshire and The Humber",
+   "postcode_district": "WF8",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 69
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 50,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00130",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in NR34",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 1971,
+   "floor_area_m2": 134.0,
+   "region": "East of England",
+   "postcode_district": "NR34",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 69
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 75,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00131",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in CV21",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1914,
+   "floor_area_m2": 53.0,
+   "region": "West Midlands",
+   "postcode_district": "CV21",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 69
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 100,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00132",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in TN4",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1958,
+   "floor_area_m2": 81.0,
+   "region": "South East",
+   "postcode_district": "TN4",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 73
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 100,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00133",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in LE3",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1914,
+   "floor_area_m2": 90.0,
+   "region": "East Midlands",
+   "postcode_district": "LE3",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 60
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 200,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00134",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in CF64",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1958,
+   "floor_area_m2": 141.0,
+   "region": "Wales",
+   "postcode_district": "CF64",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 63
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 0,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00135",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in DL7",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2004,
+   "floor_area_m2": 45.0,
+   "region": "Yorkshire and The Humber",
+   "postcode_district": "DL7",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 76
+   },
+   "heating": {
+    "system": "electric_storage",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 250,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "none",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00136",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in OX26",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2015,
+   "floor_area_m2": 56.0,
+   "region": "South East",
+   "postcode_district": "OX26",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 80
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00137",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in B80",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2004,
+   "floor_area_m2": 42.0,
+   "region": "West Midlands",
+   "postcode_district": "B80",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 82
+   },
+   "heating": {
+    "system": "electric_storage",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "dwelling_above",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "none",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00138",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in PO9",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 1958,
+   "floor_area_m2": 72.0,
+   "region": "South East",
+   "postcode_district": "PO9",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 73
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 200,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00139",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in NG11",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 2022,
+   "floor_area_m2": 96.0,
+   "region": "East Midlands",
+   "postcode_district": "NG11",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 83
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00140",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in HU15",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 2015,
+   "floor_area_m2": 79.0,
+   "region": "Yorkshire and The Humber",
+   "postcode_district": "HU15",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 78
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 250,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00141",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in SR7",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1979,
+   "floor_area_m2": 99.0,
+   "region": "North East",
+   "postcode_district": "SR7",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 75
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 250,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00142",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "semi detached in SO51",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "semi_detached",
+   "year_built": 2017,
+   "floor_area_m2": 107.0,
+   "region": "South East",
+   "postcode_district": "SO51",
+   "energy_rating": {
+    "band": "B",
+    "sap_score": 84
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "unknown",
+    "loft_mm": null,
+    "wall_type": "unknown"
+   },
+   "glazing": {
+    "type": "triple",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "smart_zoned",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00143",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in N18",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1939,
+   "floor_area_m2": 33.0,
+   "region": "London",
+   "postcode_district": "N18",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 61
+   },
+   "heating": {
+    "system": "community",
+    "fuel": "community"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 0,
+    "wall_type": "solid_uninsulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00144",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in IP9",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 1986,
+   "floor_area_m2": 323.0,
+   "region": "East of England",
+   "postcode_district": "IP9",
+   "energy_rating": {
+    "band": "D",
+    "sap_score": 65
+   },
+   "heating": {
+    "system": "oil_boiler",
+    "fuel": "oil"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 250,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00145",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "detached in LE9",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "detached",
+   "year_built": 1971,
+   "floor_area_m2": 143.0,
+   "region": "East Midlands",
+   "postcode_district": "LE9",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 72
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 250,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00146",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in E1",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 1958,
+   "floor_area_m2": 64.0,
+   "region": "London",
+   "postcode_district": "E1",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 50
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "flat",
+    "loft_mm": null,
+    "wall_type": "solid_insulated"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00147",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "terraced in SR5",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "terraced",
+   "year_built": 1890,
+   "floor_area_m2": 93.0,
+   "region": "North East",
+   "postcode_district": "SR5",
+   "energy_rating": {
+    "band": "E",
+    "sap_score": 40
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "flat",
+    "loft_mm": null,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00148",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "bungalow in PE24",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "bungalow",
+   "year_built": 1958,
+   "floor_area_m2": 75.0,
+   "region": "East Midlands",
+   "postcode_district": "PE24",
+   "energy_rating": {
+    "band": "F",
+    "sap_score": 27
+   },
+   "heating": {
+    "system": "electric_storage",
+    "fuel": "electricity"
+   },
+   "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 200,
+    "wall_type": "cavity_unfilled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "none",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  },
+  {
+   "property_id": "EPC-T00149",
+   "customer_id": null,
+   "data_label": "EPC open data, held-out test split, address removed (OGL v3.0)",
+   "display_name": "flat in IG3",
+   "scenario_note": "Real EPC record (no meter data: baseline energy is modelled)",
+   "property_type": "flat",
+   "year_built": 2009,
+   "floor_area_m2": 47.0,
+   "region": "London",
+   "postcode_district": "IG3",
+   "energy_rating": {
+    "band": "C",
+    "sap_score": 79
+   },
+   "heating": {
+    "system": "condensing_gas_boiler",
+    "fuel": "gas"
+   },
+   "insulation": {
+    "roof_type": "flat",
+    "loft_mm": null,
+    "wall_type": "cavity_filled"
+   },
+   "glazing": {
+    "type": "double",
+    "glazed_proportion_pct": 100.0
+   },
+   "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false
+   },
+   "smart_controls": "programmer_roomstat_trvs",
+   "current_value": {},
+   "energy_usage": [],
+   "constraints": {},
+   "completed_retrofits": []
+  }
+ ]
+}

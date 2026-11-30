@@ -1,0 +1,12 @@
+{
+  "config": "stack",
+  "lightgbm_backend": "lightgbm",
+  "stack_active": true,
+  "n": 500,
+  "latency_s": {
+    "p50": 0.3890646669999569,
+    "p95": 0.6082230430000322,
+    "max": 0.8726292359999661
+  },
+  "api_vs_batch_sap_max_abs_diff": 12.894858287593394
+}

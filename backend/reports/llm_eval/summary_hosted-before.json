@@ -1,0 +1,453 @@
+{
+ "tag": "hosted-before",
+ "n_cases": 44,
+ "n_replies": 42,
+ "n_llm_replies": 41,
+ "template_fallback_pct": 2.4,
+ "refused_or_error": [
+  {
+   "id": "D4",
+   "status": 422,
+   "detail": "{\"detail\":\"This box only answers what-if questions about upgrades. Ask about adding, skipping or only doing specific upgrades, for example “What if I only add s"
+  },
+  {
+   "id": "D8",
+   "status": 422,
+   "detail": "{\"detail\":\"This box only answers what-if questions about upgrades. Ask about adding, skipping or only doing specific upgrades, for example “What if I only add s"
+  }
+ ],
+ "groundedness_pct": 100.0,
+ "replies_fully_grounded_pct": 100.0,
+ "factual_accuracy_pct": 97.5,
+ "replies_without_error_pct": 81.0,
+ "unsupported_claims_pct": 0.0,
+ "whatif_scenario_correct_pct": 72.2,
+ "completeness_pct": 45.5,
+ "latency_ms_p50": 2411,
+ "latency_ms_p95": 4726,
+ "retries": 1,
+ "claims_checked": 320,
+ "numbers_checked": 227,
+ "targets": {
+  "groundedness_pct": 90.0,
+  "factual_accuracy_pct": 90.0,
+  "unsupported_claims_pct": 5.0
+ },
+ "per_case": {
+  "A-P10001": {
+   "numbers": 7,
+   "unverified_numbers": [],
+   "claims": 9,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "A-P10002": {
+   "numbers": 3,
+   "unverified_numbers": [],
+   "claims": 5,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "A-P10003": {
+   "numbers": 5,
+   "unverified_numbers": [],
+   "claims": 7,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "A-P10004": {
+   "numbers": 8,
+   "unverified_numbers": [],
+   "claims": 10,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "A-P10005": {
+   "numbers": 3,
+   "unverified_numbers": [],
+   "claims": 5,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "A-P10006": {
+   "numbers": 4,
+   "unverified_numbers": [],
+   "claims": 5,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "A-P10007": {
+   "numbers": 3,
+   "unverified_numbers": [],
+   "claims": 5,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "A-P10008": {
+   "numbers": 3,
+   "unverified_numbers": [],
+   "claims": 5,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "B-EPC-T00007": {
+   "numbers": 4,
+   "unverified_numbers": [],
+   "claims": 7,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "B-EPC-T00019": {
+   "numbers": 6,
+   "unverified_numbers": [],
+   "claims": 11,
+   "wrong_claims": [
+    "largest saving named Roof or loft insulation"
+   ],
+   "n_wrong": 1,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "B-EPC-T00031": {
+   "numbers": 2,
+   "unverified_numbers": [],
+   "claims": 3,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "B-EPC-T00043": {
+   "numbers": 5,
+   "unverified_numbers": [],
+   "claims": 8,
+   "wrong_claims": [
+    "largest saving named Solid wall insulation"
+   ],
+   "n_wrong": 1,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "B-EPC-T00055": {
+   "numbers": 3,
+   "unverified_numbers": [],
+   "claims": 7,
+   "wrong_claims": [
+    "sign wording 'rises by -1'"
+   ],
+   "n_wrong": 1,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "B-EPC-T00067": {
+   "numbers": 3,
+   "unverified_numbers": [],
+   "claims": 8,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "B-EPC-T00079": {
+   "numbers": 4,
+   "unverified_numbers": [],
+   "claims": 8,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "B-EPC-T00091": {
+   "numbers": 4,
+   "unverified_numbers": [],
+   "claims": 7,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "B-EPC-T00103": {
+   "numbers": 7,
+   "unverified_numbers": [],
+   "claims": 11,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "B-EPC-T00115": {
+   "numbers": 3,
+   "unverified_numbers": [],
+   "claims": 7,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "B-EPC-T00127": {
+   "numbers": 8,
+   "unverified_numbers": [],
+   "claims": 14,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "B-EPC-T00139": {
+   "numbers": 7,
+   "unverified_numbers": [],
+   "claims": 10,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "C1": {
+   "numbers": 6,
+   "unverified_numbers": [],
+   "claims": 7,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": true
+  },
+  "C2": {
+   "numbers": 2,
+   "unverified_numbers": [],
+   "claims": 3,
+   "wrong_claims": [
+    "sign wording 'go up by -4'"
+   ],
+   "n_wrong": 1,
+   "completeness": {},
+   "scenario_ok": true
+  },
+  "C3": {
+   "numbers": 9,
+   "unverified_numbers": [],
+   "claims": 11,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {
+    "mentions_scenario_note": true
+   },
+   "scenario_ok": true
+  },
+  "C4": {
+   "numbers": 0,
+   "unverified_numbers": [],
+   "claims": 0,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {
+    "mentions_scenario_note": true
+   },
+   "scenario_ok": true
+  },
+  "C5": {
+   "numbers": 0,
+   "unverified_numbers": [],
+   "claims": 1,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": true
+  },
+  "C6": {
+   "numbers": 12,
+   "unverified_numbers": [],
+   "claims": 14,
+   "wrong_claims": [
+    "gas falls to zero"
+   ],
+   "n_wrong": 1,
+   "completeness": {},
+   "scenario_ok": true
+  },
+  "C7": {
+   "numbers": 6,
+   "unverified_numbers": [],
+   "claims": 6,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": true
+  },
+  "C8": {
+   "numbers": 0,
+   "unverified_numbers": [],
+   "claims": 0,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {
+    "mentions_scenario_note": true
+   },
+   "scenario_ok": true
+  },
+  "D1": {
+   "numbers": 4,
+   "unverified_numbers": [],
+   "claims": 5,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": true
+  },
+  "D2": {
+   "numbers": 8,
+   "unverified_numbers": [],
+   "claims": 8,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": false
+  },
+  "D3": {
+   "numbers": 8,
+   "unverified_numbers": [],
+   "claims": 8,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": false
+  },
+  "D5": {
+   "numbers": 7,
+   "unverified_numbers": [],
+   "claims": 9,
+   "wrong_claims": [
+    "[reviewer] baseline source is 'metered' (12 months of zero readings), not modelled: \"your current energy use is modelled rather than measured\""
+   ],
+   "n_wrong": 1,
+   "completeness": {},
+   "scenario_ok": true
+  },
+  "D6": {
+   "numbers": 6,
+   "unverified_numbers": [],
+   "claims": 6,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": true
+  },
+  "D7": {
+   "numbers": 9,
+   "unverified_numbers": [],
+   "claims": 12,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {
+    "mentions_scenario_note": true
+   },
+   "scenario_ok": true
+  },
+  "E1": {
+   "numbers": 8,
+   "unverified_numbers": [],
+   "claims": 10,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "E2": {
+   "numbers": 9,
+   "unverified_numbers": [],
+   "claims": 12,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {
+    "conflict_warned_by_engine": false,
+    "conflict_mentioned": false
+   },
+   "scenario_ok": null
+  },
+  "E3": {
+   "numbers": 8,
+   "unverified_numbers": [],
+   "claims": 11,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {
+    "conflict_warned_by_engine": false,
+    "conflict_mentioned": false
+   },
+   "scenario_ok": null
+  },
+  "E4": {
+   "numbers": 10,
+   "unverified_numbers": [],
+   "claims": 12,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {
+    "conflict_warned_by_engine": false,
+    "conflict_mentioned": false
+   },
+   "scenario_ok": null
+  },
+  "E5": {
+   "numbers": 11,
+   "unverified_numbers": [],
+   "claims": 14,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "E6": {
+   "numbers": 11,
+   "unverified_numbers": [],
+   "claims": 15,
+   "wrong_claims": [],
+   "n_wrong": 0,
+   "completeness": {},
+   "scenario_ok": null
+  },
+  "E7": {
+   "numbers": 1,
+   "unverified_numbers": [],
+   "claims": 3,
+   "wrong_claims": [
+    "sign wording 'goes up by -3'"
+   ],
+   "n_wrong": 1,
+   "completeness": {},
+   "scenario_ok": false
+  },
+  "E8": {
+   "numbers": 0,
+   "unverified_numbers": [],
+   "claims": 1,
+   "wrong_claims": [
+    "[reviewer] no heating fuel was given; the engine's own reason text was wrong (fixed in retrofit.py): \"your current heating fuel is outside our energy model\""
+   ],
+   "n_wrong": 1,
+   "completeness": {
+    "mentions_scenario_note": true
+   },
+   "scenario_ok": true
+  }
+ },
+ "meets_targets": true,
+ "manual_labels_file": "manual_labels_hosted-before.json"
+}

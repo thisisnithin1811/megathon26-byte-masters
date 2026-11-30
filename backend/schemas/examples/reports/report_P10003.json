@@ -1,0 +1,359 @@
+{
+  "meta": {
+    "report_id": "05f93e9c-4178-42c6-a33d-543af9dd48fd",
+    "property_id": "P10003",
+    "generated_at": "2026-10-10T20:52:07+00:00",
+    "data_as_of": "2026-09",
+    "data_label": "synthetic demo record",
+    "methods": {
+      "score": "implemented",
+      "annualisation": "implemented",
+      "energy_model": "implemented",
+      "feasibility": "implemented",
+      "savings": "implemented",
+      "carbon": "implemented",
+      "value": "implemented",
+      "rating_after": "implemented",
+      "explanation_llm": "implemented",
+      "explanation_template": "implemented",
+      "memory": "implemented",
+      "seasonal_profiles": "placeholder"
+    },
+    "disclaimer": "All savings, carbon and value figures are model estimates, not guarantees, advice or valuations. Built on public UK open data (EPC, NEED, HM Land Registry, DESNZ) and labelled synthetic demo homes; no real customer data is used."
+  },
+  "property_summary": {
+    "property_type": "detached",
+    "year_built": "2005",
+    "floor_area_m2": "240",
+    "region": "South East",
+    "postcode_district": "GU1",
+    "epc_band": "C",
+    "epc_band_source": "recorded",
+    "heating": "condensing_gas_boiler"
+  },
+  "data_quality": {
+    "months_available": 12,
+    "months_missing": [],
+    "annualisation": "electricity: 12/12 months summed; gas: 12/12 months summed",
+    "imputed_fields": [],
+    "warnings": [],
+    "scenario_notes": []
+  },
+  "baseline_energy": {
+    "electricity_kwh_yr": 6165.3,
+    "gas_kwh_yr": 21186.8,
+    "purchased_kwh_yr": 27352.1,
+    "demand_kwh_yr": 27352.1,
+    "intensity_kwh_m2": 114.0,
+    "source": "metered",
+    "modelled_range_10_90": null,
+    "space_heating_kwh_yr": 14544.4,
+    "gas_space_heating_kwh_yr": 14544.4,
+    "gas_space_heating_method": "summer baseline (annual - 12 x mean Jun-Aug)"
+  },
+  "green_home_score": {
+    "score": 64,
+    "score_unrounded": 63.85,
+    "classification": "Moderate",
+    "score_range": {
+      "low": 64,
+      "high": 64
+    },
+    "components": [
+      {
+        "key": "energy_efficiency",
+        "label": "Energy efficiency (EPC rating)",
+        "weight": 0.25,
+        "sub_score": 72.0,
+        "contribution": 18.0,
+        "points_lost": 7.0,
+        "input_summary": "SAP 72 (band C)",
+        "imputed": false
+      },
+      {
+        "key": "consumption_intensity",
+        "label": "Energy use per m²",
+        "weight": 0.2,
+        "sub_score": 78.4,
+        "contribution": 15.68,
+        "points_lost": 4.32,
+        "input_summary": "114 kWh/m²/yr",
+        "imputed": false
+      },
+      {
+        "key": "insulation",
+        "label": "Insulation",
+        "weight": 0.15,
+        "sub_score": 97.7,
+        "contribution": 14.66,
+        "points_lost": 0.34,
+        "input_summary": "loft 250 mm; cavity filled",
+        "imputed": false
+      },
+      {
+        "key": "heating_system",
+        "label": "Heating system",
+        "weight": 0.15,
+        "sub_score": 33.4,
+        "contribution": 5.01,
+        "points_lost": 9.99,
+        "input_summary": "condensing gas boiler (0.217 kg CO₂e per kWh of heat)",
+        "imputed": false
+      },
+      {
+        "key": "glazing",
+        "label": "Windows and glazing",
+        "weight": 0.1,
+        "sub_score": 80.0,
+        "contribution": 8.0,
+        "points_lost": 2.0,
+        "input_summary": "double glazing",
+        "imputed": false
+      },
+      {
+        "key": "renewables",
+        "label": "Renewable energy",
+        "weight": 0.1,
+        "sub_score": 0.0,
+        "contribution": 0.0,
+        "points_lost": 10.0,
+        "input_summary": "No solar PV",
+        "imputed": false
+      },
+      {
+        "key": "smart_controls",
+        "label": "Smart energy management",
+        "weight": 0.05,
+        "sub_score": 50.0,
+        "contribution": 2.5,
+        "points_lost": 2.5,
+        "input_summary": "programmer room thermostat",
+        "imputed": false
+      }
+    ]
+  },
+  "poor_performance": {
+    "is_poor": false,
+    "key_issues": [
+      {
+        "code": "NO_RENEWABLES",
+        "text": "No renewable generation: No solar PV"
+      }
+    ]
+  },
+  "improvement_potential": {
+    "available": true,
+    "pct": 57.8,
+    "reason": null
+  },
+  "recommendations": [
+    {
+      "rank": 1,
+      "retrofit_id": "smart_thermostat",
+      "name": "Heating controls upgrade (smart thermostat, room thermostat and TRVs)",
+      "suitability": "High",
+      "reason": "Basic controls waste heat; a smart thermostat with a room thermostat and TRVs heats rooms only when needed. EPC assessors recommended this for 50% of similar homes.",
+      "order_rationale": "Low-cost control upgrade: works with the current or a new heating system.",
+      "individual_saving": {
+        "electricity_kwh": 0.0,
+        "gas_kwh": 737.5,
+        "total_kwh": 737.5
+      },
+      "indicative_cost_gbp": {
+        "low": 330.0,
+        "high": 430.0
+      },
+      "cost_source": "EPC recommendations 2021-2026 'indicative_cost' (count-weighted median low/high over all recommendation rows)",
+      "model_probability": 0.5012159264840974,
+      "impact_source": "Home-specific: EPC heating-demand model, today's controls vs full standard controls (programmer, room thermostat and TRVs; RdSAP's level for a smart thermostat), scaled by k=0.82. The EPC top level 'time and temperature zone control' is NOT used as the target: it occurs mostly in new builds, so its learned effect is confounded. Extra savings from smart features (learning, occupancy) are not measurable in our data.",
+      "method_status": "implemented"
+    },
+    {
+      "rank": 2,
+      "retrofit_id": "heat_pump",
+      "name": "Air source heat pump",
+      "suitability": "High",
+      "reason": "Replaces the current heating with a heat pump. Gas use falls to zero but electricity use rises. There is space for the unit, and it would replace a higher-carbon heating system.",
+      "order_rationale": "Fit after insulation, so the heat pump can be smaller and runs more efficiently.",
+      "individual_saving": {
+        "electricity_kwh": -6356.0,
+        "gas_kwh": 21186.8,
+        "total_kwh": 14830.8
+      },
+      "indicative_cost_gbp": {
+        "median": 13041
+      },
+      "cost_source": "Median installed cost of an air source heat pump under the Boiler Upgrade Scheme, before grant (Nesta analysis of DESNZ BUS statistics, 'Four years of the Boiler Upgrade Scheme in four charts'). Not from our datasets.",
+      "model_probability": null,
+      "impact_source": "Per-fuel physics: heat delivered = gas x 0.84 (typical fossil heating efficiency quoted by the Heat Pump Association from the DESNZ Electrification of Heat demonstration); added electricity = heat / 2.80 (median air-source heat pump SPF, H4 boundary, Electrification of Heat interim data, Energy Systems Catapult). Not measured in our datasets.",
+      "method_status": "implemented"
+    },
+    {
+      "rank": 3,
+      "retrofit_id": "solar_pv",
+      "name": "Solar panels (PV)",
+      "suitability": "Medium",
+      "reason": "East or west facing roof: works, with lower output. EPC assessors recommended this for 98% of similar homes.",
+      "order_rationale": "Add last: it then offsets the electricity that a heat pump adds.",
+      "individual_saving": {
+        "electricity_kwh": 770.0,
+        "gas_kwh": 0.0,
+        "total_kwh": 770.0
+      },
+      "indicative_cost_gbp": {
+        "low": 4100.0,
+        "high": 6100.0
+      },
+      "cost_source": "EPC recommendations 2021-2026 'indicative_cost' (count-weighted median low/high over all recommendation rows) (EPC recommendation is typically a 2.5 kWp system)",
+      "model_probability": 0.9762733912252193,
+      "impact_source": "METERED: NEED before/after effect of PV installs on annual grid electricity (12.5% of annual grid electricity, 95% CI 8.5-16.3%, n=280). System size is not recorded in NEED; the 4 kWp target is used only for the score and rating.",
+      "method_status": "implemented"
+    }
+  ],
+  "excluded_retrofits": [
+    {
+      "retrofit_id": "loft_insulation",
+      "name": "Roof or loft insulation (to 270 mm)",
+      "reason": "Loft already has 250 mm of insulation."
+    },
+    {
+      "retrofit_id": "cavity_wall_insulation",
+      "name": "Cavity wall insulation",
+      "reason": "Walls are not unfilled cavity walls."
+    },
+    {
+      "retrofit_id": "solid_wall_insulation",
+      "name": "Solid wall insulation (internal or external)",
+      "reason": "Walls are not uninsulated solid walls."
+    },
+    {
+      "retrofit_id": "double_glazing",
+      "name": "Double glazing",
+      "reason": "Already fully double or triple glazed."
+    }
+  ],
+  "package": {
+    "retrofits": [
+      "smart_thermostat",
+      "heat_pump",
+      "solar_pv"
+    ],
+    "after_energy": {
+      "electricity_kwh": 11530.0,
+      "gas_kwh": 0.0,
+      "total_kwh": 11530.0
+    },
+    "savings": {
+      "electricity_kwh": -5364.7,
+      "gas_kwh": 21186.8,
+      "total_kwh": 15822.1
+    },
+    "sum_of_individual_kwh": 16338.3,
+    "interaction_adjustment_kwh": -516.2,
+    "steps": [
+      {
+        "retrofit": "smart_thermostat",
+        "space_heating_reduction_frac": 0.0507
+      },
+      {
+        "retrofit": "heat_pump",
+        "scop": 2.8,
+        "boiler_efficiency": 0.84
+      },
+      {
+        "retrofit": "solar_pv",
+        "grid_import_reduction_frac": 0.1249
+      }
+    ],
+    "label": "Estimate, not a guarantee"
+  },
+  "carbon": {
+    "available": true,
+    "factors": [
+      {
+        "fuel": "electricity",
+        "kg_co2e_per_kwh": 0.14395,
+        "source": "DESNZ UK Government GHG Conversion Factors for Company Reporting 2026, flat file (ghg-conversion-factors-2026-flat-format-revised.xlsx), sheet 'Factors by Category'",
+        "status": "verified_official"
+      },
+      {
+        "fuel": "gas",
+        "kg_co2e_per_kwh": 0.18231,
+        "source": "DESNZ UK Government GHG Conversion Factors for Company Reporting 2026, flat file (ghg-conversion-factors-2026-flat-format-revised.xlsx), sheet 'Factors by Category'",
+        "status": "verified_official"
+      },
+      {
+        "fuel": "oil",
+        "kg_co2e_per_kwh": 0.24677,
+        "source": "DESNZ UK Government GHG Conversion Factors for Company Reporting 2026, flat file (ghg-conversion-factors-2026-flat-format-revised.xlsx), sheet 'Factors by Category'",
+        "status": "verified_official"
+      },
+      {
+        "fuel": "lpg",
+        "kg_co2e_per_kwh": 0.2145,
+        "source": "DESNZ UK Government GHG Conversion Factors for Company Reporting 2026, flat file (ghg-conversion-factors-2026-flat-format-revised.xlsx), sheet 'Factors by Category'",
+        "status": "verified_official"
+      }
+    ],
+    "per_fuel": [
+      {
+        "fuel": "electricity",
+        "delta_kwh": -5364.7,
+        "delta_kg_co2e": -772.2
+      },
+      {
+        "fuel": "gas",
+        "delta_kwh": 21186.8,
+        "delta_kg_co2e": 3862.6
+      }
+    ],
+    "total_kg_co2e_yr": 3090.3,
+    "total_t_co2e_yr": 3.09,
+    "formula": "dC = dE_elec x EF_elec + dE_gas x EF_gas, with dE = baseline - after (kWh/yr)",
+    "label": "Estimate, not a guarantee"
+  },
+  "score_after": {
+    "score": 93,
+    "classification": "Highly efficient",
+    "sap_after": 81.5,
+    "method_status": "implemented"
+  },
+  "property_value": {
+    "available": true,
+    "baseline_gbp": 920000,
+    "baseline_source": "placeholder baseline (synthetic)",
+    "rating_before": "C",
+    "rating_after": "B",
+    "sap_before": 72.0,
+    "sap_after": 81.5,
+    "uplift_pct": {
+      "low": 1.6,
+      "high": 4.3
+    },
+    "value_range_gbp": {
+      "low": 934400.0,
+      "high": 959900.0
+    },
+    "method_status": "implemented",
+    "caveat": "Indicative estimate of potential value impact, based on relationships between EPC ratings and sale prices in HM Land Registry data (2023-2026). It is not a valuation and does not prove that retrofits cause a price rise. Location, size, type and market conditions also matter."
+  },
+  "customer_memory": {
+    "customer_id": "C10003",
+    "rejected_retrofits": [],
+    "notes": [],
+    "effect": []
+  },
+  "explanation": {
+    "text": "Your home scores 64 out of 100, which puts it in the Moderate group. The biggest gaps are renewable energy (10 points short) and heating system (10 points short). In this order, we suggest: heating controls upgrade (smart thermostat, room thermostat and TRVs), then air source heat pump, then solar panels (PV). Together these could cut gas use by 21,187 kWh and raise electricity use by 5,365 kWh a year, a net change of about 15,822 kWh saved. Electricity goes up because the heat pump runs on electricity in place of gas. That is 57.8% less energy bought from the grid and gas network. The estimated carbon reduction is 3.09 tonnes of CO₂e a year. After the upgrades, the score could rise to about 93 out of 100. As an indicative range only, the value could move from £920,000 to £934,400–£959,900 (1.6–4.3%). All figures are estimates, not guarantees.",
+    "generator": "template",
+    "question": null,
+    "grounding": {
+      "numbers_found": 16,
+      "numbers_verified": 16,
+      "grounded_pct": 100.0,
+      "unsupported": []
+    },
+    "model": null,
+    "attempts": []
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "properties": {
+    "property_id": {
+      "title": "Property Id",
+      "type": "string"
+    },
+    "property_type": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Property Type"
+    },
+    "region": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Region"
+    },
+    "score": {
+      "title": "Score",
+      "type": "integer"
+    },
+    "classification": {
+      "enum": [
+        "Highly efficient",
+        "Good",
+        "Moderate",
+        "Poor",
+        "Very poor"
+      ],
+      "title": "Classification",
+      "type": "string"
+    },
+    "improvement_potential_pct": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Improvement Potential Pct"
+    },
+    "baseline_source": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Baseline Source"
+    },
+    "key_issues": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Key Issues",
+      "type": "array"
+    },
+    "top_retrofits": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Top Retrofits",
+      "type": "array"
+    }
+  },
+  "required": [
+    "property_id",
+    "property_type",
+    "region",
+    "score",
+    "classification",
+    "improvement_potential_pct",
+    "key_issues",
+    "top_retrofits"
+  ],
+  "title": "PortfolioRow",
+  "type": "object"
+}

@@ -1,0 +1,67 @@
+{
+  "features": [
+    "ptype",
+    "year_built",
+    "floor_area",
+    "region",
+    "wall_construction",
+    "wall_insulated",
+    "roof_type",
+    "loft_mm",
+    "glazing_level",
+    "glazing_coverage",
+    "heat_system",
+    "main_fuel",
+    "controls_level",
+    "pv_pct",
+    "solar_thermal",
+    "lodgement_year"
+  ],
+  "categorical": [
+    "ptype",
+    "region",
+    "wall_construction",
+    "roof_type",
+    "heat_system",
+    "main_fuel"
+  ],
+  "monotone_sap": {
+    "wall_insulated": 1,
+    "loft_mm": 1,
+    "glazing_level": 1,
+    "glazing_coverage": 1,
+    "controls_level": 1,
+    "pv_pct": 1,
+    "solar_thermal": 1
+  },
+  "measures": {
+    "loft_insulation": [
+      "5"
+    ],
+    "cavity_wall_insulation": [
+      "6"
+    ],
+    "solid_wall_insulation": [
+      "7"
+    ],
+    "double_glazing": [
+      "8",
+      "9",
+      "56"
+    ],
+    "smart_heating_controls": [
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18"
+    ],
+    "solar_pv": [
+      "34"
+    ]
+  },
+  "seed": 42
+}

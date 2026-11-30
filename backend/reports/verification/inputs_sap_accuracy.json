@@ -1,0 +1,11 @@
+{
+  "n": 20000,
+  "lightgbm_backend": "lightgbm",
+  "mae_full_epc_features": 4.011150622209113,
+  "mae_api_input": 4.471246540944284,
+  "mae_api_input_with_true_lodgement_year": 4.22141932475301,
+  "mae_api_input_with_true_year_and_full_wall_roof_types": 4.014389157991121,
+  "share_homes_with_inexpressible_wall_or_roof": 0.22275,
+  "mae_on_those_homes_api_input": 3.893408985959625,
+  "mae_on_those_homes_full_types": 3.145742202561753
+}

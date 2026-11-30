@@ -1,0 +1,260 @@
+{
+  "checks": [
+    {
+      "area": "EPC rating (SAP)",
+      "metric": "MAE points [hosted_lgb_only]",
+      "deployed": 4.032983712989912,
+      "baseline": 6.547260517048402,
+      "beats_baseline": true,
+      "reproduces_report": true,
+      "note": ""
+    },
+    {
+      "area": "EPC rating (SAP)",
+      "metric": "MAE points [local_stack]",
+      "deployed": 4.017429870763718,
+      "baseline": 6.547260517048402,
+      "beats_baseline": true,
+      "reproduces_report": true,
+      "note": ""
+    },
+    {
+      "area": "EPC rating (SAP)",
+      "metric": "same band [hosted]",
+      "deployed": 0.7015260298654146,
+      "baseline": 0.5674374163959488,
+      "beats_baseline": true,
+      "reproduces_report": null,
+      "note": ""
+    },
+    {
+      "area": "Heating demand",
+      "metric": "MAE log [hosted_lgb_only]",
+      "deployed": 0.1636730946905454,
+      "baseline": 0.4034837490136612,
+      "beats_baseline": true,
+      "reproduces_report": true,
+      "note": ""
+    },
+    {
+      "area": "Heating demand",
+      "metric": "MAE log [local_stack]",
+      "deployed": 0.1629607425383849,
+      "baseline": 0.4034837490136612,
+      "beats_baseline": true,
+      "reproduces_report": true,
+      "note": ""
+    },
+    {
+      "area": "Retrofit relevance",
+      "metric": "AUC loft_insulation",
+      "deployed": 0.9789470406972338,
+      "baseline": 0.8703715266888618,
+      "beats_baseline": true,
+      "reproduces_report": true,
+      "note": ""
+    },
+    {
+      "area": "Retrofit relevance",
+      "metric": "AUC cavity_wall_insulation",
+      "deployed": 0.9806658433541701,
+      "baseline": 0.8572909939817646,
+      "beats_baseline": true,
+      "reproduces_report": true,
+      "note": ""
+    },
+    {
+      "area": "Retrofit relevance",
+      "metric": "AUC solid_wall_insulation",
+      "deployed": 0.9865710209357819,
+      "baseline": 0.9452497294724558,
+      "beats_baseline": true,
+      "reproduces_report": true,
+      "note": ""
+    },
+    {
+      "area": "Retrofit relevance",
+      "metric": "AUC double_glazing",
+      "deployed": 0.9513767088414111,
+      "baseline": 0.6938293864950847,
+      "beats_baseline": true,
+      "reproduces_report": true,
+      "note": ""
+    },
+    {
+      "area": "Retrofit relevance",
+      "metric": "AUC smart_heating_controls",
+      "deployed": 0.9855625712630379,
+      "baseline": 0.8744561805252269,
+      "beats_baseline": true,
+      "reproduces_report": true,
+      "note": ""
+    },
+    {
+      "area": "Retrofit relevance",
+      "metric": "AUC solar_pv",
+      "deployed": 0.9895905022452619,
+      "baseline": 0.9272778498329819,
+      "beats_baseline": true,
+      "reproduces_report": true,
+      "note": ""
+    },
+    {
+      "area": "Metered energy fallback",
+      "metric": "MAE kWh electricity",
+      "deployed": 1565.570031610885,
+      "baseline": 1607.083457083457,
+      "beats_baseline": true,
+      "reproduces_report": true,
+      "note": ""
+    },
+    {
+      "area": "Metered energy fallback",
+      "metric": "MdAPE % electricity",
+      "deployed": 38.09296498502032,
+      "baseline": 39.53488372093023,
+      "beats_baseline": true,
+      "reproduces_report": null,
+      "note": ""
+    },
+    {
+      "area": "Metered energy fallback",
+      "metric": "MAE kWh gas",
+      "deployed": 4109.9904786283505,
+      "baseline": 4360.767824497258,
+      "beats_baseline": true,
+      "reproduces_report": true,
+      "note": ""
+    },
+    {
+      "area": "Metered energy fallback",
+      "metric": "MdAPE % gas",
+      "deployed": 30.61765797945062,
+      "baseline": 32.55813953488372,
+      "beats_baseline": true,
+      "reproduces_report": null,
+      "note": ""
+    },
+    {
+      "area": "Property value",
+      "metric": "MAPE % [hosted_lgb_only]",
+      "deployed": 17.362608667830816,
+      "baseline": 26.74232569740176,
+      "beats_baseline": true,
+      "reproduces_report": true,
+      "note": ""
+    },
+    {
+      "area": "Property value",
+      "metric": "MAPE % [local_stack]",
+      "deployed": 17.244491689475684,
+      "baseline": 26.74232569740176,
+      "beats_baseline": true,
+      "reproduces_report": true,
+      "note": ""
+    },
+    {
+      "area": "End-to-end ranking",
+      "metric": "Spearman IP vs EPC ref [stack]",
+      "deployed": 0.41428557809541244,
+      "baseline": 0.2656915165383582,
+      "beats_baseline": true,
+      "reproduces_report": null,
+      "note": ""
+    },
+    {
+      "area": "End-to-end rating after plan",
+      "metric": "MAE vs EPC potential [stack]",
+      "deployed": 5.777399999999999,
+      "baseline": 13.98,
+      "beats_baseline": true,
+      "reproduces_report": null,
+      "note": ""
+    },
+    {
+      "area": "End-to-end ranking",
+      "metric": "Spearman IP vs EPC ref [lgb_only]",
+      "deployed": 0.4092295911893863,
+      "baseline": 0.2656915165383582,
+      "beats_baseline": true,
+      "reproduces_report": null,
+      "note": ""
+    },
+    {
+      "area": "End-to-end rating after plan",
+      "metric": "MAE vs EPC potential [lgb_only]",
+      "deployed": 5.842,
+      "baseline": 13.98,
+      "beats_baseline": true,
+      "reproduces_report": null,
+      "note": ""
+    },
+    {
+      "area": "End-to-end ranking",
+      "metric": "Spearman IP vs EPC ref [lite]",
+      "deployed": 0.4092295911893863,
+      "baseline": 0.2656915165383582,
+      "beats_baseline": true,
+      "reproduces_report": null,
+      "note": ""
+    },
+    {
+      "area": "End-to-end rating after plan",
+      "metric": "MAE vs EPC potential [lite]",
+      "deployed": 5.842,
+      "baseline": 13.98,
+      "beats_baseline": true,
+      "reproduces_report": null,
+      "note": ""
+    }
+  ],
+  "pipeline": {
+    "stack": {
+      "n": 1000,
+      "spearman_ip_vs_epc_ref": 0.41428557809541244,
+      "spearman_baseline_worse_sap": 0.2656915165383582,
+      "sap_after_mae_vs_epc_potential": 5.777399999999999,
+      "baseline_no_change_mae": 13.98,
+      "latency_p95_s_max_over_chunks": 0.6082230430000322,
+      "latency_p50_s_median_over_chunks": 0.39264428799992857,
+      "api_vs_batch_sap_max_abs_diff": 12.894858287593394
+    },
+    "lgb_only": {
+      "n": 1000,
+      "spearman_ip_vs_epc_ref": 0.4092295911893863,
+      "spearman_baseline_worse_sap": 0.2656915165383582,
+      "sap_after_mae_vs_epc_potential": 5.842,
+      "baseline_no_change_mae": 13.98,
+      "latency_p95_s_max_over_chunks": 0.40363590499994184,
+      "latency_p50_s_median_over_chunks": 0.26006412149990865,
+      "api_vs_batch_sap_max_abs_diff": 12.654096549717373
+    },
+    "lite": {
+      "n": 1000,
+      "spearman_ip_vs_epc_ref": 0.4092295911893863,
+      "spearman_baseline_worse_sap": 0.2656915165383582,
+      "sap_after_mae_vs_epc_potential": 5.842,
+      "baseline_no_change_mae": 13.98,
+      "latency_p95_s_max_over_chunks": 0.5476301230001354,
+      "latency_p50_s_median_over_chunks": 0.30598188800013304,
+      "api_vs_batch_sap_max_abs_diff": 12.654096549717355
+    }
+  },
+  "runtime_agreement": {
+    "lite_vs_native_lgb": {
+      "n": 1000,
+      "score_identical_share": 1.0,
+      "max_abs_diff_gas_saving_kwh": 0.0,
+      "max_abs_diff_sap_pred": 2.5579538487363607e-13
+    },
+    "stack_vs_lgb_only": {
+      "n": 1000,
+      "score_identical_share": 1.0,
+      "classification_identical_share": 1.0,
+      "median_abs_diff_gas_saving_kwh": 0.0,
+      "median_abs_diff_ip_pct": 0.0
+    }
+  },
+  "all_beat_baseline": true,
+  "all_reproduced": true
+}

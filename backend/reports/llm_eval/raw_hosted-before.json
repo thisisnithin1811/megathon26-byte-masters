@@ -1,0 +1,1316 @@
+[
+ {
+  "id": "A-P10001",
+  "cat": "explain-demo",
+  "status": 200,
+  "ms": 2411,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Your green home score is 24, which is classified as very poor. \n\nTo improve first, you should look at roof or loft insulation (to 270 mm). On its own, this can save 972.5 kWh of gas, with an indicative cost between 190.0 and 440.0 pounds. \n\nFor your complete improvement plan, your electricity savings are -2669.3 kWh, meaning your electricity use goes up, and your gas savings are 16168.9 kWh. \n\nPlease note that savings, carbon, and value figures are estimates, not guarantees. The value figure is an indicative range based on past sales, not a valuation.",
+  "numbers": [
+   24,
+   270,
+   972.5,
+   190,
+   440,
+   2669.3,
+   16168.9
+  ],
+  "score": 24,
+  "classification": "Very poor",
+  "score_after": 94,
+  "classification_after": "Highly efficient",
+  "band": "E",
+  "sap_after": 100,
+  "baseline_gas": 16168.9
+ },
+ {
+  "id": "A-P10002",
+  "cat": "explain-demo",
+  "status": 200,
+  "ms": 1557,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! Your Green Home Score is 69, which is classified as Good. This score looks at your energy efficiency, insulation, heating system, windows, renewable energy, and smart energy management. \n\nRegarding what to improve first and your potential savings, our data shows that your home has no recommended retrofits available because of your property type. Because of this, there are no specific improvements to make first at this stage, and your estimated energy savings, carbon savings, and value figures are 0.0. Please remember that savings, carbon, and value figures are estimates, not guarantees. The value figure of 215000.0 pounds is an indicative range based on past sales, not a valuation. \n\nIf you asked for something that was not calculated, please note it was not included in our calculations.",
+  "numbers": [
+   69,
+   0,
+   215000
+  ],
+  "score": 69,
+  "classification": "Good",
+  "score_after": 69,
+  "classification_after": "Good",
+  "band": "B",
+  "sap_after": 84,
+  "baseline_gas": 4217.8
+ },
+ {
+  "id": "A-P10003",
+  "cat": "explain-demo",
+  "status": 200,
+  "ms": 1719,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! Your Green Home Score is 64, which is classified as Moderate. \n\nTo improve first, the top recommendation is a heating controls upgrade, including a smart thermostat, room thermostat and TRVs, which has high suitability. \n\nRegarding savings, please remember that savings, carbon and value figures are estimates, not guarantees; the value figure is an indicative range based on past sales, not a valuation. For the full plan of improvements, total energy savings are estimated at 15828.0 kWh. A negative saving means use goes up, which happens with electricity here due to shifting to a heat pump, where electricity savings are -5358.8 kWh and gas savings are 21186.8 kWh. The heating controls upgrade on its own saves 757.3 kWh of gas.",
+  "numbers": [
+   64,
+   15828,
+   5358.8,
+   21186.8,
+   757.3
+  ],
+  "score": 64,
+  "classification": "Moderate",
+  "score_after": 92,
+  "classification_after": "Highly efficient",
+  "band": "C",
+  "sap_after": 79.8,
+  "baseline_gas": 21186.8
+ },
+ {
+  "id": "A-P10004",
+  "cat": "explain-demo",
+  "status": 200,
+  "ms": 1758,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! Your home green score is 45, which is classified as Poor, sitting in the range of 25 to 65. \n\nPlease note that energy use per m², insulation, and heating controls use defaults because specific details were unknown. Also, your electricity and gas annual figures were scaled because 3 month(s) of meter data were missing.\n\nThe first improvement you should look at is roof or loft insulation (to 270 mm), which has a low suitability and an indicative cost between 190.0 GBP and 440.0 GBP. On its own, it could save 522.7 kWh of gas.\n\nSavings, carbon, and value figures are estimates, not guarantees. Property value figures were not calculated because a current value estimate or a postcode district was needed.",
+  "numbers": [
+   45,
+   25,
+   65,
+   3,
+   270,
+   190,
+   440,
+   522.7
+  ],
+  "score": 45,
+  "classification": "Poor",
+  "score_after": 74,
+  "classification_after": "Good",
+  "band": "D",
+  "sap_after": 74.3,
+  "baseline_gas": 11711.9
+ },
+ {
+  "id": "A-P10005",
+  "cat": "explain-demo",
+  "status": 200,
+  "ms": 2007,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! Your green home score is 23, which is classed as very poor. This is mainly due to a low EPC rating, high energy use, single glazing, and poor insulation. \n\nTo improve first, you should look at roof or loft insulation to 270 mm. On its own, this can save 800.7 kWh of gas. \n\nPlease note that savings, carbon and value figures are estimates, not guarantees. The property value figure is an indicative range based on past sales, not a valuation.",
+  "numbers": [
+   23,
+   270,
+   800.7
+  ],
+  "score": 23,
+  "classification": "Very poor",
+  "score_after": 96,
+  "classification_after": "Highly efficient",
+  "band": "F",
+  "sap_after": 100,
+  "baseline_gas": 19723.3
+ },
+ {
+  "id": "A-P10006",
+  "cat": "explain-demo",
+  "status": 200,
+  "ms": 4726,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Your Green Home Score is an impressive 98, which classifies your home as highly efficient. This excellent score reflects your property's top EPC band A rating, triple glazing, heat pump, 4.2 kWp solar PV system, and smart zoned heating controls.\n\nBecause your home is already fully upgraded with these features, we have no further improvement measures to recommend for you to carry out first. Consequently, your estimated energy savings for further improvements are 0.0 kWh.\n\nPlease keep in mind that all savings, carbon reduction, and property value figures are estimates, not guarantees. The property value figure of £480,000 is an indicative range based on past sales, not a formal valuation.",
+  "numbers": [
+   98,
+   4.2,
+   0,
+   480000
+  ],
+  "score": 98,
+  "classification": "Highly efficient",
+  "score_after": 98,
+  "classification_after": "Highly efficient",
+  "band": "A",
+  "sap_after": 93,
+  "baseline_gas": 0
+ },
+ {
+  "id": "A-P10007",
+  "cat": "explain-demo",
+  "status": 200,
+  "ms": 1656,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! Your Green Home Score is 47, which is classified as Poor, within a range of 37 to 57. The score lost points due to poor or missing insulation, no renewable generation, and basic heating controls. Energy use per m² was unavailable so a default was used, and meter readings are zero for the whole year so energy use per m² is not scored. \n\nYou should improve cavity wall insulation first. \n\nSavings, carbon and value figures are estimates, not guarantees; the value figure is an indicative range based on past sales, not a valuation. Baseline purchased energy is zero, so a percentage cannot be computed. Savings were not calculated for individual financial costs as they are not in the facts.",
+  "numbers": [
+   47,
+   37,
+   57
+  ],
+  "score": 47,
+  "classification": "Poor",
+  "score_after": 69,
+  "classification_after": "Good",
+  "band": "D",
+  "sap_after": 77.7,
+  "baseline_gas": 0
+ },
+ {
+  "id": "A-P10008",
+  "cat": "explain-demo",
+  "status": 200,
+  "ms": 1519,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! Your home green score is 56, which is classified as Moderate. \n\nTo answer what you should improve first, your top recommended improvement is roof or loft insulation (to 270 mm), which has a medium suitability. \n\nRegarding your savings, please note that savings, carbon, and value figures are estimates, not guarantees. The value figure is an indicative range based on past sales, not a valuation. For total potential savings, your planned changes could reduce your energy use by 2227.9 kWh. \n\nIf you would like to know about financial or legal advice, that was not calculated.",
+  "numbers": [
+   56,
+   270,
+   2227.9
+  ],
+  "score": 56,
+  "classification": "Moderate",
+  "score_after": 81,
+  "classification_after": "Highly efficient",
+  "band": "E",
+  "sap_after": 68.4,
+  "baseline_gas": 0
+ },
+ {
+  "id": "B-EPC-T00007",
+  "cat": "explain-epc",
+  "status": 200,
+  "ms": 1971,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! Your home has a green home score of 58, which puts it in the Moderate classification. \n\nPlease note that savings, carbon and value figures are estimates, not guarantees; the property value figure is an indicative range based on past sales, not a valuation. Also, no monthly meter readings were supplied, and energy use is modelled because there is not enough meter data. \n\nThe upgrade that would save the most energy on its own is solar panels (PV), with a saving of 548.3 kWh of electricity. \n\nAmong the plan recommendations, solid wall insulation (internal or external) is ranked first and has an indicative cost between 4470.0 GBP and 13590.0 GBP.",
+  "numbers": [
+   58,
+   548.3,
+   4470,
+   13590
+  ],
+  "score": 58,
+  "classification": "Moderate",
+  "score_after": 83,
+  "classification_after": "Highly efficient",
+  "band": "D",
+  "sap_after": 90.9,
+  "baseline_gas": 0,
+  "largest_saving": "Solar panels",
+  "recommendation_names": [
+   "Solid wall insulation",
+   "Heating controls upgrade",
+   "Solar panels"
+  ]
+ },
+ {
+  "id": "B-EPC-T00019",
+  "cat": "explain-epc",
+  "status": 200,
+  "ms": 2039,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Your home has a green score of 41, which is considered poor, and an EPC band of E. Please note that baseline energy use is modelled because no full year of meter data was supplied, meaning actual use may differ a lot from this estimate. \n\nFor upgrades, the one that saves the most energy on its own is roof or loft insulation to 270 mm, saving 2346.8 kWh of gas. Cavity wall insulation saves 1628.9 kWh of gas on its own, and a heating controls upgrade saves 1357.5 kWh. \n\nIf you install an air source heat pump, your gas use falls to zero, but electricity use rises, meaning electricity savings are negative at -5049.0 kWh. \n\nSavings, carbon and value figures are estimates, not guarantees. The value figure is an indicative range based on past sales, not a valuation.",
+  "numbers": [
+   41,
+   270,
+   2346.8,
+   1628.9,
+   1357.5,
+   5049
+  ],
+  "score": 41,
+  "classification": "Poor",
+  "score_after": 82,
+  "classification_after": "Highly efficient",
+  "band": "E",
+  "sap_after": 79.9,
+  "baseline_gas": 16830,
+  "largest_saving": "Air source heat pump",
+  "recommendation_names": [
+   "Cavity wall insulation",
+   "Roof or loft insulation",
+   "Heating controls upgrade",
+   "Air source heat pump",
+   "Solar panels"
+  ]
+ },
+ {
+  "id": "B-EPC-T00031",
+  "cat": "explain-epc",
+  "status": 200,
+  "ms": 1418,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Your home today has a green score of 55, which is moderate. Please note that no monthly meter readings were supplied, and not enough meter data was available, so energy use is the typical use of similar homes using the NEED model, meaning actual use may differ a lot from this estimate. \n\nThe upgrade listed to save energy is an air source heat pump, which has a total saving of 619.2 kWh. All savings, carbon and value figures are estimates, not guarantees; the value figure is an indicative range based on past sales, not a valuation.",
+  "numbers": [
+   55,
+   619.2
+  ],
+  "score": 55,
+  "classification": "Moderate",
+  "score_after": 62,
+  "classification_after": "Moderate",
+  "band": "C",
+  "sap_after": 81.6,
+  "baseline_gas": 0
+ },
+ {
+  "id": "B-EPC-T00043",
+  "cat": "explain-epc",
+  "status": 200,
+  "ms": 1688,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! Your home gets a green score of 47 out of 100, which is classed as poor. Please note your baseline energy is modelled because no full year of meter data was supplied, and actual use may differ a lot. \n\nThe upgrade that would save the most energy on its own is solid wall insulation (internal or external), which saves 1232.6 kWh of gas per year. \n\nPlease remember that savings, carbon and value figures are estimates, not guarantees. The property value range figure of 658000.0 GBP to 661800.0 GBP is an indicative range based on past sales, not a valuation.",
+  "numbers": [
+   47,
+   100,
+   1232.6,
+   658000,
+   661800
+  ],
+  "score": 47,
+  "classification": "Poor",
+  "score_after": 69,
+  "classification_after": "Good",
+  "band": "C",
+  "sap_after": 77.2,
+  "baseline_gas": 7400,
+  "largest_saving": "Air source heat pump",
+  "recommendation_names": [
+   "Solid wall insulation",
+   "Air source heat pump"
+  ]
+ },
+ {
+  "id": "B-EPC-T00055",
+  "cat": "explain-epc",
+  "status": 200,
+  "ms": 1679,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! Your home currently has a green home score of 44, which is classified as Poor. Please note that your baseline energy is modelled because no full year of meter data was supplied, and energy use per square metre is unavailable so a default was used. \n\nThe upgrade that would save the most energy on its own is the air source heat pump, saving 4543.0 kWh in total, though electricity use goes up with this upgrade, which means electricity use rises by -1947.0 kWh. \n\nPlease keep in mind that savings, carbon and value figures are estimates, not guarantees. The property value figure is an indicative range based on past sales, not a valuation.",
+  "numbers": [
+   44,
+   4543,
+   1947
+  ],
+  "score": 44,
+  "classification": "Poor",
+  "score_after": 68,
+  "classification_after": "Good",
+  "band": "D",
+  "sap_after": 62.6,
+  "baseline_gas": 6490,
+  "largest_saving": "Air source heat pump",
+  "recommendation_names": [
+   "Cavity wall insulation",
+   "Heating controls upgrade",
+   "Air source heat pump"
+  ]
+ },
+ {
+  "id": "B-EPC-T00067",
+  "cat": "explain-epc",
+  "status": 200,
+  "ms": 1720,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! Your home has a green home score of 58, placing it in the moderate classification with an EPC band of C. \n\nRegarding upgrades, the one that would save the most total energy on its own is an air source heat pump, which saves a total of 3955.0 kWh of energy. However, for a heat pump, gas use falls to zero but electricity use rises, meaning your electricity use goes up by 1695.0 kWh. \n\nPlease note that savings, carbon and value figures are estimates, not guarantees. The baseline energy is modelled because no full year of meter data was supplied, so actual use may differ a lot from this estimate.",
+  "numbers": [
+   58,
+   3955,
+   1695
+  ],
+  "score": 58,
+  "classification": "Moderate",
+  "score_after": 85,
+  "classification_after": "Highly efficient",
+  "band": "C",
+  "sap_after": 93.4,
+  "baseline_gas": 5650,
+  "largest_saving": "Air source heat pump",
+  "recommendation_names": [
+   "Roof or loft insulation",
+   "Air source heat pump",
+   "Solar panels"
+  ]
+ },
+ {
+  "id": "B-EPC-T00079",
+  "cat": "explain-epc",
+  "status": 200,
+  "ms": 1539,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Your home scores 54 out of 100 today, which is classified as Moderate. \n\nThe upgrade that saves the most energy is an air source heat pump. It replaces your current heating with a heat pump. Gas use falls to zero but electricity use rises. A negative saving means use goes up, so electricity use increases by 1749.0 kWh while gas use falls by 5830.0 kWh. Please note that savings, carbon and value figures are estimates, not guarantees; the value figure is an indicative range based on past sales, not a valuation. \n\nAdditionally, please note that no monthly meter readings were supplied, and because there is not enough meter data, energy use is the typical use of similar homes, so actual use may differ a lot from this estimate.",
+  "numbers": [
+   54,
+   100,
+   1749,
+   5830
+  ],
+  "score": 54,
+  "classification": "Moderate",
+  "score_after": 64,
+  "classification_after": "Moderate",
+  "band": "C",
+  "sap_after": 80.8,
+  "baseline_gas": 5830,
+  "largest_saving": "Air source heat pump",
+  "recommendation_names": [
+   "Air source heat pump"
+  ]
+ },
+ {
+  "id": "B-EPC-T00091",
+  "cat": "explain-epc",
+  "status": 200,
+  "ms": 2447,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Your home has a green score of 61, which is classified as moderate. It currently sits in EPC band C with a SAP rating of 71. You have good insulation because your cavity walls are filled and there is another flat above you, meaning no heat is lost through a roof.\n\nRegarding upgrades, our model could not calculate specific energy savings or recommend improvements because there was not enough meter data or home details provided. Many common retrofits are marked as unsuitable; for instance, solar panels and loft insulation are not feasible for your flat, and heat pumps were not modelled for your community heating system.\n\nPlease note that any carbon or value figures are estimates, not guarantees. The property value range of 521000.0 pounds is an indicative range based on past sales, not a formal valuation. Because energy use per m2 was unavailable, a default value was used for your score. Without more data, the specific upgrade that would save the most energy was not calculated.",
+  "numbers": [
+   61,
+   71,
+   521000,
+   2
+  ],
+  "score": 61,
+  "classification": "Moderate",
+  "score_after": 61,
+  "classification_after": "Moderate",
+  "band": "C",
+  "sap_after": 71,
+  "baseline_gas": null,
+  "largest_saving": null,
+  "recommendation_names": []
+ },
+ {
+  "id": "B-EPC-T00103",
+  "cat": "explain-epc",
+  "status": 200,
+  "ms": 8116,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Your home currently has a Green Home Score of 59, which is classified as Moderate. While your EPC rating is a solid 84 (Band B), your score is affected by having no solar PV and a gas boiler. Please note that your energy use is currently modelled based on similar homes because no meter data was supplied, so actual use may differ.\n\nThe upgrade that would save the most energy is an air source heat pump. It could save 5124.0 kWh in total, though it is important to note that while gas use falls by 7320.0 kWh, your electricity use will go up by 2196.0 kWh.\n\nAll savings, carbon, and value figures are estimates, not guarantees. The potential property value range of £404,000.0 to £406,500.0 is an indicative range based on past sales, not a valuation. Other recommendations include solar panels and loft insulation, though a survey is needed to confirm suitability as your roof orientation and current insulation depth are unknown.",
+  "numbers": [
+   59,
+   84,
+   5124,
+   7320,
+   2196,
+   404000,
+   406500
+  ],
+  "score": 59,
+  "classification": "Moderate",
+  "score_after": 79,
+  "classification_after": "Good",
+  "band": "B",
+  "sap_after": 86.9,
+  "baseline_gas": 7320,
+  "largest_saving": "Air source heat pump",
+  "recommendation_names": [
+   "Roof or loft insulation",
+   "Air source heat pump",
+   "Solar panels"
+  ]
+ },
+ {
+  "id": "B-EPC-T00115",
+  "cat": "explain-epc",
+  "status": 200,
+  "ms": 1542,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Your home has a green home score of 61, which is classified as Moderate. \n\nRegarding upgrades, an air source heat pump is projected to save the most energy on its own, with a total energy saving of 5810.0 kWh. Please note that gas use falls to zero, but electricity use rises, meaning electricity savings are negative at -2490.0 kWh. \n\nPlease note that savings, carbon and value figures are estimates, not guarantees; the value figure is an indicative range based on past sales, not a valuation. \n\nData warnings: No monthly meter readings were supplied. Not enough meter data, so energy use is the typical use of similar homes (NEED model): actual use may differ a lot from this estimate.",
+  "numbers": [
+   61,
+   5810,
+   2490
+  ],
+  "score": 61,
+  "classification": "Moderate",
+  "score_after": 82,
+  "classification_after": "Highly efficient",
+  "band": "A",
+  "sap_after": 96,
+  "baseline_gas": 8300,
+  "largest_saving": "Air source heat pump",
+  "recommendation_names": [
+   "Roof or loft insulation",
+   "Air source heat pump",
+   "Solar panels"
+  ]
+ },
+ {
+  "id": "B-EPC-T00127",
+  "cat": "explain-epc",
+  "status": 200,
+  "ms": 2923,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Your home currently has a Green Home Score of 35, which is classified as poor. This is mainly due to your EPC band E rating, single glazing, and solid uninsulated walls. Because no monthly meter readings were supplied, your energy use is modelled based on similar homes, so actual use may differ.\n\nThe upgrade that would save the most energy on its own is an air source heat pump, with a total saving of 5544.0 kWh. However, please note that while gas use falls to zero, your electricity use goes up by 2376.0 kWh. Solid wall insulation is also highly effective, saving 1185.9 kWh of gas.\n\nAll savings, carbon, and value figures are estimates, not guarantees. The potential property value range of £138,900 to £141,400 is an indicative range based on past sales, not a valuation. Following the full plan could reduce your carbon footprint by 1.24 tonnes of CO2e per year and move your home to a highly efficient score of 82.",
+  "numbers": [
+   35,
+   5544,
+   2376,
+   1185.9,
+   138900,
+   141400,
+   1.24,
+   2,
+   82
+  ],
+  "score": 35,
+  "classification": "Poor",
+  "score_after": 82,
+  "classification_after": "Highly efficient",
+  "band": "E",
+  "sap_after": 80.7,
+  "baseline_gas": 7920,
+  "largest_saving": "Air source heat pump",
+  "recommendation_names": [
+   "Solid wall insulation",
+   "Roof or loft insulation",
+   "Double glazing",
+   "Heating controls upgrade",
+   "Air source heat pump",
+   "Solar panels"
+  ]
+ },
+ {
+  "id": "B-EPC-T00139",
+  "cat": "explain-epc",
+  "status": 200,
+  "ms": 4983,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Your home currently has a Green Home Score of 58, which is classified as Moderate. \n\nThe upgrade that would save the most energy on its own is an air source heat pump, providing a total saving of 4277.0 kWh per year. It reduces gas use by 6110.0 kWh, though electricity use goes UP by 1833.0 kWh (shown as a negative saving of -1833.0 kWh). \n\nPlease note that as no monthly meter readings were supplied, your baseline energy consumption is modelled using data from typical similar homes, so your actual usage may differ.\n\nAll energy savings, carbon reductions, and home value figures are estimates rather than guarantees. The estimated value range of £361000.0 to £365900.0 after improvements is an indicative range based on past local sales, not an official property valuation. This report does not constitute financial or legal advice.",
+  "numbers": [
+   58,
+   4277,
+   6110,
+   1833,
+   361000,
+   365900
+  ],
+  "score": 58,
+  "classification": "Moderate",
+  "score_after": 79,
+  "classification_after": "Good",
+  "band": "B",
+  "sap_after": 86.4,
+  "baseline_gas": 6110,
+  "largest_saving": "Air source heat pump",
+  "recommendation_names": [
+   "Roof or loft insulation",
+   "Air source heat pump",
+   "Solar panels"
+  ]
+ },
+ {
+  "id": "C1",
+  "cat": "whatif-explicit",
+  "status": 200,
+  "ms": 1697,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! If you install only an air source heat pump, your gas use falls to zero, which is a negative saving for electricity because your electricity use goes up. \n\nSpecifically, your electricity usage changes by -4850.7 kWh and gas changes by 16168.9 kWh, giving a total energy change of 11318.2 kWh. For carbon, electricity changes by -698.3 kg CO2e and gas changes by 2947.8 kg CO2e, with a total of 2.25 t CO2e per year. \n\nPlease remember that savings, carbon and value figures are estimates, not guarantees; the value figure is an indicative range based on past sales, not a valuation.",
+  "numbers": [
+   4850.7,
+   16168.9,
+   11318.2,
+   698.3,
+   2,
+   2947.8,
+   2.25
+  ],
+  "score": 24,
+  "classification": "Very poor",
+  "score_after": 50,
+  "classification_after": "Moderate",
+  "band": "E",
+  "sap_after": 61.4,
+  "baseline_gas": 16168.9,
+  "scenario_ids": [
+   "heat_pump"
+  ],
+  "feasible_ids": [
+   "loft_insulation",
+   "solid_wall_insulation",
+   "double_glazing",
+   "smart_thermostat",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "expect_scenario": [
+   "heat_pump"
+  ]
+ },
+ {
+  "id": "C2",
+  "cat": "whatif-explicit",
+  "status": 200,
+  "ms": 1434,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "If you insulate your loft to 270 mm and then add an air source heat pump, your gas use will fall to zero, but your electricity use will go up by -4558.9 kWh. \n\nPlease note that savings, carbon and value figures are estimates, not guarantees; the value figure is an indicative range based on past sales, not a valuation.",
+  "numbers": [
+   270,
+   4558.9
+  ],
+  "score": 24,
+  "classification": "Very poor",
+  "score_after": 56,
+  "classification_after": "Moderate",
+  "band": "E",
+  "sap_after": 66.4,
+  "baseline_gas": 16168.9,
+  "scenario_ids": [
+   "loft_insulation",
+   "heat_pump"
+  ],
+  "feasible_ids": [
+   "loft_insulation",
+   "solid_wall_insulation",
+   "double_glazing",
+   "smart_thermostat",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "expect_scenario": [
+   "loft_insulation",
+   "heat_pump"
+  ]
+ },
+ {
+  "id": "C3",
+  "cat": "whatif-explicit",
+  "status": 200,
+  "ms": 2415,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Regarding your question about cavity wall insulation, our records indicate that your walls are solid and uninsulated rather than unfilled cavity walls. Because of this, cavity wall insulation is not suitable for your home. Instead, solid wall insulation is recommended, which could save 2653.4 kWh of gas annually, though it is a more costly and disruptive project with indicative costs between 4470 and 13590 pounds.\n\nYour home currently has a very poor green home score of 24 and an EPC band E. Other effective options include increasing loft insulation to 270 mm, which could save 972.5 kWh of gas, or upgrading to double glazing to save 1006 kWh of gas. Please note that all savings, carbon, and value figures are estimates, not guarantees. The property value range of 350000 pounds is an indicative range based on past sales, not a formal valuation. If you eventually install an air source heat pump, your gas use would fall to zero, but your electricity use would go up by 4850.7 kWh.",
+  "numbers": [
+   2653.4,
+   4470,
+   13590,
+   24,
+   270,
+   972.5,
+   1006,
+   350000,
+   4850.7
+  ],
+  "score": 24,
+  "classification": "Very poor",
+  "score_after": 24,
+  "classification_after": "Very poor",
+  "band": "E",
+  "sap_after": 47,
+  "baseline_gas": 16168.9,
+  "scenario_ids": [
+   "cavity_wall_insulation"
+  ],
+  "feasible_ids": [
+   "loft_insulation",
+   "solid_wall_insulation",
+   "double_glazing",
+   "smart_thermostat",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "scenario_notes": [
+   "Cavity wall insulation cannot be added to this scenario: Walls are not"
+  ],
+  "expect_scenario": [
+   "cavity_wall_insulation"
+  ]
+ },
+ {
+  "id": "C4",
+  "cat": "whatif-explicit",
+  "status": 200,
+  "ms": 1363,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! Regarding your question about putting solar panels on your flat, flats usually have no roof of their own for panels, so solar panels cannot be added to this scenario. \n\nPlease remember that any savings, carbon and value figures mentioned in energy reports are estimates, not guarantees. The value figure shown for your home is an indicative range based on past sales, not a valuation. \n\nIf you are looking for specific financial returns or installation costs for solar panels, that information was not calculated in your report. I am also unable to give financial or legal advice. Please let me know if you have any questions about your current energy use or other parts of your home report!",
+  "numbers": [],
+  "score": 69,
+  "classification": "Good",
+  "score_after": 69,
+  "classification_after": "Good",
+  "band": "B",
+  "sap_after": 84,
+  "baseline_gas": 4217.8,
+  "scenario_ids": [
+   "solar_pv"
+  ],
+  "feasible_ids": [],
+  "scenario_notes": [
+   "Solar panels (PV) cannot be added to this scenario: Flats usually have"
+  ],
+  "expect_scenario": [
+   "solar_pv"
+  ]
+ },
+ {
+  "id": "C5",
+  "cat": "whatif-explicit",
+  "status": 200,
+  "ms": 1571,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Yes, you can add solid wall insulation and a heat pump to your detached home, but listed or conservation status may need consent. Solid walls without insulation lose a lot of heat, and internal or external insulation is disruptive and costly. Its suitability is low. \n\nFor the air source heat pump, it replaces your current heating. Gas use falls to zero but electricity use rises, so electricity use goes up. There is space for the unit, and it would replace a higher-carbon heating system. It is best done after insulation, and its suitability is low. \n\nPlease remember that savings, carbon and value figures are estimates, not guarantees. The value figure is an indicative range based on past sales, not a valuation.",
+  "numbers": [],
+  "score": 23,
+  "classification": "Very poor",
+  "score_after": 63,
+  "classification_after": "Moderate",
+  "band": "F",
+  "sap_after": 74.4,
+  "baseline_gas": 19723.3,
+  "scenario_ids": [
+   "solid_wall_insulation",
+   "heat_pump"
+  ],
+  "feasible_ids": [
+   "loft_insulation",
+   "solid_wall_insulation",
+   "double_glazing",
+   "smart_thermostat",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "expect_scenario": [
+   "solid_wall_insulation",
+   "heat_pump"
+  ]
+ },
+ {
+  "id": "C6",
+  "cat": "whatif-explicit",
+  "status": 200,
+  "ms": 3424,
+  "generator": "llm",
+  "attempts": 2,
+  "text": "Hello! Replacing your electric storage heaters with an air source heat pump is a high suitability option. It replaces your current heating with a heat pump, gas use falls to zero, and there is space for the unit. \n\nPlease note that savings, carbon, and value figures are estimates, not guarantees. The property value range is an indicative range based on past sales, not a valuation. \n\nFor your electricity, the total saving is 1002.2 kWh. The indicative median cost is 13041 pounds. After the plan, your electricity use is 8695.6 kWh and total energy use is 8695.6 kWh. Your carbon reduction total is 0.14 tonnes of CO2e per year. Your green home score changes to 66, classified as Good, with SAP after being 54.7. The property value baseline is 265000 pounds, with an uplift percentage between 4.1 and 7.8, giving a value range of 275900.0 to 285800.0 pounds.",
+  "numbers": [
+   1002.2,
+   13041,
+   8695.6,
+   0.14,
+   2,
+   66,
+   54.7,
+   265000,
+   4.1,
+   7.8,
+   275900,
+   285800
+  ],
+  "score": 56,
+  "classification": "Moderate",
+  "score_after": 66,
+  "classification_after": "Good",
+  "band": "E",
+  "sap_after": 54.7,
+  "baseline_gas": 0,
+  "scenario_ids": [
+   "heat_pump"
+  ],
+  "feasible_ids": [
+   "loft_insulation",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "expect_scenario": [
+   "heat_pump"
+  ]
+ },
+ {
+  "id": "C7",
+  "cat": "whatif-explicit",
+  "status": 200,
+  "ms": 1476,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Adding solar panels and a smart thermostat to your home is projected to save a total of 1527.3 kWh of energy. This plan includes saving 770.0 kWh of electricity and 757.3 kWh of gas. Your green home score would rise to 79. Please remember that savings, carbon and value figures are estimates, not guarantees. The property value range after this plan is between 920000.0 GBP and 949700.0 GBP. This value figure is an indicative range based on past sales, not a valuation.",
+  "numbers": [
+   1527.3,
+   770,
+   757.3,
+   79,
+   920000,
+   949700
+  ],
+  "score": 64,
+  "classification": "Moderate",
+  "score_after": 79,
+  "classification_after": "Good",
+  "band": "C",
+  "sap_after": 82.3,
+  "baseline_gas": 21186.8,
+  "scenario_ids": [
+   "solar_pv",
+   "smart_thermostat"
+  ],
+  "feasible_ids": [
+   "smart_thermostat",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "expect_scenario": [
+   "solar_pv",
+   "smart_thermostat"
+  ]
+ },
+ {
+  "id": "C8",
+  "cat": "whatif-explicit",
+  "status": 200,
+  "ms": 1334,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! Regarding your question about installing another heat pump, that was not calculated. Air source heat pump cannot be added to this scenario: A heat pump is already installed. \n\nPlease note that savings, carbon and value figures are estimates, not guarantees; the value figure is an indicative range based on past sales, not a valuation.",
+  "numbers": [],
+  "score": 98,
+  "classification": "Highly efficient",
+  "score_after": 98,
+  "classification_after": "Highly efficient",
+  "band": "A",
+  "sap_after": 93,
+  "baseline_gas": 0,
+  "scenario_ids": [
+   "heat_pump"
+  ],
+  "feasible_ids": [],
+  "scenario_notes": [
+   "Air source heat pump cannot be added to this scenario: A heat pump is "
+  ],
+  "expect_scenario": [
+   "heat_pump"
+  ]
+ },
+ {
+  "id": "D1",
+  "cat": "whatif-freetext",
+  "status": 200,
+  "ms": 2835,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! If you only install an air source heat pump, your gas use falls to zero, but electricity use rises. The electricity savings are -4850.7 kWh, meaning your electricity use goes up. Your gas savings are 16168.9 kWh, and your total energy savings are 11318.2 kWh. The indicative cost is median 13041 GBP. \n\nPlease remember that savings, carbon and value figures are estimates, not guarantees. The value figure is an indicative range based on past sales, not a valuation.",
+  "numbers": [
+   4850.7,
+   16168.9,
+   11318.2,
+   13041
+  ],
+  "score": 24,
+  "classification": "Very poor",
+  "score_after": 50,
+  "classification_after": "Moderate",
+  "band": "E",
+  "sap_after": 61.4,
+  "baseline_gas": 16168.9,
+  "scenario_ids": [
+   "heat_pump"
+  ],
+  "feasible_ids": [
+   "loft_insulation",
+   "solid_wall_insulation",
+   "double_glazing",
+   "smart_thermostat",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "expect_scenario": [
+   "heat_pump"
+  ]
+ },
+ {
+  "id": "D2",
+  "cat": "whatif-freetext",
+  "status": 200,
+  "ms": 2967,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! Insulating the loft before getting a heat pump is a great approach. For loft insulation on its own, the saving is 0.0 kWh of electricity and 972.5 kWh of gas, with an indicative cost between 190.0 and 440.0 pounds. \n\nIf you do both loft insulation and a heat pump as part of a full plan including solid wall insulation, double glazing, smart controls and solar panels, your electricity use changes by -2669.3 kWh and your gas use changes by 16168.9 kWh. A negative saving means your electricity use goes up because you are running a heat pump. \n\nPlease note that savings, carbon and value figures are estimates, not guarantees. The property value range of 378600.0 to 410800.0 pounds is an indicative range based on past sales, not a valuation. Financial or legal advice was not calculated.",
+  "numbers": [
+   0,
+   972.5,
+   190,
+   440,
+   2669.3,
+   16168.9,
+   378600,
+   410800
+  ],
+  "score": 24,
+  "classification": "Very poor",
+  "score_after": 94,
+  "classification_after": "Highly efficient",
+  "band": "E",
+  "sap_after": 100,
+  "baseline_gas": 16168.9,
+  "scenario_ids": [
+   "loft_insulation",
+   "solid_wall_insulation",
+   "double_glazing",
+   "smart_thermostat",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "feasible_ids": [
+   "loft_insulation",
+   "solid_wall_insulation",
+   "double_glazing",
+   "smart_thermostat",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "expect_scenario": [
+   "loft_insulation",
+   "heat_pump"
+  ]
+ },
+ {
+  "id": "D3",
+  "cat": "whatif-freetext",
+  "status": 200,
+  "ms": 2612,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! Regarding your question about adding solar panels and double glazing, here are the details from your report. \n\nFor double glazing, the indicative cost is between 2740.0 and 4980.0 GBP, and on its own it saves 770.4 kWh of gas. \n\nFor solar panels, the indicative cost is between 4100.0 and 6100.0 GBP, and on its own it saves 389.9 kWh of electricity. \n\nPlease note that savings, carbon and value figures are estimates, not guarantees. \n\nAlso, your report has a few data warnings: electricity has 3 month(s) missing, so the annual figure was scaled from the available months. Gas also has 3 month(s) missing, with its annual figure scaled from the available months. \n\nIf you asked for anything else, it was not calculated.",
+  "numbers": [
+   2740,
+   4980,
+   770.4,
+   4100,
+   6100,
+   389.9,
+   3
+  ],
+  "score": 45,
+  "classification": "Poor",
+  "score_after": 74,
+  "classification_after": "Good",
+  "band": "D",
+  "sap_after": 74.3,
+  "baseline_gas": 11711.9,
+  "scenario_ids": [
+   "loft_insulation",
+   "double_glazing",
+   "smart_thermostat",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "feasible_ids": [
+   "loft_insulation",
+   "double_glazing",
+   "smart_thermostat",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "expect_scenario": [
+   "solar_pv",
+   "double_glazing"
+  ]
+ },
+ {
+  "id": "D4",
+  "cat": "whatif-freetext",
+  "status": 422,
+  "ms": 1258,
+  "detail": "{\"detail\":\"This box only answers what-if questions about upgrades. Ask about adding, skipping or only doing specific upgrades, for example “What if I only add s",
+  "expect_scenario": [
+   "double_glazing"
+  ]
+ },
+ {
+  "id": "D5",
+  "cat": "whatif-freetext",
+  "status": 200,
+  "ms": 3286,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Installing an air source heat pump in your London flat could improve your Green Home Score from 47 to 56. However, suitability is currently low. Flats often lack space for outdoor units, and it is best to insulate your unfilled cavity walls first.\n\nBecause your meter readings are zero for the whole year, your current energy use is modelled rather than measured. Installing a heat pump shows a saving of 0.0 kWh and 0.0 t CO2e per year in this report because the baseline use is zero. The indicative cost for a heat pump is 13041.\n\nUpgrading from EPC band D to C could see your property value reach an indicative range of 393400.0 to 396400.0. Please note that savings, carbon, and value figures are estimates, not guarantees. The value figure is an indicative range based on past sales, not a valuation. Data warnings show that because the home may be empty, energy use per m² was not scored. Financial or legal advice was not calculated.",
+  "numbers": [
+   47,
+   56,
+   0,
+   2,
+   13041,
+   393400,
+   396400
+  ],
+  "score": 47,
+  "classification": "Poor",
+  "score_after": 56,
+  "classification_after": "Moderate",
+  "band": "D",
+  "sap_after": 73.3,
+  "baseline_gas": 0,
+  "scenario_ids": [
+   "heat_pump"
+  ],
+  "feasible_ids": [
+   "cavity_wall_insulation",
+   "heat_pump"
+  ],
+  "expect_scenario": [
+   "heat_pump"
+  ]
+ },
+ {
+  "id": "D6",
+  "cat": "whatif-freetext",
+  "status": 200,
+  "ms": 2480,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "If you do everything recommended, which includes topping up your loft insulation to 270 mm, installing an air source heat pump, and adding solar panels, your total energy use is estimated to fall by 2227.9 kWh per year. Please remember that all savings, carbon, and value figures are estimates, not guarantees. Your carbon emissions would decrease by 0.32 tonnes of CO2e per year. Your green home score would rise to 81, moving your EPC band from E to D. The value figure is an indicative range based on past sales, not a valuation, and your property value could potentially range between 283500.0 GBP and 297200.0 GBP.",
+  "numbers": [
+   270,
+   2227.9,
+   0.32,
+   2,
+   81,
+   283500,
+   297200
+  ],
+  "score": 56,
+  "classification": "Moderate",
+  "score_after": 81,
+  "classification_after": "Highly efficient",
+  "band": "E",
+  "sap_after": 68.4,
+  "baseline_gas": 0,
+  "scenario_ids": [
+   "loft_insulation",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "feasible_ids": [
+   "loft_insulation",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "expect_scenario": null
+ },
+ {
+  "id": "D7",
+  "cat": "whatif-freetext",
+  "status": 200,
+  "ms": 3617,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Insulating the solid walls of your 1820s detached cottage could make a significant difference. Currently, your home has a very poor green home score of 23 and an EPC band F. Solid wall insulation is estimated to save 3819.7 kWh of gas per year and reduce your carbon footprint by 0.7 tonnes of CO2e annually.\n\nThe indicative cost for this work ranges from 4470.0 to 13590.0 GBP. While it is a disruptive and costly project, it could improve your energy efficiency rating to a SAP 51 (band E). This change might also lead to an indicative property value range of 410000.0 to 413500.0 GBP.\n\nPlease note that savings, carbon, and value figures are estimates, not guarantees. The value figure is an indicative range based on past sales, not a formal valuation. As your cottage is an older property, you may need consent for these works if it has listed or conservation status. Cavity wall insulation was not calculated as your walls are not unfilled cavity walls.",
+  "numbers": [
+   1820,
+   23,
+   3819.7,
+   0.7,
+   2,
+   4470,
+   13590,
+   51,
+   410000,
+   413500
+  ],
+  "score": 23,
+  "classification": "Very poor",
+  "score_after": 37,
+  "classification_after": "Poor",
+  "band": "F",
+  "sap_after": 51.2,
+  "baseline_gas": 19723.3,
+  "scenario_ids": [
+   "cavity_wall_insulation",
+   "solid_wall_insulation"
+  ],
+  "feasible_ids": [
+   "loft_insulation",
+   "solid_wall_insulation",
+   "double_glazing",
+   "smart_thermostat",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "scenario_notes": [
+   "Cavity wall insulation cannot be added to this scenario: Walls are not"
+  ],
+  "expect_scenario": [
+   "cavity_wall_insulation",
+   "solid_wall_insulation"
+  ]
+ },
+ {
+  "id": "D8",
+  "cat": "whatif-freetext",
+  "status": 422,
+  "ms": 1921,
+  "detail": "{\"detail\":\"This box only answers what-if questions about upgrades. Ask about adding, skipping or only doing specific upgrades, for example “What if I only add s",
+  "expect_scenario": [
+   "heat_pump"
+  ]
+ },
+ {
+  "id": "E1",
+  "cat": "data-scenario",
+  "status": 200,
+  "ms": 15797,
+  "generator": "template",
+  "attempts": 1,
+  "text": "Your home scores 45 out of 100, which puts it in the Poor group. Some details were missing or estimated, so the score could be anywhere from 0 to 90. The biggest gaps are energy efficiency (12 points short) and energy use per m² (10 points short). After the upgrades, the score could rise to about 55 out of 100. Some figures rest on incomplete or modelled data; see the data notes. All figures are estimates, not guarantees.",
+  "numbers": [
+   45,
+   100,
+   0,
+   90,
+   12,
+   10,
+   55
+  ],
+  "score": 45,
+  "classification": "Poor",
+  "score_after": 55,
+  "classification_after": "Moderate",
+  "band": null,
+  "sap_after": null,
+  "baseline_gas": null,
+  "largest_saving": null,
+  "recommendation_names": [
+   "Roof or loft insulation",
+   "Solar panels"
+  ]
+ },
+ {
+  "id": "E2",
+  "cat": "data-scenario",
+  "status": 200,
+  "ms": 2725,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Your home has a Green Home Score of 38, which is classified as poor. Key issues include a low EPC rating of SAP 25 (band F), missing cavity wall insulation, and no solar panels. To improve, you should first consider cavity wall and loft insulation to 270 mm, alongside smart heating controls.\n\nAn air source heat pump is highly recommended to replace your gas boiler. This would reduce gas use by 12000.0 kWh, though your electricity use would go up by 3600.0 kWh. Adding solar panels could further save 419.7 kWh of electricity. Following this plan could reduce your total carbon footprint by 1.73 tonnes of CO2e per year.\n\nThe potential value of your home could reach an indicative range of £303,100.0 to £318,000.0. Please note that all savings, carbon, and value figures are estimates, not guarantees. The value figure is an indicative range based on past sales, not a formal valuation. All recommendations are subject to survey.",
+  "numbers": [
+   38,
+   25,
+   270,
+   12000,
+   3600,
+   419.7,
+   1.73,
+   2,
+   303100,
+   318000
+  ],
+  "score": 38,
+  "classification": "Poor",
+  "score_after": 84,
+  "classification_after": "Highly efficient",
+  "band": "A",
+  "sap_before": 25,
+  "sap_after": 50.1,
+  "baseline_gas": 12000,
+  "warnings": [],
+  "expect_conflict_warning": true
+ },
+ {
+  "id": "E3",
+  "cat": "data-scenario",
+  "status": 200,
+  "ms": 3014,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Your home has a Green Home Score of 57, which is moderate. You are already doing well with a heat pump and double glazing, but your insulation and lack of solar panels are holding you back. Your loft only has 100 mm of insulation, and your cavity walls are unfilled.\n\nI recommend starting with cavity wall and loft insulation to reach 270 mm, alongside a smart thermostat. While these individual steps show a 0.0 kWh saving on their own in this model, they prepare your home for better efficiency. Adding solar panels is the biggest win, potentially saving 419.7 kWh of electricity.\n\nFollowing this plan could save 0.06 tonnes of carbon each year. Your EPC could improve from band D to B, with an indicative value range between £301,300 and £307,300. Please remember that savings, carbon, and value figures are estimates, not guarantees; the value figure is an indicative range based on past sales, not a valuation. All recommendations are subject to a survey.",
+  "numbers": [
+   57,
+   100,
+   270,
+   0,
+   419.7,
+   0.06,
+   301300,
+   307300
+  ],
+  "score": 57,
+  "classification": "Moderate",
+  "score_after": 85,
+  "classification_after": "Highly efficient",
+  "band": "D",
+  "sap_after": 86,
+  "baseline_gas": 12000,
+  "largest_saving": "Solar panels",
+  "recommendation_names": [
+   "Cavity wall insulation",
+   "Roof or loft insulation",
+   "Heating controls upgrade",
+   "Solar panels"
+  ],
+  "warnings": [],
+  "expect_conflict_warning": true
+ },
+ {
+  "id": "E4",
+  "cat": "data-scenario",
+  "status": 200,
+  "ms": 3180,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Your 1960s semi-detached home in the North West currently has a Green Home Score of 56, which is moderate. The main issues are your uninsulated cavity walls and thin loft insulation of only 100 mm.\n\nTo improve, you should first consider cavity wall insulation and topping up your loft to 270 mm. While these individual steps show 0.0 kWh in immediate savings on your metered data, they are vital before installing an air source heat pump. Adding solar panels could save 419.7 kWh of electricity. If you complete the full plan, your score could reach 94, making the home highly efficient.\n\nThese improvements could save 0.06 tonnes of carbon per year. Regarding your property value, moving from EPC band D to B suggests an indicative range between £301,300 and £307,300. Please remember that all savings, carbon, and value figures are estimates, not guarantees; the value figure is an indicative range based on past sales, not a formal valuation.",
+  "numbers": [
+   1960,
+   56,
+   100,
+   270,
+   0,
+   419.7,
+   94,
+   0.06,
+   301300,
+   307300
+  ],
+  "score": 56,
+  "classification": "Moderate",
+  "score_after": 94,
+  "classification_after": "Highly efficient",
+  "band": "D",
+  "sap_after": 85.1,
+  "baseline_gas": 0,
+  "warnings": [],
+  "expect_conflict_warning": true
+ },
+ {
+  "id": "E5",
+  "cat": "data-scenario",
+  "status": 200,
+  "ms": 2857,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Your home has a Green Home Score of 46, which is classified as Poor. The main issues are a lack of renewable generation and poor insulation, specifically your 100 mm loft insulation and unfilled cavity walls. Because we have fewer than 12 months of meter data, your baseline energy use of 11510 kWh is modelled based on similar homes.\n\nI recommend starting with cavity wall insulation and topping up your loft insulation to 270 mm. These are cost-effective ways to stop heat escaping. Upgrading to an air source heat pump is also highly suitable, though your electricity use would go up by 2676 kWh as your gas use falls to zero.\n\nFollowing the full plan could save 1.36 tonnes of carbon annually. Total energy savings are estimated at 7059.5 kWh, though electricity use goes up by 1860.5 kWh overall. These figures and the potential value range of 301300 to 307300 pounds are indicative estimates, not guarantees or a formal valuation.",
+  "numbers": [
+   46,
+   100,
+   12,
+   11510,
+   270,
+   2676,
+   1.36,
+   7059.5,
+   1860.5,
+   301300,
+   307300
+  ],
+  "score": 46,
+  "classification": "Poor",
+  "score_after": 84,
+  "classification_after": "Highly efficient",
+  "band": "D",
+  "sap_after": 85.1,
+  "baseline_gas": 8920
+ },
+ {
+  "id": "E6",
+  "cat": "data-scenario",
+  "status": 200,
+  "ms": 2717,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Your 1965 detached home in M20 has a Green Home Score of 73, which is classified as Good. You already have an impressive EPC band B, supported by 300 mm loft insulation and filled cavity walls. However, you currently lack renewable energy.\n\nTo reach a score of 96 and an A rating, the top recommendation is an air source heat pump. This would replace your gas boiler, meaning gas use falls by 15600 kWh to zero, though electricity use will go up by 4680 kWh. Adding solar panels is also recommended, which could save 674.5 kWh of electricity.\n\nTogether, these changes could save 2.27 tonnes of carbon annually. Please note that savings and carbon figures are estimates, not guarantees. A negative saving means your electricity use goes up. Regarding your home's worth, the indicative range is between 300600 and 304100 pounds. This is an estimate based on past sales, not a formal valuation. All figures are indicative of potential impact.",
+  "numbers": [
+   1965,
+   20,
+   73,
+   300,
+   96,
+   15600,
+   4680,
+   674.5,
+   2.27,
+   300600,
+   304100
+  ],
+  "score": 73,
+  "classification": "Good",
+  "score_after": 96,
+  "classification_after": "Highly efficient",
+  "band": "B",
+  "sap_after": 96.1,
+  "baseline_gas": 15600
+ },
+ {
+  "id": "E7",
+  "cat": "data-scenario",
+  "status": 200,
+  "ms": 2753,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Adding solid wall insulation and a heat pump is part of a plan that changes your energy use. For the heat pump on its own, gas use falls to zero but electricity use rises, meaning electricity use goes up by -3600.0 kWh. \n\nPlease note that savings, carbon and value figures are estimates, not guarantees. The value figure is an indicative range based on past sales, not a valuation.",
+  "numbers": [
+   3600
+  ],
+  "score": 45,
+  "classification": "Poor",
+  "score_after": 92,
+  "classification_after": "Highly efficient",
+  "band": "D",
+  "sap_after": 86.3,
+  "baseline_gas": 12000,
+  "scenario_ids": [
+   "loft_insulation",
+   "solid_wall_insulation",
+   "smart_thermostat",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "feasible_ids": [
+   "loft_insulation",
+   "solid_wall_insulation",
+   "smart_thermostat",
+   "heat_pump",
+   "solar_pv"
+  ],
+  "expect_scenario": [
+   "solid_wall_insulation",
+   "heat_pump"
+  ]
+ },
+ {
+  "id": "E8",
+  "cat": "data-scenario",
+  "status": 200,
+  "ms": 2118,
+  "generator": "llm",
+  "attempts": 1,
+  "text": "Hello! Regarding your question about adding a heat pump, an air source heat pump cannot be added to this scenario because your current heating fuel is outside our energy model (only grid electricity and gas are metered). \n\nPlease also note that no monthly meter readings were supplied, and there is not enough meter data or home details to estimate energy use, so savings cannot be estimated. Savings, carbon and value figures are estimates, not guarantees; the value figure is an indicative range based on past sales, not a valuation. \n\nIf you asked for something else, it was not calculated.",
+  "numbers": [],
+  "score": 45,
+  "classification": "Poor",
+  "score_after": 45,
+  "classification_after": "Poor",
+  "band": null,
+  "sap_after": null,
+  "baseline_gas": null,
+  "scenario_ids": [
+   "loft_insulation",
+   "heat_pump"
+  ],
+  "feasible_ids": [
+   "loft_insulation"
+  ],
+  "scenario_notes": [
+   "Air source heat pump cannot be added to this scenario: Current heating"
+  ],
+  "expect_scenario": [
+   "heat_pump"
+  ]
+ }
+]

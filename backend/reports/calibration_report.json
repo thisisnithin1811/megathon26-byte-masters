@@ -1,0 +1,25 @@
+{
+  "space_heating_share_gas_used": 0.826,
+  "loft_insulation": {
+    "n_test_homes": 26653,
+    "modelled_space_heating_reduction_mean": 0.06672296293889703,
+    "modelled_reduction_of_annual_gas": 0.055113167387528944,
+    "need_measured_reduction_of_annual_gas": 0.0475,
+    "need_ci95": [
+      0.0363,
+      0.0578
+    ],
+    "calibration_factor_k": 0.8618630039170702
+  },
+  "cavity_wall_insulation": {
+    "n_test_homes": 18885,
+    "modelled_space_heating_reduction_mean": 0.19028844954764385,
+    "modelled_reduction_of_annual_gas": 0.15717825932635382,
+    "need_measured_reduction_of_annual_gas": 0.1237,
+    "need_ci95": [
+      0.1124,
+      0.1346
+    ],
+    "calibration_factor_k": 0.7870045165925783
+  }
+}

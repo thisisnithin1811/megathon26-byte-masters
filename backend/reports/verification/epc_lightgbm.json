@@ -1,0 +1,113 @@
+{
+  "n_test": 183155,
+  "lightgbm_backend": "lightgbm",
+  "sap": {
+    "hosted_lgb_only": {
+      "n": 183155,
+      "mae": 4.032983712989912,
+      "rmse": 5.776852265658482,
+      "r2": 0.8007934934813418,
+      "mape_pct": 8.152679935654549,
+      "band_accuracy": 0.7015260298654146,
+      "within_one_band": 0.99071824411018
+    },
+    "local_stack": {
+      "n": 183155,
+      "mae": 4.017429870763718,
+      "rmse": 5.75728435719405,
+      "r2": 0.8021407506288804,
+      "mape_pct": 8.107830653241018,
+      "band_accuracy": 0.701416832737299,
+      "within_one_band": 0.990985777074063
+    },
+    "baseline": {
+      "n": 183155,
+      "mae": 6.547260517048402,
+      "rmse": 9.813853243598189,
+      "r2": 0.4250896657713842,
+      "mape_pct": 19.757487443556414,
+      "band_accuracy": 0.5674374163959488,
+      "within_one_band": 0.9486609702164833
+    },
+    "baseline_name": "median SAP by property type x build decade (train split)",
+    "reported_lgb_mae": 4.035196947357365,
+    "reported_stack_mae": 4.020235738785572
+  },
+  "heating_demand": {
+    "hosted_lgb_only": {
+      "n": 183095,
+      "mae": 0.1636730946905454,
+      "rmse": 0.23276920035075568,
+      "r2": 0.8302551252871373,
+      "mape_pct": 3790637.9014363694
+    },
+    "local_stack": {
+      "n": 183095,
+      "mae": 0.1629607425383849,
+      "rmse": 0.2318638914780439,
+      "r2": 0.8315729345480369,
+      "mape_pct": 3670775.9690971156
+    },
+    "baseline": {
+      "n": 183095,
+      "mae": 0.4034837490136612,
+      "rmse": 0.5262991058180451,
+      "r2": 0.1322174653575039,
+      "mape_pct": 8574286.786665529
+    },
+    "baseline_name": "median by property type x heating system (train split)",
+    "reported_lgb_mae": 0.16367309469054542,
+    "reported_stack_mae": 0.1629657184042593
+  },
+  "retrofit_classifiers": {
+    "loft_insulation": {
+      "prevalence": 0.11036007752996096,
+      "auc": 0.9789470406972338,
+      "average_precision": 0.8863229029923763,
+      "rule_auc": 0.8703715266888618,
+      "rule": "pitched roof with recorded loft insulation below 200 mm",
+      "reported_auc": 0.9789470406972338
+    },
+    "cavity_wall_insulation": {
+      "prevalence": 0.15403892877617317,
+      "auc": 0.9806658433541701,
+      "average_precision": 0.9410711740567369,
+      "rule_auc": 0.8572909939817646,
+      "rule": "cavity wall recorded as not insulated",
+      "reported_auc": 0.9806658433541701
+    },
+    "solid_wall_insulation": {
+      "prevalence": 0.22715732576233244,
+      "auc": 0.9865710209357819,
+      "average_precision": 0.9699535841587764,
+      "rule_auc": 0.9452497294724558,
+      "rule": "solid wall recorded as not insulated",
+      "reported_auc": 0.9865710209357819
+    },
+    "double_glazing": {
+      "prevalence": 0.08410908793098741,
+      "auc": 0.9513767088414111,
+      "average_precision": 0.8332298139755018,
+      "rule_auc": 0.6938293864950847,
+      "rule": "glazing level below double (single or secondary)",
+      "reported_auc": 0.9513767088414111
+    },
+    "smart_heating_controls": {
+      "prevalence": 0.1535202424176244,
+      "auc": 0.9855625712630379,
+      "average_precision": 0.9151603903165894,
+      "rule_auc": 0.8744561805252269,
+      "rule": "controls level below programmer + room thermostat + TRVs",
+      "reported_auc": 0.9855625712630379
+    },
+    "solar_pv": {
+      "prevalence": 0.6404083972591521,
+      "auc": 0.9895905022452619,
+      "average_precision": 0.9918949961329261,
+      "rule_auc": 0.9272778498329819,
+      "rule": "no PV and not a flat",
+      "reported_auc": 0.9895905022452619
+    }
+  },
+  "seconds": 82.4
+}

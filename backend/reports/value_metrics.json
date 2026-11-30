@@ -1,0 +1,44 @@
+{
+  "data": {
+    "standard_sales_in_sample": 156571,
+    "sales_joined_to_epc": 151163,
+    "split_counts": {
+      "train": 105794,
+      "val": 22819,
+      "test": 22550
+    },
+    "districts_in_model": 2126,
+    "sale_dates": [
+      "2023-01-03 00:00:00",
+      "2026-08-28 00:00:00"
+    ]
+  },
+  "test": {
+    "n": 22550,
+    "mae": 60009.58256787996,
+    "rmse": 123897.71688141477,
+    "r2": 0.8308301799989969,
+    "mape_pct": 17.367879685915426
+  },
+  "baseline": "median price by postcode district x property type (train split)",
+  "baseline_test": {
+    "n": 22550,
+    "mae": 98631.21949002217,
+    "rmse": 204013.75234531017,
+    "r2": 0.5413143349703858,
+    "mape_pct": 26.740152210243075
+  },
+  "uplift_plus_12_sap_points_pct": {
+    "median": 1.155401346747409,
+    "p10": 0.0,
+    "p90": 4.357409559659273,
+    "spread_between_bootstrap_models_median": 1.965417848684381
+  },
+  "best_iterations": [
+    438,
+    382,
+    402,
+    418,
+    320
+  ]
+}

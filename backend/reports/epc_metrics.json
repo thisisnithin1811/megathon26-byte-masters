@@ -1,0 +1,236 @@
+{
+  "data": {
+    "certificates_sampled": 1822610,
+    "properties": 1222473,
+    "split_counts": {
+      "train": 855720,
+      "val": 183598,
+      "test": 183155
+    },
+    "features": [
+      "ptype",
+      "year_built",
+      "floor_area",
+      "region",
+      "wall_construction",
+      "wall_insulated",
+      "roof_type",
+      "loft_mm",
+      "glazing_level",
+      "glazing_coverage",
+      "heat_system",
+      "main_fuel",
+      "controls_level",
+      "pv_pct",
+      "solar_thermal",
+      "lodgement_year"
+    ]
+  },
+  "sap_model": {
+    "target": "SAP points (current_energy_efficiency)",
+    "best_iteration": 700,
+    "test": {
+      "n": 183155,
+      "mae": 4.035196947357365,
+      "rmse": 5.778701045233358,
+      "r2": 0.8006659680277978,
+      "mape_pct": 8.357468061492249
+    },
+    "test_band_accuracy": 0.7015260298654146,
+    "baseline": "median SAP by property type x build decade (train split)",
+    "baseline_test": {
+      "n": 183155,
+      "mae": 6.547260517048402,
+      "rmse": 9.813853243598189,
+      "r2": 0.4250896657713842,
+      "mape_pct": 19.757487443556414
+    },
+    "baseline_band_accuracy": 0.5674374163959488,
+    "n_train": 855720,
+    "n_val": 183598,
+    "n_test": 183155,
+    "feature_importance_gain": {
+      "ptype": 35002416.0,
+      "year_built": 230679303.0,
+      "floor_area": 8828724.0,
+      "region": 4001250.0,
+      "wall_construction": 5946369.0,
+      "wall_insulated": 67238089.0,
+      "roof_type": 26073465.0,
+      "loft_mm": 35030255.0,
+      "glazing_level": 10045487.0,
+      "glazing_coverage": 9217554.0,
+      "heat_system": 106889788.0,
+      "main_fuel": 10736612.0,
+      "controls_level": 33437502.0,
+      "pv_pct": 5870448.0,
+      "solar_thermal": 188722.0,
+      "lodgement_year": 17969120.0
+    }
+  },
+  "heatcost_model": {
+    "target": "log(heating_cost_current / floor area)",
+    "best_iteration": 1155,
+    "use": "ratio after/before = relative change in space-heating demand for fabric and controls retrofits",
+    "test": {
+      "n": 183095,
+      "mae": 0.16367309469054542,
+      "rmse": 0.23276920035075568,
+      "r2": 0.8302551252871373,
+      "mape_pct": 3790637.9014363703
+    },
+    "baseline": "median by property type x heating system (train split)",
+    "baseline_test": {
+      "n": 183095,
+      "mae": 0.4034837490136613,
+      "rmse": 0.5262991058180452,
+      "r2": 0.13221746535750378,
+      "mape_pct": 8574286.786665527
+    }
+  },
+  "feasibility_models": {
+    "loft_insulation": {
+      "epc_improvement_ids": [
+        "5"
+      ],
+      "prevalence_test": 0.11036007752996096,
+      "test_auc": 0.9789470406972338,
+      "test_avg_precision": 0.8863229029923763,
+      "rule_baseline": "pitched roof with recorded loft insulation below 200 mm",
+      "rule_baseline_auc": 0.8703715266888618,
+      "best_iteration": 246
+    },
+    "cavity_wall_insulation": {
+      "epc_improvement_ids": [
+        "6"
+      ],
+      "prevalence_test": 0.15403892877617317,
+      "test_auc": 0.9806658433541701,
+      "test_avg_precision": 0.9410711740567369,
+      "rule_baseline": "cavity wall recorded as not insulated",
+      "rule_baseline_auc": 0.8572909939817646,
+      "best_iteration": 156
+    },
+    "solid_wall_insulation": {
+      "epc_improvement_ids": [
+        "7"
+      ],
+      "prevalence_test": 0.22715732576233244,
+      "test_auc": 0.9865710209357819,
+      "test_avg_precision": 0.9699535841587764,
+      "rule_baseline": "solid wall recorded as not insulated",
+      "rule_baseline_auc": 0.9452497294724558,
+      "best_iteration": 159
+    },
+    "double_glazing": {
+      "epc_improvement_ids": [
+        "8",
+        "9",
+        "56"
+      ],
+      "prevalence_test": 0.08410908793098741,
+      "test_auc": 0.9513767088414111,
+      "test_avg_precision": 0.8332298139755018,
+      "rule_baseline": "glazing level below double (single or secondary)",
+      "rule_baseline_auc": 0.6938293864950847,
+      "best_iteration": 170
+    },
+    "smart_heating_controls": {
+      "epc_improvement_ids": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18"
+      ],
+      "prevalence_test": 0.1535202424176244,
+      "test_auc": 0.9855625712630379,
+      "test_avg_precision": 0.9151603903165894,
+      "rule_baseline": "controls level below programmer + room thermostat + TRVs",
+      "rule_baseline_auc": 0.8744561805252269,
+      "best_iteration": 218
+    },
+    "solar_pv": {
+      "epc_improvement_ids": [
+        "34"
+      ],
+      "prevalence_test": 0.6404083972591521,
+      "test_auc": 0.9895905022452619,
+      "test_avg_precision": 0.9918949961329261,
+      "rule_baseline": "no PV and not a flat",
+      "rule_baseline_auc": 0.9272778498329819,
+      "best_iteration": 359
+    }
+  },
+  "costs": {
+    "recommendation_rows_scanned": 113061955,
+    "measures": {
+      "loft_insulation": {
+        "low_gbp": 190.0,
+        "high_gbp": 440.0,
+        "n_recommendations": 825996,
+        "epc_improvement_ids": [
+          "5"
+        ],
+        "example_text": "Increase loft insulation to 270 mm"
+      },
+      "cavity_wall_insulation": {
+        "low_gbp": 550.0,
+        "high_gbp": 1500.0,
+        "n_recommendations": 1368166,
+        "epc_improvement_ids": [
+          "6"
+        ],
+        "example_text": "Cavity wall insulation"
+      },
+      "solid_wall_insulation": {
+        "low_gbp": 4470.0,
+        "high_gbp": 13590.0,
+        "n_recommendations": 2313524,
+        "epc_improvement_ids": [
+          "7"
+        ],
+        "example_text": "50 mm internal or external wall insulation"
+      },
+      "double_glazing": {
+        "low_gbp": 2740.0,
+        "high_gbp": 4980.0,
+        "n_recommendations": 672396,
+        "epc_improvement_ids": [
+          "8",
+          "9",
+          "56"
+        ],
+        "example_text": "Replace single glazed windows with low-E double glazed windows"
+      },
+      "smart_heating_controls": {
+        "low_gbp": 330.0,
+        "high_gbp": 430.0,
+        "n_recommendations": 882428,
+        "epc_improvement_ids": [
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18"
+        ],
+        "example_text": "Upgrade heating controls"
+      },
+      "solar_pv": {
+        "low_gbp": 4100.0,
+        "high_gbp": 6100.0,
+        "n_recommendations": 6008648,
+        "epc_improvement_ids": [
+          "34"
+        ],
+        "example_text": "Solar photovoltaic panels, 2.5 kWp"
+      }
+    }
+  }
+}

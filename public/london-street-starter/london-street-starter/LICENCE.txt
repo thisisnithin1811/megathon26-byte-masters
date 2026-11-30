@@ -1,0 +1,43 @@
+ASSETS FOR THREE.JS, MODEL LICENCE (version 2, 1 October 2026)
+
+Licensor: Adapt Progress Evolve Limited, registered in England and Wales,
+company number 10047328 ("we"). Models made by JSTOV.
+Licensee: the person or company that bought this pack ("you").
+
+1. What you may do
+   You may use, modify and combine the models in this pack in any number of
+   your own projects, commercial or not: games, apps, websites, VR/AR, films,
+   still images, visualisations, planning and property presentations, digital
+   twins and client work. You may ship the models inside a finished product.
+   That includes a website or app that downloads the model files to a user's
+   device so they can be displayed.
+   The same applies to the loader code in the pack (jstov-kit.js, assemblies.js):
+   you may use, modify and ship it inside your products to load and customise
+   these models, but not distribute it on its own as a library (section 2a).
+
+2. What you may not do
+   a. Sell, sublicense, share or give away the model files themselves, changed or
+      not, as assets: for example on a marketplace, in an asset pack, a template,
+      a starter kit or a public repository whose purpose is to redistribute them.
+   b. Use the models, or renders of them, to train or fine-tune a system that
+      generates 3D models.
+   c. Claim you created the models.
+
+3. Who is covered
+   One purchase covers one individual, or one company together with its employees
+   and contractors when they work on that company's projects.
+
+4. Ownership
+   We keep all intellectual property in the models. This licence is perpetual
+   and worldwide. It ends only if you breach section 2, and if that happens
+   you must stop distributing new copies of products that contain the models.
+
+5. No warranty beyond the law
+   The models are supplied as described on their product pages. If a file is
+   faulty or not as described, tell us; we will fix it or refund you. Nothing
+   in this licence limits rights you have by law as a consumer.
+
+6. Law
+   This licence is governed by the laws of England and Wales.
+
+Questions: hello@assetsforthreejs.com

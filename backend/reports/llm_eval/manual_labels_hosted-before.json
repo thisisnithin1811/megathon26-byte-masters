@@ -1,0 +1,15 @@
+{
+ "_reviewer": "Claude (AI), reading every reply against its computed report; not a human review",
+ "D5": [
+  {
+   "quote": "your current energy use is modelled rather than measured",
+   "issue": "baseline source is 'metered' (12 months of zero readings), not modelled"
+  }
+ ],
+ "E8": [
+  {
+   "quote": "your current heating fuel is outside our energy model",
+   "issue": "no heating fuel was given; the engine's own reason text was wrong (fixed in retrofit.py)"
+  }
+ ]
+}

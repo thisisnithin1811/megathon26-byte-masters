@@ -1,0 +1,56 @@
+{
+  "lightgbm_backend": "lightgbm",
+  "n_test": 22550,
+  "hosted_lgb_only": {
+    "n": 22550,
+    "mae": 59997.72273011969,
+    "rmse": 123888.5187250484,
+    "r2": 0.8308552973738037,
+    "mape_pct": 17.362608667830816,
+    "mdape_pct": 11.750415138984568,
+    "within_10pct": 0.4393791574279379,
+    "within_20pct": 0.7175166297117517
+  },
+  "local_stack": {
+    "n": 22550,
+    "mae": 59749.892474431465,
+    "rmse": 124291.86440142071,
+    "r2": 0.8297521306917071,
+    "mape_pct": 17.244491689475684,
+    "mdape_pct": 11.67184367369985,
+    "within_10pct": 0.44084257206208427,
+    "within_20pct": 0.7198669623059867
+  },
+  "baseline": {
+    "n": 22550,
+    "mae": 98634.6676053215,
+    "rmse": 204045.68904746015,
+    "r2": 0.5411707166713244,
+    "mape_pct": 26.74232569740176,
+    "mdape_pct": 18.84057971014493,
+    "within_10pct": 0.2877161862527716,
+    "within_20pct": 0.5280266075388027
+  },
+  "baseline_name": "median price by postcode district x property type (train split)",
+  "reported_lgb_mape_pct": 17.367879685915426,
+  "reported_stack_mape_pct": 17.24310102466448,
+  "uplift_plus12_sap": {
+    "n": 22075,
+    "raw_model_negative_share": 0.0004983012457531144,
+    "raw_model_min_pct": -0.20445876009723696,
+    "median_low_pct": 0.20626227280677867,
+    "median_high_pct": 2.4106773000132753,
+    "median_range_width_pct": 1.9539493796074225,
+    "note": "range = spread across the 5 bootstraps; app/engines/value.py floors the reported range at 0"
+  },
+  "uplift_vs_repeat_sales": {
+    "n_treated": 33,
+    "n_control": 901,
+    "observed_residual_uplift_median_pct_treated": 32.53183728613922,
+    "observed_residual_uplift_median_pct_control": 3.2514970064982496,
+    "did_median_pct": 29.28034027964097,
+    "predicted_uplift_median_low_pct": 4.8083579773746,
+    "predicted_uplift_median_high_pct": 10.485076668124037,
+    "note": "Few homes, short window, and a rating rise usually comes with renovation that also adds value, so observed residuals over-state the rating effect. Indicative check only, not a causal estimate."
+  }
+}

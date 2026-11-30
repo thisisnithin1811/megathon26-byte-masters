@@ -1,0 +1,471 @@
+[
+  {
+    "property_id": "EPC-T00102",
+    "property_type": "detached",
+    "region": "London",
+    "score": 31,
+    "classification": "Poor",
+    "improvement_potential_pct": 70.5,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "LOW_EPC_RATING",
+      "POOR_INSULATION",
+      "HIGH_CARBON_HEATING",
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Roof or loft insulation (to 270 mm)",
+      "Solid wall insulation (internal or external)",
+      "Double glazing"
+    ]
+  },
+  {
+    "property_id": "P10005",
+    "property_type": "detached",
+    "region": "Yorkshire and The Humber",
+    "score": 23,
+    "classification": "Very poor",
+    "improvement_potential_pct": 70.2,
+    "baseline_source": "metered",
+    "key_issues": [
+      "LOW_EPC_RATING",
+      "HIGH_ENERGY_INTENSITY",
+      "HIGH_CARBON_HEATING",
+      "POOR_INSULATION",
+      "POOR_GLAZING",
+      "NO_RENEWABLES",
+      "BASIC_CONTROLS"
+    ],
+    "top_retrofits": [
+      "Roof or loft insulation (to 270 mm)",
+      "Solid wall insulation (internal or external)",
+      "Double glazing"
+    ]
+  },
+  {
+    "property_id": "EPC-T00063",
+    "property_type": "semi_detached",
+    "region": "North East",
+    "score": 45,
+    "classification": "Poor",
+    "improvement_potential_pct": 68.0,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "LOW_EPC_RATING",
+      "POOR_INSULATION",
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Solid wall insulation (internal or external)",
+      "Roof or loft insulation (to 270 mm)",
+      "Air source heat pump"
+    ]
+  },
+  {
+    "property_id": "EPC-T00008",
+    "property_type": "bungalow",
+    "region": "East of England",
+    "score": 41,
+    "classification": "Poor",
+    "improvement_potential_pct": 67.0,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "POOR_INSULATION",
+      "LOW_EPC_RATING",
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Solid wall insulation (internal or external)",
+      "Roof or loft insulation (to 270 mm)",
+      "Air source heat pump"
+    ]
+  },
+  {
+    "property_id": "EPC-T00019",
+    "property_type": "semi_detached",
+    "region": "London",
+    "score": 41,
+    "classification": "Poor",
+    "improvement_potential_pct": 66.6,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "POOR_INSULATION",
+      "LOW_EPC_RATING",
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Cavity wall insulation",
+      "Roof or loft insulation (to 270 mm)",
+      "Heating controls upgrade (smart thermostat, room thermostat and TRVs)"
+    ]
+  },
+  {
+    "property_id": "EPC-T00053",
+    "property_type": "terraced",
+    "region": "North West",
+    "score": 42,
+    "classification": "Poor",
+    "improvement_potential_pct": 66.4,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "POOR_INSULATION",
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Solid wall insulation (internal or external)",
+      "Roof or loft insulation (to 270 mm)",
+      "Double glazing"
+    ]
+  },
+  {
+    "property_id": "EPC-T00118",
+    "property_type": "detached",
+    "region": "Yorkshire and The Humber",
+    "score": 43,
+    "classification": "Poor",
+    "improvement_potential_pct": 66.0,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "POOR_INSULATION",
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Cavity wall insulation",
+      "Roof or loft insulation (to 270 mm)",
+      "Heating controls upgrade (smart thermostat, room thermostat and TRVs)"
+    ]
+  },
+  {
+    "property_id": "EPC-T00107",
+    "property_type": "flat",
+    "region": "Yorkshire and The Humber",
+    "score": 49,
+    "classification": "Poor",
+    "improvement_potential_pct": 65.9,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Solid wall insulation (internal or external)",
+      "Roof or loft insulation (to 270 mm)",
+      "Air source heat pump"
+    ]
+  },
+  {
+    "property_id": "EPC-T00147",
+    "property_type": "terraced",
+    "region": "North East",
+    "score": 42,
+    "classification": "Poor",
+    "improvement_potential_pct": 65.8,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "LOW_EPC_RATING",
+      "NO_RENEWABLES",
+      "BASIC_CONTROLS"
+    ],
+    "top_retrofits": [
+      "Cavity wall insulation",
+      "Heating controls upgrade (smart thermostat, room thermostat and TRVs)",
+      "Air source heat pump"
+    ]
+  },
+  {
+    "property_id": "EPC-T00084",
+    "property_type": "terraced",
+    "region": "North West",
+    "score": 43,
+    "classification": "Poor",
+    "improvement_potential_pct": 65.6,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "POOR_INSULATION",
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Solid wall insulation (internal or external)",
+      "Roof or loft insulation (to 270 mm)",
+      "Air source heat pump"
+    ]
+  },
+  {
+    "property_id": "P10001",
+    "property_type": "semi_detached",
+    "region": "Yorkshire and The Humber",
+    "score": 24,
+    "classification": "Very poor",
+    "improvement_potential_pct": 64.8,
+    "baseline_source": "metered",
+    "key_issues": [
+      "HIGH_ENERGY_INTENSITY",
+      "LOW_EPC_RATING",
+      "POOR_INSULATION",
+      "HIGH_CARBON_HEATING",
+      "POOR_GLAZING",
+      "NO_RENEWABLES",
+      "BASIC_CONTROLS"
+    ],
+    "top_retrofits": [
+      "Roof or loft insulation (to 270 mm)",
+      "Solid wall insulation (internal or external)",
+      "Double glazing"
+    ]
+  },
+  {
+    "property_id": "EPC-T00092",
+    "property_type": "flat",
+    "region": "London",
+    "score": 39,
+    "classification": "Poor",
+    "improvement_potential_pct": 64.3,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "POOR_INSULATION",
+      "POOR_GLAZING",
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Solid wall insulation (internal or external)",
+      "Double glazing",
+      "Air source heat pump"
+    ]
+  },
+  {
+    "property_id": "EPC-T00114",
+    "property_type": "terraced",
+    "region": "Yorkshire and The Humber",
+    "score": 45,
+    "classification": "Poor",
+    "improvement_potential_pct": 64.3,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "POOR_INSULATION",
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Solid wall insulation (internal or external)",
+      "Roof or loft insulation (to 270 mm)",
+      "Air source heat pump"
+    ]
+  },
+  {
+    "property_id": "EPC-T00127",
+    "property_type": "terraced",
+    "region": "Wales",
+    "score": 35,
+    "classification": "Poor",
+    "improvement_potential_pct": 64.2,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "LOW_EPC_RATING",
+      "POOR_INSULATION",
+      "POOR_GLAZING",
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Solid wall insulation (internal or external)",
+      "Roof or loft insulation (to 270 mm)",
+      "Double glazing"
+    ]
+  },
+  {
+    "property_id": "EPC-T00048",
+    "property_type": "terraced",
+    "region": "South West",
+    "score": 45,
+    "classification": "Poor",
+    "improvement_potential_pct": 64.1,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "POOR_INSULATION",
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Solid wall insulation (internal or external)",
+      "Heating controls upgrade (smart thermostat, room thermostat and TRVs)",
+      "Air source heat pump"
+    ]
+  },
+  {
+    "property_id": "EPC-T00086",
+    "property_type": "semi_detached",
+    "region": "London",
+    "score": 44,
+    "classification": "Poor",
+    "improvement_potential_pct": 63.6,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "LOW_EPC_RATING",
+      "NO_RENEWABLES",
+      "BASIC_CONTROLS"
+    ],
+    "top_retrofits": [
+      "Cavity wall insulation",
+      "Heating controls upgrade (smart thermostat, room thermostat and TRVs)",
+      "Air source heat pump"
+    ]
+  },
+  {
+    "property_id": "EPC-T00050",
+    "property_type": "terraced",
+    "region": "Wales",
+    "score": 45,
+    "classification": "Poor",
+    "improvement_potential_pct": 63.2,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "POOR_INSULATION",
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Solid wall insulation (internal or external)",
+      "Roof or loft insulation (to 270 mm)",
+      "Air source heat pump"
+    ]
+  },
+  {
+    "property_id": "EPC-T00036",
+    "property_type": "semi_detached",
+    "region": "Yorkshire and The Humber",
+    "score": 45,
+    "classification": "Poor",
+    "improvement_potential_pct": 62.8,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "LOW_EPC_RATING",
+      "NO_RENEWABLES",
+      "POOR_INSULATION"
+    ],
+    "top_retrofits": [
+      "Cavity wall insulation",
+      "Roof or loft insulation (to 270 mm)",
+      "Heating controls upgrade (smart thermostat, room thermostat and TRVs)"
+    ]
+  },
+  {
+    "property_id": "EPC-T00005",
+    "property_type": "flat",
+    "region": "South East",
+    "score": 44,
+    "classification": "Poor",
+    "improvement_potential_pct": 62.7,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "POOR_INSULATION",
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Solid wall insulation (internal or external)",
+      "Roof or loft insulation (to 270 mm)",
+      "Air source heat pump"
+    ]
+  },
+  {
+    "property_id": "EPC-T00098",
+    "property_type": "bungalow",
+    "region": "South East",
+    "score": 54,
+    "classification": "Moderate",
+    "improvement_potential_pct": 62.6,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Double glazing",
+      "Heating controls upgrade (smart thermostat, room thermostat and TRVs)",
+      "Air source heat pump"
+    ]
+  },
+  {
+    "property_id": "EPC-T00020",
+    "property_type": "semi_detached",
+    "region": "Yorkshire and The Humber",
+    "score": 46,
+    "classification": "Poor",
+    "improvement_potential_pct": 62.1,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "NO_RENEWABLES",
+      "POOR_INSULATION"
+    ],
+    "top_retrofits": [
+      "Cavity wall insulation",
+      "Roof or loft insulation (to 270 mm)",
+      "Heating controls upgrade (smart thermostat, room thermostat and TRVs)"
+    ]
+  },
+  {
+    "property_id": "EPC-T00110",
+    "property_type": "detached",
+    "region": "East of England",
+    "score": 49,
+    "classification": "Poor",
+    "improvement_potential_pct": 62.1,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "NO_RENEWABLES",
+      "POOR_INSULATION"
+    ],
+    "top_retrofits": [
+      "Cavity wall insulation",
+      "Roof or loft insulation (to 270 mm)",
+      "Air source heat pump"
+    ]
+  },
+  {
+    "property_id": "P10004",
+    "property_type": "terraced",
+    "region": "South West",
+    "score": 45,
+    "classification": "Poor",
+    "improvement_potential_pct": 61.9,
+    "baseline_source": "metered",
+    "key_issues": [
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Roof or loft insulation (to 270 mm)",
+      "Double glazing",
+      "Heating controls upgrade (smart thermostat, room thermostat and TRVs)"
+    ]
+  },
+  {
+    "property_id": "EPC-T00052",
+    "property_type": "flat",
+    "region": "London",
+    "score": 37,
+    "classification": "Poor",
+    "improvement_potential_pct": 61.8,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "POOR_INSULATION",
+      "POOR_GLAZING",
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Solid wall insulation (internal or external)",
+      "Double glazing",
+      "Air source heat pump"
+    ]
+  },
+  {
+    "property_id": "EPC-T00016",
+    "property_type": "terraced",
+    "region": "West Midlands",
+    "score": 49,
+    "classification": "Poor",
+    "improvement_potential_pct": 61.7,
+    "baseline_source": "modelled",
+    "key_issues": [
+      "POOR_INSULATION",
+      "NO_RENEWABLES"
+    ],
+    "top_retrofits": [
+      "Solid wall insulation (internal or external)",
+      "Roof or loft insulation (to 270 mm)",
+      "Air source heat pump"
+    ]
+  }
+]

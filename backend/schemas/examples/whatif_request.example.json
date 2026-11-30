@@ -1,0 +1,8 @@
+{
+  "property_id": "P10001",
+  "retrofits": [
+    "loft_insulation",
+    "solar_pv"
+  ],
+  "question": "What if I only do the loft and solar?"
+}

@@ -1,0 +1,293 @@
+{
+  "meta": {
+    "report_id": "af0a6d70-d5f2-4b4a-8e0e-fece078e5c9c",
+    "property_id": "P10002",
+    "generated_at": "2026-10-10T20:52:07+00:00",
+    "data_as_of": "2026-09",
+    "data_label": "synthetic demo record",
+    "methods": {
+      "score": "implemented",
+      "annualisation": "implemented",
+      "energy_model": "implemented",
+      "feasibility": "implemented",
+      "savings": "implemented",
+      "carbon": "implemented",
+      "value": "implemented",
+      "rating_after": "implemented",
+      "explanation_llm": "implemented",
+      "explanation_template": "implemented",
+      "memory": "implemented",
+      "seasonal_profiles": "placeholder"
+    },
+    "disclaimer": "All savings, carbon and value figures are model estimates, not guarantees, advice or valuations. Built on public UK open data (EPC, NEED, HM Land Registry, DESNZ) and labelled synthetic demo homes; no real customer data is used."
+  },
+  "property_summary": {
+    "property_type": "flat",
+    "year_built": "2019",
+    "floor_area_m2": "62",
+    "region": "North West",
+    "postcode_district": "M4",
+    "epc_band": "B",
+    "epc_band_source": "recorded",
+    "heating": "condensing_gas_boiler"
+  },
+  "data_quality": {
+    "months_available": 12,
+    "months_missing": [],
+    "annualisation": "electricity: 12/12 months summed; gas: 12/12 months summed",
+    "imputed_fields": [],
+    "warnings": [],
+    "scenario_notes": []
+  },
+  "baseline_energy": {
+    "electricity_kwh_yr": 2311.7,
+    "gas_kwh_yr": 4217.8,
+    "purchased_kwh_yr": 6529.5,
+    "demand_kwh_yr": 6529.5,
+    "intensity_kwh_m2": 105.3,
+    "source": "metered",
+    "modelled_range_10_90": null,
+    "space_heating_kwh_yr": 2916.6,
+    "gas_space_heating_kwh_yr": 2916.6,
+    "gas_space_heating_method": "summer baseline (annual - 12 x mean Jun-Aug)"
+  },
+  "green_home_score": {
+    "score": 69,
+    "score_unrounded": 68.91,
+    "classification": "Good",
+    "score_range": {
+      "low": 69,
+      "high": 69
+    },
+    "components": [
+      {
+        "key": "energy_efficiency",
+        "label": "Energy efficiency (EPC rating)",
+        "weight": 0.25,
+        "sub_score": 84.0,
+        "contribution": 21.0,
+        "points_lost": 4.0,
+        "input_summary": "SAP 84 (band B)",
+        "imputed": false
+      },
+      {
+        "key": "consumption_intensity",
+        "label": "Energy use per m²",
+        "weight": 0.2,
+        "sub_score": 82.0,
+        "contribution": 16.41,
+        "points_lost": 3.59,
+        "input_summary": "105 kWh/m²/yr",
+        "imputed": false
+      },
+      {
+        "key": "insulation",
+        "label": "Insulation",
+        "weight": 0.15,
+        "sub_score": 100.0,
+        "contribution": 15.0,
+        "points_lost": 0.0,
+        "input_summary": "cavity filled; home above (no roof)",
+        "imputed": false
+      },
+      {
+        "key": "heating_system",
+        "label": "Heating system",
+        "weight": 0.15,
+        "sub_score": 33.4,
+        "contribution": 5.01,
+        "points_lost": 9.99,
+        "input_summary": "condensing gas boiler (0.217 kg CO₂e per kWh of heat)",
+        "imputed": false
+      },
+      {
+        "key": "glazing",
+        "label": "Windows and glazing",
+        "weight": 0.1,
+        "sub_score": 80.0,
+        "contribution": 8.0,
+        "points_lost": 2.0,
+        "input_summary": "double glazing",
+        "imputed": false
+      },
+      {
+        "key": "renewables",
+        "label": "Renewable energy",
+        "weight": 0.1,
+        "sub_score": 0.0,
+        "contribution": 0.0,
+        "points_lost": 10.0,
+        "input_summary": "No solar PV",
+        "imputed": false
+      },
+      {
+        "key": "smart_controls",
+        "label": "Smart energy management",
+        "weight": 0.05,
+        "sub_score": 70.0,
+        "contribution": 3.5,
+        "points_lost": 1.5,
+        "input_summary": "programmer room thermostat TRVs",
+        "imputed": false
+      }
+    ]
+  },
+  "poor_performance": {
+    "is_poor": false,
+    "key_issues": [
+      {
+        "code": "NO_RENEWABLES",
+        "text": "No renewable generation: No solar PV"
+      }
+    ]
+  },
+  "improvement_potential": {
+    "available": true,
+    "pct": 0.0,
+    "reason": null
+  },
+  "recommendations": [],
+  "excluded_retrofits": [
+    {
+      "retrofit_id": "loft_insulation",
+      "name": "Roof or loft insulation (to 270 mm)",
+      "reason": "There is another home above, so there is no loft to insulate."
+    },
+    {
+      "retrofit_id": "cavity_wall_insulation",
+      "name": "Cavity wall insulation",
+      "reason": "Walls are not unfilled cavity walls."
+    },
+    {
+      "retrofit_id": "solid_wall_insulation",
+      "name": "Solid wall insulation (internal or external)",
+      "reason": "Walls are not uninsulated solid walls."
+    },
+    {
+      "retrofit_id": "double_glazing",
+      "name": "Double glazing",
+      "reason": "Already fully double or triple glazed."
+    },
+    {
+      "retrofit_id": "smart_thermostat",
+      "name": "Heating controls upgrade (smart thermostat, room thermostat and TRVs)",
+      "reason": "Full heating controls (room thermostat and TRVs, or smart controls) are already fitted; our data cannot measure extra savings from smart features."
+    },
+    {
+      "retrofit_id": "heat_pump",
+      "name": "Air source heat pump",
+      "reason": "No outdoor space recorded for the heat pump unit."
+    },
+    {
+      "retrofit_id": "solar_pv",
+      "name": "Solar panels (PV)",
+      "reason": "Flats usually have no roof of their own for panels."
+    }
+  ],
+  "package": {
+    "retrofits": [],
+    "after_energy": {
+      "electricity_kwh": 2311.7,
+      "gas_kwh": 4217.8,
+      "total_kwh": 6529.5
+    },
+    "savings": {
+      "electricity_kwh": 0.0,
+      "gas_kwh": 0.0,
+      "total_kwh": 0.0
+    },
+    "sum_of_individual_kwh": 0,
+    "interaction_adjustment_kwh": 0.0,
+    "steps": [],
+    "label": "Estimate, not a guarantee"
+  },
+  "carbon": {
+    "available": true,
+    "factors": [
+      {
+        "fuel": "electricity",
+        "kg_co2e_per_kwh": 0.14395,
+        "source": "DESNZ UK Government GHG Conversion Factors for Company Reporting 2026, flat file (ghg-conversion-factors-2026-flat-format-revised.xlsx), sheet 'Factors by Category'",
+        "status": "verified_official"
+      },
+      {
+        "fuel": "gas",
+        "kg_co2e_per_kwh": 0.18231,
+        "source": "DESNZ UK Government GHG Conversion Factors for Company Reporting 2026, flat file (ghg-conversion-factors-2026-flat-format-revised.xlsx), sheet 'Factors by Category'",
+        "status": "verified_official"
+      },
+      {
+        "fuel": "oil",
+        "kg_co2e_per_kwh": 0.24677,
+        "source": "DESNZ UK Government GHG Conversion Factors for Company Reporting 2026, flat file (ghg-conversion-factors-2026-flat-format-revised.xlsx), sheet 'Factors by Category'",
+        "status": "verified_official"
+      },
+      {
+        "fuel": "lpg",
+        "kg_co2e_per_kwh": 0.2145,
+        "source": "DESNZ UK Government GHG Conversion Factors for Company Reporting 2026, flat file (ghg-conversion-factors-2026-flat-format-revised.xlsx), sheet 'Factors by Category'",
+        "status": "verified_official"
+      }
+    ],
+    "per_fuel": [
+      {
+        "fuel": "electricity",
+        "delta_kwh": 0.0,
+        "delta_kg_co2e": 0.0
+      },
+      {
+        "fuel": "gas",
+        "delta_kwh": 0.0,
+        "delta_kg_co2e": 0.0
+      }
+    ],
+    "total_kg_co2e_yr": 0.0,
+    "total_t_co2e_yr": 0.0,
+    "formula": "dC = dE_elec x EF_elec + dE_gas x EF_gas, with dE = baseline - after (kWh/yr)",
+    "label": "Estimate, not a guarantee"
+  },
+  "score_after": {
+    "score": 69,
+    "classification": "Good",
+    "sap_after": 84.0,
+    "method_status": "implemented"
+  },
+  "property_value": {
+    "available": true,
+    "baseline_gbp": 215000,
+    "baseline_source": "placeholder baseline (synthetic)",
+    "rating_before": "B",
+    "rating_after": "B",
+    "sap_before": 84.0,
+    "sap_after": 84.0,
+    "uplift_pct": {
+      "low": 0.0,
+      "high": 0.0
+    },
+    "value_range_gbp": {
+      "low": 215000.0,
+      "high": 215000.0
+    },
+    "method_status": "implemented",
+    "caveat": "Indicative estimate of potential value impact, based on relationships between EPC ratings and sale prices in HM Land Registry data (2023-2026). It is not a valuation and does not prove that retrofits cause a price rise. Location, size, type and market conditions also matter."
+  },
+  "customer_memory": {
+    "customer_id": "C10002",
+    "rejected_retrofits": [],
+    "notes": [],
+    "effect": []
+  },
+  "explanation": {
+    "text": "Your home scores 69 out of 100, which puts it in the Good group. The biggest gaps are renewable energy (10 points short) and heating system (10 points short). We did not find any upgrades that suit this home from our current list. The estimated carbon reduction is 0.00 tonnes of CO₂e a year. All figures are estimates, not guarantees.",
+    "generator": "template",
+    "question": null,
+    "grounding": {
+      "numbers_found": 5,
+      "numbers_verified": 5,
+      "grounded_pct": 100.0,
+      "unsupported": []
+    },
+    "model": null,
+    "attempts": []
+  }
+}

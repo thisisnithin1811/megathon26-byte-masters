@@ -1,0 +1,29 @@
+{
+  "_doc": "kg CO2e per kWh, read directly from the DESNZ 2026 flat file by training/build_reference_data.py. Electricity = 'Electricity: UK' generated (Scope 2) + T&D losses (Scope 3), because a home's meter imports include the grid losses upstream. Fuels use the gross calorific value (Gross CV) factor, matching how UK gas bills and meters report kWh. Direct factors only (no well-to-tank).",
+  "factors": {
+    "electricity": {
+      "kg_co2e_per_kwh": 0.14395,
+      "source": "DESNZ UK Government GHG Conversion Factors for Company Reporting 2026, flat file (ghg-conversion-factors-2026-flat-format-revised.xlsx), sheet 'Factors by Category'",
+      "status": "verified_official",
+      "basis": "UK electricity generated 0.13096 (ID 7_400_4000_5_1) + T&D losses 0.01299 (ID 13_402_4000_5_1)"
+    },
+    "gas": {
+      "kg_co2e_per_kwh": 0.18231,
+      "source": "DESNZ UK Government GHG Conversion Factors for Company Reporting 2026, flat file (ghg-conversion-factors-2026-flat-format-revised.xlsx), sheet 'Factors by Category'",
+      "status": "verified_official",
+      "basis": "Natural gas, kWh (Gross CV), ID 1_100_1004_6_1"
+    },
+    "oil": {
+      "kg_co2e_per_kwh": 0.24677,
+      "source": "DESNZ UK Government GHG Conversion Factors for Company Reporting 2026, flat file (ghg-conversion-factors-2026-flat-format-revised.xlsx), sheet 'Factors by Category'",
+      "status": "verified_official",
+      "basis": "Burning oil (kerosene), kWh (Gross CV), ID 1_101_1010_6_1"
+    },
+    "lpg": {
+      "kg_co2e_per_kwh": 0.2145,
+      "source": "DESNZ UK Government GHG Conversion Factors for Company Reporting 2026, flat file (ghg-conversion-factors-2026-flat-format-revised.xlsx), sheet 'Factors by Category'",
+      "status": "verified_official",
+      "basis": "LPG, kWh (Gross CV), ID 1_100_1003_6_1"
+    }
+  }
+}

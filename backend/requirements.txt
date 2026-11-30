@@ -1,0 +1,18 @@
+# --- API (what the server needs) ---
+fastapi>=0.110
+uvicorn[standard]>=0.29
+gunicorn>=22.0
+pydantic>=2.6
+numpy>=1.26
+pandas>=2.1
+httpx>=0.27            # Gemini REST client
+pg8000>=1.31           # Neon Postgres (pure Python, no native libpq needed)
+python-dotenv>=1.0
+# Native LightGBM is optional at inference: app/lgbm_lite.py evaluates the same text models in pure
+# Python when the compiled library is missing or blocked. Install it for faster scoring:
+lightgbm>=4.3
+# The LightGBM+XGBoost stack (models/*_xgb.ubj, ~290 MB) is NOT installed here, so this file stays small
+# enough for a Vercel Python function. Without it app/ml.py predicts with LightGBM only.
+# For the full stack locally:  pip install -r requirements-stack.txt
+# --- tests ---
+pytest>=8.0

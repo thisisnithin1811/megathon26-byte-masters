@@ -1,0 +1,14 @@
+# systemd unit for a DigitalOcean droplet. Copy to /etc/systemd/system/greenhome.service
+[Unit]
+Description=Green Home Score API
+After=network.target
+
+[Service]
+User=www-data
+WorkingDirectory=/opt/greenhome/backend
+EnvironmentFile=/opt/greenhome/backend/.env
+ExecStart=/opt/greenhome/venv/bin/gunicorn app.main:app -k uvicorn.workers.UvicornWorker -w 2 -b 127.0.0.1:8000 --timeout 60
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

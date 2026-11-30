@@ -1,0 +1,135 @@
+{
+  "data": {
+    "rows": 50000,
+    "split_counts": {
+      "train": 35109,
+      "val": 7479,
+      "test": 7412
+    },
+    "target_year": 2023
+  },
+  "elec_model": {
+    "target": "Econs2023 (valid readings), kWh/yr",
+    "test": {
+      "n": 6734,
+      "mae": 1565.570031610885,
+      "rmse": 2568.580748541218,
+      "r2": 0.07351165202925036,
+      "mape_pct": 54.07129466741931
+    },
+    "baseline": "median by property type x floor-area band (train split)",
+    "baseline_test": {
+      "n": 6734,
+      "mae": 1607.083457083457,
+      "rmse": 2676.443427545111,
+      "r2": -0.005934380255877336,
+      "mape_pct": 53.70144198790109
+    },
+    "best_iteration": 63
+  },
+  "gas_model": {
+    "target": "Gcons2023 (valid, weather corrected), gas-heated homes, kWh/yr",
+    "test": {
+      "n": 5470,
+      "mae": 4109.9904786283505,
+      "rmse": 5776.289544196371,
+      "r2": 0.2831243348193806,
+      "mape_pct": 50.08076904467451
+    },
+    "baseline": "median by property type x floor-area band (train split)",
+    "baseline_test": {
+      "n": 5470,
+      "mae": 4360.767824497258,
+      "rmse": 6033.599175682544,
+      "r2": 0.21783416817557177,
+      "mape_pct": 55.9181707803163
+    },
+    "best_iteration": 92
+  },
+  "intensity_anchors": {
+    "p5": 62.0,
+    "p95": 303.0,
+    "n": 24154,
+    "method": "purchased kWh / floor-area band midpoint, gas-heated homes, train split"
+  },
+  "retrofit_effects_did": {
+    "loft_insulation": {
+      "available": true,
+      "fuel": "gas",
+      "n_treated": 3040,
+      "treated_by_install_year": {
+        "2007": 189,
+        "2008": 377,
+        "2009": 405,
+        "2010": 429,
+        "2011": 546,
+        "2012": 916,
+        "2013": 90,
+        "2014": 88
+      },
+      "change_frac": -0.0475,
+      "ci95_frac": [
+        -0.0578,
+        -0.0363
+      ],
+      "reduction_frac": 0.0475,
+      "reduction_ci95_frac": [
+        0.0363,
+        0.0578
+      ]
+    },
+    "cavity_wall_insulation": {
+      "available": true,
+      "fuel": "gas",
+      "n_treated": 2010,
+      "treated_by_install_year": {
+        "2007": 167,
+        "2008": 245,
+        "2009": 364,
+        "2010": 268,
+        "2011": 282,
+        "2012": 374,
+        "2013": 104,
+        "2014": 146,
+        "2015": 60
+      },
+      "change_frac": -0.1237,
+      "ci95_frac": [
+        -0.1346,
+        -0.1124
+      ],
+      "reduction_frac": 0.1237,
+      "reduction_ci95_frac": [
+        0.1124,
+        0.1346
+      ]
+    },
+    "solar_pv": {
+      "available": true,
+      "fuel": "elec",
+      "n_treated": 280,
+      "treated_by_install_year": {
+        "2011": 72,
+        "2012": 45,
+        "2013": 24,
+        "2014": 36,
+        "2015": 78,
+        "2016": 10,
+        "2017": 4,
+        "2018": 3,
+        "2019": 7,
+        "2021": 1
+      },
+      "change_frac": -0.1249,
+      "ci95_frac": [
+        -0.1627,
+        -0.0848
+      ],
+      "reduction_frac": 0.1249,
+      "reduction_ci95_frac": [
+        0.0848,
+        0.1627
+      ]
+    }
+  }
+}

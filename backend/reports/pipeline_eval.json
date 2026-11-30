@@ -1,0 +1,27 @@
+{
+  "n_homes": 1000,
+  "split": "test (held out from every model)",
+  "improvement_potential_ranking": {
+    "reference": "EPC energy_consumption_current -> energy_consumption_potential reduction (RdSAP recommended measures)",
+    "spearman_ours_full_plan_incl_heat_pump": 0.29097121573485163,
+    "spearman_ours_like_for_like_no_heat_pump": 0.3646847282782552,
+    "spearman_baseline_rank_by_worse_sap": 0.26543565976161004,
+    "top20pct_overlap_with_reference": 0.24083769633507854
+  },
+  "rating_after_vs_epc_potential": {
+    "mae_sap_points_full_plan": 6.056299999999999,
+    "same_band_share_full_plan": 0.56,
+    "mae_sap_points_no_heat_pump": 6.1796999999999995,
+    "same_band_share_no_heat_pump": 0.549,
+    "baseline_mae_no_change_predicted": 13.672,
+    "note": "Our plan and the EPC's recommended set differ (we add heat pumps, they add e.g. floor insulation)."
+  },
+  "share_flagged_poor": 0.347,
+  "classification_counts": {
+    "Moderate": 630,
+    "Poor": 342,
+    "Good": 22,
+    "Very poor": 5,
+    "Highly efficient": 1
+  }
+}

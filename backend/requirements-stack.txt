@@ -1,0 +1,6 @@
+# Full engine: the slim API set plus the LightGBM+XGBoost stack (models/stack_meta.json + models/*_xgb.ubj).
+# Used for local runs and the evaluation; not deployed to Vercel (size limit), where app/ml.py falls back
+# to LightGBM-only predictions.
+-r requirements.txt
+xgboost>=2.0
+scikit-learn>=1.3   # xgboost.XGBRegressor (used to load the stack models) needs it

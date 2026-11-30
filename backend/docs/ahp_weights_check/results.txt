@@ -1,0 +1,26 @@
+
+==== Green Home Score components  (n=7, RI=1.32)
+[A] exact-ratio matrix : lambda_max=7.0000  CI=0.00000  CR=0.00000
+[B] Saaty-scale matrix : lambda_max=7.0808  CI=0.01346  CR=0.01020  -> ACCEPT (threshold 0.10)
+criterion                          given   AHP(B)  diff
+Energy efficiency                  0.250  0.242  -0.008
+Energy consumption intensity       0.200  0.196  -0.004
+Insulation                         0.150  0.138  -0.012
+Heating system                     0.150  0.138  -0.012
+Windows and glazing                0.100  0.117  +0.017
+Renewable energy                   0.100  0.117  +0.017
+Smart energy management            0.050  0.050  +0.000
+
+==== Judging rubric  (n=9, RI=1.45)
+[A] exact-ratio matrix : lambda_max=9.0000  CI=0.00000  CR=0.00000
+[B] Saaty-scale matrix : lambda_max=9.0818  CI=0.01023  CR=0.00706  -> ACCEPT (threshold 0.10)
+criterion                          given   AHP(B)  diff
+Business relevance                 0.100  0.117  +0.017
+Green Home Score & insight         0.150  0.143  -0.007
+ML & recommendation                0.200  0.186  -0.014
+Savings, carbon & value            0.150  0.143  -0.007
+GenAI / LLM                        0.150  0.143  -0.007
+Technical architecture             0.100  0.117  +0.017
+Explainability & RAI               0.050  0.050  +0.000
+UX & dashboard                     0.050  0.050  +0.000
+Innovation                         0.050  0.050  +0.000

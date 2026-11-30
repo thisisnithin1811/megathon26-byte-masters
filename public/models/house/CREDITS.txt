@@ -1,0 +1,3 @@
+House by Quaternius (via Poly Pizza, model id HeHDd2rTpX). Quaternius releases its models under CC0 1.0
+(public domain); confirm on the model's download page before redistribution. Used as the single base model
+from which every EPC property type is generated at runtime (components/examples/house-kit.ts).

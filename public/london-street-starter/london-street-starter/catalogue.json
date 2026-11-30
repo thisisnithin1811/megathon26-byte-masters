@@ -1,0 +1,188 @@
+[
+ {
+  "id": "london-residential-benchmark",
+  "kind": "building",
+  "name": "Victorian terrace house",
+  "source_assembly": "london-residential-benchmark@4",
+  "unique_components": 19,
+  "placed_parts": 38,
+  "dimensions_m": [
+   5.12,
+   9.31,
+   12.85
+  ],
+  "lods": {
+   "high": {
+    "triangles": 21130,
+    "draws": 21
+   },
+   "medium": {
+    "triangles": 10594,
+    "draws": 21
+   },
+   "low": {
+    "triangles": 4846,
+    "draws": 21
+   }
+  }
+ },
+ {
+  "id": "london-shopfronts-restaurant",
+  "kind": "building",
+  "name": "Restaurant shopfront building",
+  "source_assembly": "london-shopfronts-restaurant@4",
+  "unique_components": 20,
+  "placed_parts": 31,
+  "dimensions_m": [
+   5.1,
+   9.19,
+   9.93
+  ],
+  "lods": {
+   "high": {
+    "triangles": 16736,
+    "draws": 27
+   },
+   "medium": {
+    "triangles": 8640,
+    "draws": 27
+   },
+   "low": {
+    "triangles": 3748,
+    "draws": 27
+   }
+  }
+ },
+ {
+  "id": "london-residential-gate-spear",
+  "kind": "prop",
+  "name": "Spear-top garden gate",
+  "version": 2,
+  "dimensions_m": [
+   1,
+   1.05,
+   0.102
+  ],
+  "lods": {
+   "high": {
+    "triangles": 602
+   },
+   "medium": {
+    "triangles": 362
+   },
+   "low": {
+    "triangles": 242
+   }
+  }
+ },
+ {
+  "id": "london-residential-railing-spear-short",
+  "kind": "prop",
+  "name": "Short spear-top railing",
+  "version": 2,
+  "dimensions_m": [
+   0.4,
+   1.05,
+   0.074
+  ],
+  "lods": {
+   "high": {
+    "triangles": 340
+   },
+   "medium": {
+    "triangles": 180
+   },
+   "low": {
+    "triangles": 100
+   }
+  }
+ },
+ {
+  "id": "london-shopfronts-cafe-table",
+  "kind": "prop",
+  "name": "Café table",
+  "version": 1,
+  "dimensions_m": [
+   0.76,
+   0.747,
+   0.76
+  ],
+  "lods": {
+   "high": {
+    "triangles": 220
+   },
+   "medium": {
+    "triangles": 140
+   },
+   "low": {
+    "triangles": 100
+   }
+  }
+ },
+ {
+  "id": "london-shopfronts-cafe-chair",
+  "kind": "prop",
+  "name": "Café chair",
+  "version": 1,
+  "dimensions_m": [
+   0.416,
+   0.862,
+   0.415
+  ],
+  "lods": {
+   "high": {
+    "triangles": 588
+   },
+   "medium": {
+    "triangles": 300
+   },
+   "low": {
+    "triangles": 156
+   }
+  }
+ },
+ {
+  "id": "london-shopfronts-a-board",
+  "kind": "prop",
+  "name": "A-board",
+  "version": 1,
+  "dimensions_m": [
+   0.71,
+   1.033,
+   0.608
+  ],
+  "lods": {
+   "high": {
+    "triangles": 440
+   },
+   "medium": {
+    "triangles": 248
+   },
+   "low": {
+    "triangles": 152
+   }
+  }
+ },
+ {
+  "id": "london-shopfronts-planter-box",
+  "kind": "prop",
+  "name": "Planter",
+  "version": 1,
+  "dimensions_m": [
+   0.88,
+   0.86,
+   0.4
+  ],
+  "lods": {
+   "high": {
+    "triangles": 960
+   },
+   "medium": {
+    "triangles": 456
+   },
+   "low": {
+    "triangles": 204
+   }
+  }
+ }
+]

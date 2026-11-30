@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>London Street Starter — three.js example</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #c9d3dc; font: 14px/1.4 system-ui, sans-serif; }
+    canvas { display: block; }
+    #ui { position: fixed; top: 12px; left: 12px; background: rgba(255,255,255,.88); padding: 8px 10px; border-radius: 6px; }
+    #ui label { margin-right: 8px; }
+  </style>
+  <!-- three.js is the ONLY thing loaded from the network; every model comes from this folder. -->
+  <script type="importmap">
+    { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.186.1/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.186.1/examples/jsm/"
+    } }
+  </script>
+</head>
+<body>
+  <div id="ui">
+    Detail:
+    <label><input type="radio" name="lod" value="high"> high</label>
+    <label><input type="radio" name="lod" value="medium" checked> medium</label>
+    <label><input type="radio" name="lod" value="low"> low</label>
+    <span id="status">loading…</span>
+  </div>
+  <script type="module" src="./example.js"></script>
+</body>
+</html>

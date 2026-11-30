@@ -1,0 +1,399 @@
+% Green Home Score and Retrofit Recommendation Engine: final report (Megathon X, PS2, Lloyds)
+% Build with Tectonic:  tectonic final_report.tex
+% or with TeX Live / MiKTeX:  xelatex final_report.tex  (run twice)
+% Needs Architecture.jpg and figures/home_types_3d.png next to this file.
+\documentclass[9pt]{extarticle}
+\usepackage[a4paper,left=10.5mm,right=10.5mm,top=8mm,bottom=9mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tikz}
+\usepackage{pgfplots}
+\usepackage[hidelinks]{hyperref}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{positioning}
+\pagestyle{empty}
+
+\definecolor{spruce}{HTML}{1F6B52}
+\definecolor{spruceL}{HTML}{DCEFE6}
+\definecolor{clay}{HTML}{C2622D}
+\definecolor{ink}{HTML}{17211F}
+\definecolor{mut}{HTML}{5B6B67}
+\definecolor{elec}{HTML}{3B6FD6}
+\definecolor{gas}{HTML}{E0742E}
+\color{ink}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\titleformat{\section}[block]{\normalsize\bfseries\color{spruce}}{\thesection}{5pt}{}[{\vspace{-2pt}\titlerule[0.6pt]}]
+\titlespacing*{\section}{0pt}{5pt}{3pt}
+\titleformat{\paragraph}[runin]{\bfseries\color{spruce}}{}{0pt}{}[.]
+\titlespacing*{\paragraph}{0pt}{2.5pt}{4pt}
+\setlist{itemsep=0.6pt,topsep=1pt,leftmargin=10pt,parsep=0pt}
+\renewcommand{\arraystretch}{1.08}
+\newcommand{\hl}[1]{\textbf{\color{spruce}#1}}
+\newcommand{\figcap}[1]{\par\vspace{1pt}{\scriptsize\color{mut}#1}}
+\pgfplotsset{every axis/.append style={font=\scriptsize, tick label style={font=\tiny}, label style={font=\scriptsize},
+  legend style={font=\tiny, draw=none, fill=none}, axis line style={mut}, tick style={mut}}}
+
+\begin{document}
+
+% ================================================================== PAGE 1
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[spruce] (current page.north west) rectangle ([yshift=-19mm]current page.north east);
+  \node[anchor=north west, text=white, font=\LARGE\bfseries, inner sep=0pt] at ([xshift=10.5mm,yshift=-5mm]current page.north west)
+    {Green Home Score and Retrofit Recommendation Engine};
+  \node[anchor=north west, text=white, font=\small, inner sep=0pt] at ([xshift=10.5mm,yshift=-12.5mm]current page.north west)
+    {Megathon X: Singularity \textbullet\ Problem Statement 2 (Lloyds) \textbullet\ Team Byte Masters \textbullet\
+     \href{https://megathon26-byte-masters.vercel.app/}{megathon26-byte-masters.vercel.app} \textbullet\ MIT licence};
+\end{tikzpicture}
+\vspace*{12.5mm}
+
+\section{The business problem, and why every home gets a digital twin}
+Most homeowners want a greener home but stall at the first question: where do I start, and is it worth the money? For a lender like
+Lloyds that hesitation is a missed opportunity. Green mortgages and further advances need a credible, explainable answer, and the bank's
+financed emissions only fall when real homes are upgraded. So we treat every property as a \hl{digital twin}: a living model that mirrors the
+home as it is today, lets the owner try upgrades on the model before spending a penny, and keeps updating as work is actually done.
+Seen together, the same twins become a portfolio the lender can act on.
+\begin{itemize}
+  \item \hl{Homeowner:} one place that says how green the home is, what to do first, what it costs, what it saves on bills, energy and carbon, and whether it could add value.
+  \item \hl{Lender:} a ranked book of homes by improvement potential, with CO$_2$e and value, so green lending goes where it moves the needle.
+  \item \hl{Trust:} every figure comes from models trained on UK open data. The AI only explains, and a checker blocks any number it did not get from the engines.
+\end{itemize}
+
+\section{System architecture and the twin lifecycle}
+\begin{minipage}[t]{0.585\linewidth}\vspace{0pt}
+  \includegraphics[width=\linewidth]{Architecture.jpg}
+  \figcap{Figure 1. Next.js 16 app with Clerk sign-in; a backend-for-frontend adds the user and an internal key; the FastAPI engine runs on
+  Vercel. Neon Postgres keeps homes, reports, memory and AI logs, with tables created on first use. Training runs offline with DuckDB.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.395\linewidth}\vspace{0pt}
+  \textbf{\color{spruce}The twin lifecycle}\par\vspace{2pt}
+  \begin{tikzpicture}[node distance=3.1mm, every node/.style={font=\scriptsize, align=center, rounded corners=2pt},
+      st/.style={draw=spruce, fill=spruceL, text width=0.93\linewidth, inner sep=2.6pt}]
+    \node[st] (a) {\textbf{Mirror}: home details and monthly meter readings build the twin};
+    \node[st, below=of a] (b) {\textbf{Diagnose}: Green Home Score, each component's contribution, key issues};
+    \node[st, below=of b] (c) {\textbf{Simulate}: feasible upgrades and every package, electricity and gas separately};
+    \node[st, below=of c] (d) {\textbf{Decide}: budget, suitability, bills, carbon and value side by side};
+    \node[st, below=of d] (e) {\textbf{Track}: upgrades marked as done update the twin, score and points};
+    \node[st, below=of e] (f) {\textbf{Aggregate}: the lender sees a portfolio of twins};
+    \foreach \x/\y in {a/b,b/c,c/d,d/e,e/f} \draw[->,thick,spruce] (\x) -- (\y);
+  \end{tikzpicture}
+  \vspace{4pt}
+
+  \textbf{\color{spruce}Headline numbers}\par\vspace{1pt}
+  \begin{tabularx}{\linewidth}{@{}Xr@{}}
+    \toprule
+    EPC homes used for training & 1,222,473\\
+    EPC recommendation rows read & 113,061,955\\
+    NEED homes with metered energy & 50,000\\
+    Land Registry sales, 2023 to 2026 & 151,163\\
+    Example homes in the app & 158\\
+    Package combinations per home & up to 127\\
+    Automated tests passing & 106\\
+    AI calls logged, numbers grounded & 177, 100\%\\
+    \bottomrule
+  \end{tabularx}
+\end{minipage}
+
+\section{Data, splits and leakage control}
+\begin{minipage}[t]{0.56\linewidth}\vspace{0pt}
+\small
+\begin{tabularx}{\linewidth}{@{}lrX@{}}
+\toprule
+\textbf{Source (Open Government Licence)} & \textbf{Used} & \textbf{What it feeds}\\
+\midrule
+EPC domestic certificates & 1.22M homes & features, SAP rating, heating demand\\
+EPC recommendations & 113M rows & relevance labels, indicative costs\\
+NEED anonymised 2025 & 50k homes & metered gas and electricity, retrofit effects\\
+HM Land Registry Price Paid & 151k sales & hedonic value models\\
+DESNZ GHG factors 2026 & flat file & kg CO$_2$e per kWh, per fuel\\
+\bottomrule
+\end{tabularx}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.42\linewidth}\vspace{0pt}
+Splits are by property (70/15/15 on a hash of the property key), so no home appears in two splits, and all results are on the untouched
+test split. Fields not known at prediction time, such as the EPC's own ``potential'' figures, serve only as reference labels. Meter months
+are annualised from the months available and a missing month is never read as zero. Synthetic demo homes are labelled; no customer data is used.
+\end{minipage}
+
+\section{How a what-if question flows through the twin, and what people see}
+\begin{minipage}[t]{0.5\linewidth}\vspace{0pt}
+\begin{tikzpicture}[node distance=2.6mm and 2.4mm, every node/.style={font=\scriptsize, align=center, rounded corners=2pt},
+    st/.style={draw=spruce, fill=spruceL, text width=2.5cm, minimum height=9.5mm, inner sep=2pt},
+    ai/.style={draw=clay, fill=clay!12, text width=2.5cm, minimum height=9.5mm, inner sep=2pt}]
+  \node[ai] (q) {\textbf{Question}\\``what if I skip the heat pump?''};
+  \node[ai, right=of q] (p) {\textbf{AI parser}\\picks catalogue ids only};
+  \node[st, right=of p] (e) {\textbf{All engines re-run}\\score, kWh, CO$_2$e, value};
+  \node[st, below=of e] (c) {\textbf{Number checker}\\every figure must match};
+  \node[ai, left=of c] (x) {\textbf{AI explains}\\one retry if a number fails};
+  \node[st, left=of x] (t) {\textbf{Answer}\\or a fixed template};
+  \draw[->,thick,spruce] (q) -- (p); \draw[->,thick,spruce] (p) -- (e); \draw[->,thick,spruce] (e) -- (c);
+  \draw[->,thick,spruce] (c) -- (x); \draw[->,thick,spruce] (x) -- (t);
+\end{tikzpicture}
+\figcap{Figure 11. The core rule in code: models calculate, the AI only selects and explains. Orange steps use the AI; green steps are deterministic.}
+\vspace{3pt}
+
+Explanations, the chat and the voice assistant all follow this path. Each AI call is logged in Neon with its grounding result, so the
+Methodology page shows live groundedness, and the assistant only ever sees the signed-in customer's own home. Typical replies arrive in 1.3 to 2.5 seconds, and a full report with every package needs just one short AI call.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.475\linewidth}\vspace{0pt}
+\textbf{\color{spruce}What the customer and the lender see}\par\vspace{1pt}
+\begin{itemize}
+  \item \hl{My home:} one twin per account, a 3D today versus upgraded view, a retrofit tracker, green points, levels from Seedling to Forest, and best upgrade packages for the saved budget.
+  \item \hl{Examples:} 158 homes with the full report, a 3D model built for the EPC home type, and a what-if panel that re-runs every engine.
+  \item \hl{Leaderboard:} ranked by Green Home Score by district, region or everyone, with ties sharing a rank.
+  \item \hl{Portfolio:} the lender's view of flagged homes, potential, CO$_2$e and value.
+  \item \hl{History, Methodology, Assistant:} memory timeline and saved reports, live weights and metrics, and a chat and voice assistant on every page.
+\end{itemize}
+\end{minipage}
+
+% ================================================================== PAGE 2
+\newpage
+\section{What the engine does}
+\begin{minipage}[t]{0.49\linewidth}\vspace{0pt}
+\paragraph{Green Home Score} $S=\sum_k w_k s_k$ with the brief's fixed weights (25, 20, 15, 15, 10, 10 and 5\%). Each sub-score has a
+documented mapping that never rewards a worse home, checked by property tests. Energy efficiency uses only the recorded rating; intensity
+uses only metered kWh per m$^2$, anchored at the NEED 5th and 95th percentiles (62 and 303 kWh/m$^2$). A big house is not punished for its
+total use and nothing is counted twice. Missing inputs are estimated, flagged and widen the score range.
+
+\paragraph{Efficiency detector} Poor and Very poor homes are flagged with key issues, ranked by points lost. Improvement potential is
+$100\times(E_{base}-E_{after})/E_{base}$ on purchased energy (grid imports plus gas) with only feasible upgrades, and it shows as unavailable,
+never zero, when there is no baseline.
+
+\paragraph{Retrofit engine} Hard rules decide what is feasible: already fitted, physically impossible, constraints, or rejected by the
+customer. Six LightGBM classifiers, trained on whether an EPC assessor recommended the measure, set High, Medium or Low suitability, and a
+benefit check stops a measure that saves almost nothing from being called High. Order follows the physics: fabric, controls, heating, then generation.
+
+\paragraph{Savings and carbon} Upgrades run one after another, each acting on the home the last one left, so interactions are modelled,
+not summed. Fabric and controls use the heating-demand model as a before and after ratio, scaled by a factor $k$ calibrated to metered NEED
+results. A heat pump switches fuel (gas to zero, electricity up) and solar only cuts grid imports. Increases are negative savings, and
+$\Delta C=\Delta E_{elec}EF_{elec}+\Delta E_{gas}EF_{gas}$ with DESNZ 2026 factors.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\linewidth}\vspace{0pt}
+\paragraph{Property value} Five bootstrap LightGBM and XGBoost hedonic models (location, size, type, age, rating, market year) predict the
+same home before and after the plan's rating change, holding everything else fixed. Their spread gives the range. It is labelled an indicative
+association, never a valuation or a causal claim.
+
+\paragraph{Budget-aware package optimiser} Single upgrades do not add up, so we rank whole packages. Every combination of the feasible
+upgrades is simulated (at most $2^7-1=127$, so the search is exact and needs no linearisation), costed from EPC indicative costs minus
+eligible grants (Boiler Upgrade Scheme), and scored on cost, kWh, CO$_2$e, bill saving, score after and suitability. Within the budget it
+returns the Pareto front, the best savings per pound, the biggest energy and carbon cuts, and a balanced pick that becomes the plan, in about 0.2 s.
+
+\paragraph{Grounded AI} Gemini receives only a compact facts object built from the computed report. A checker matches every number in the
+reply to the report; one retry is allowed, then a fixed template is used. A what-if question becomes catalogue ids through constrained JSON,
+every engine re-runs, and only then is the result explained. The chat and voice assistant share read-only, user-scoped tools (report,
+what-if, package ranking, own records, charts, remember) behind a topic gate.
+
+\paragraph{Memory and the living twin} Memory keeps constraints, budget, and rejected or completed upgrades. It changes what is suggested,
+never how it is calculated, and the History page shows how the plan changed as memory grew.
+\end{minipage}
+
+\vspace{4pt}
+\begin{minipage}[t]{0.325\linewidth}\vspace{0pt}
+\begin{tikzpicture}
+\begin{axis}[xbar stacked, width=\linewidth, height=5.6cm, bar width=6pt, xmin=0, xmax=26, xlabel={points, out of each component's weight},
+  symbolic y coords={Smart,Renewables,Glazing,Heating,Insulation,Intensity,Efficiency}, ytick=data, y dir=reverse,
+  legend columns=2, legend style={at={(0.5,1.03)},anchor=south}, enlarge y limits=0.08, xmajorgrids, grid style={mut!20}]
+\addplot[fill=spruce, draw=none] coordinates {(11.8,Efficiency) (5.4,Intensity) (2.4,Insulation) (3.4,Heating) (0,Glazing) (0,Renewables) (1.2,Smart)};
+\addplot[fill=clay!45, draw=none] coordinates {(13.2,Efficiency) (14.6,Intensity) (12.6,Insulation) (11.6,Heating) (10,Glazing) (10,Renewables) (3.8,Smart)};
+\legend{earned, lost}
+\end{axis}
+\end{tikzpicture}
+\figcap{Figure 2. Why P10001 scores 24/100 (Very poor): points earned and lost in each of the seven components.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.325\linewidth}\vspace{0pt}
+\begin{tikzpicture}
+\begin{axis}[ybar, width=\linewidth, height=5.6cm, bar width=4.6pt, ymin=-5600, ymax=17500, ylabel={kWh/yr saved on its own},
+  symbolic x coords={Loft,Solid wall,Glazing,Controls,Heat pump,Solar}, xtick=data, x tick label style={rotate=35,anchor=east},
+  legend columns=2, legend style={at={(0.5,1.03)},anchor=south}, ymajorgrids, grid style={mut!20}, scaled y ticks=false,
+  yticklabel={\pgfmathprintnumber[fixed,precision=0]{\tick}}]
+\addplot[fill=elec, draw=none] coordinates {(Loft,0) (Solid wall,0) (Glazing,0) (Controls,0) (Heat pump,-4851) (Solar,600)};
+\addplot[fill=gas, draw=none] coordinates {(Loft,1000) (Solid wall,2812) (Glazing,1251) (Controls,2127) (Heat pump,16169) (Solar,0)};
+\legend{electricity, gas}
+\draw[mut] (axis cs:Loft,0) -- (axis cs:Solar,0);
+\end{axis}
+\end{tikzpicture}
+\figcap{Figure 3. Saving per fuel for each feasible upgrade. The heat pump removes gas but adds 4,851 kWh of electricity, a negative saving.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.325\linewidth}\vspace{0pt}
+\begin{tikzpicture}
+\begin{axis}[width=\linewidth, height=5.6cm, xlabel={net cost after grants (\pounds k)}, ylabel={bill saving (\pounds/yr)},
+  xmin=0, xmax=25, ymin=-300, ymax=560, legend columns=2, legend style={at={(0.5,1.03)},anchor=south}, grid=major, grid style={mut!20}]
+\addplot[only marks, mark=*, mark size=1.3pt, mut!45] coordinates {
+(9.03,177)(5.10,158)(9.345,220)(5.415,221)(12.89,237)(14.571,-39)(14.13,335)(9.401,-162)(8.96,237)(10.641,-103)(14.886,16)(14.445,378)
+(10.956,-24)(18.431,36)(17.99,395)(14.951,84)(19.671,119)(14.501,-4)(18.746,89)(15.266,136)(19.986,174)(18.811,128)(23.531,194)(19.126,181)};
+\addplot[only marks, mark=*, mark size=1.6pt, spruce] coordinates {
+(0.315,63)(0.38,134)(5.541,-261)(4.175,140)(0.695,191)(5.856,-182)(9.41,274)(4.24,181)(5.921,-93)(5.48,292)(13.205,279)(9.725,316)
+(4.555,240)(9.716,-86)(9.275,298)(6.236,-21)(5.795,350)(13.27,310)(14.51,432)(9.781,-34)(9.34,339)(11.021,65)(13.585,352)(18.305,437)
+(14.825,474)(10.096,40)(9.655,398)(14.816,73)(11.336,138)(18.37,468)(20.051,242)(14.881,124)(18.685,510)(23.846,247)(20.366,294)
+(15.196,199)(23.911,286)(24.226,339)};
+\draw[clay, dashed, thick] (axis cs:5,-300) -- (axis cs:5,560) node[pos=0.07, right, font=\tiny, clay] {\pounds5k budget};
+\draw[mut] (axis cs:0,0) -- (axis cs:25,0);
+\legend{other packages, best trade-offs}
+\end{axis}
+\end{tikzpicture}
+\figcap{Figure 4. All 63 packages for P10001. Controls alone pay back in about 3 years; under \pounds5k the plan becomes loft, glazing and controls.}
+\end{minipage}
+
+\vspace{4pt}
+\begin{minipage}[t]{0.53\linewidth}\vspace{0pt}
+\textbf{\color{spruce}Retrofit catalogue (documented sources, used by every engine)}\par\vspace{1pt}
+\scriptsize\renewcommand{\arraystretch}{1.3}
+\begin{tabularx}{\linewidth}{@{}lrX@{}}
+\toprule
+\textbf{Measure} & \textbf{EPC indicative cost} & \textbf{How the saving is modelled}\\
+\midrule
+Loft insulation (to 270 mm) & \pounds190 to \pounds440 & heating-demand ratio, $k=0.86$ (NEED, 3,040 homes)\\
+Cavity wall insulation & \pounds550 to \pounds1,500 & heating-demand ratio, $k=0.79$ (NEED, 2,010 homes)\\
+Solid wall insulation & \pounds4,470 to \pounds13,590 & heating-demand ratio, mean $k$ (no metered data)\\
+Double glazing & \pounds2,740 to \pounds4,980 & heating-demand ratio, mean $k$\\
+Heating controls & \pounds330 to \pounds430 & heating-demand ratio, mean $k$\\
+Air source heat pump & \pounds13,041 median & fuel switch, SPF 2.8 against boiler 0.84\\
+Solar PV & \pounds4,100 to \pounds6,100 & 12.5\% of grid imports (NEED metered)\\
+\bottomrule
+\end{tabularx}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.45\linewidth}\vspace{0pt}
+\begin{tikzpicture}
+\begin{axis}[ybar, width=\linewidth, height=4.9cm, bar width=11pt, ymin=0, ymax=23500, ylabel={kWh/yr},
+  symbolic x coords={Electricity,Gas,Purchased total}, xtick=data, enlarge x limits=0.22, legend columns=2,
+  legend style={at={(0.5,1.03)},anchor=south}, ymajorgrids, grid style={mut!20}, scaled y ticks=false,
+  yticklabel={\pgfmathprintnumber[fixed,precision=0]{\tick}}, nodes near coords, nodes near coords style={font=\tiny},
+  point meta=explicit symbolic]
+\addplot[fill=mut!45, draw=none] coordinates {(Electricity,4804)[4,804] (Gas,16169)[16,169] (Purchased total,20973)[20,973]};
+\addplot[fill=spruce, draw=none] coordinates {(Electricity,7379)[7,379] (Gas,0)[0] (Purchased total,7379)[7,379]};
+\legend{today, after the full plan}
+\end{axis}
+\end{tikzpicture}
+\figcap{Figure 10. P10001 per fuel: electricity rises by 2,574 kWh, gas falls to zero, and purchased energy drops by 64.8\%, its improvement potential.}
+\end{minipage}
+
+\vspace{4pt}
+\textbf{\color{spruce}Customer memory: how the plan changes as the twin learns about the home (P10001, every row re-run by the engines)}\par\vspace{1pt}
+{\footnotesize\renewcommand{\arraystretch}{1.45}
+\begin{tabularx}{\linewidth}{@{}p{0.25\linewidth}cXrrrr@{}}
+\toprule
+\textbf{What the customer told us} & \textbf{Feasible} & \textbf{Plan} & \textbf{Net kWh/yr} & \textbf{CO$_2$e t/yr} & \textbf{Score after} & \textbf{Cost}\\
+\midrule
+Nothing yet & 6 & loft, solid wall, glazing, controls, heat pump, solar & 13,595 & 2.58 & 94 & \pounds24,226\\
+No outdoor space for a heat pump & 5 & loft, solid wall, glazing, controls, solar & 6,189 & 1.11 & 73 & \pounds18,685\\
+Solid wall insulation is not for me & 4 & loft, glazing, controls, solar & 4,415 & 0.78 & 60 & \pounds9,655\\
+Loft insulation is already done & 3 & glazing, controls, solar & 3,476 & 0.61 & 53 & \pounds9,340\\
+My budget is \pounds5,000 & 3 & controls (the best balance within budget) & 2,127 & 0.39 & 32 & \pounds380\\
+\bottomrule
+\end{tabularx}}
+\figcap{Scores and savings never come from memory: memory only changes which upgrades are allowed and the budget, and the engines recalculate every row.}
+
+
+% ================================================================== PAGE 3
+\newpage
+\section{The digital twin in practice: one model, every UK home type}
+\includegraphics[width=\linewidth, trim=0 46 0 0, clip]{figures/home_types_3d.png}
+\figcap{Figure 5. Built in the browser from one CC0 house model: detached (with solar), semi-detached (with a heat pump), mid-terrace, bungalow,
+and a flat with its floor highlighted. The model is cut at its storey lines and re-assembled for the EPC type, coloured by build era, and shows
+the home's own features. On My home the twin shows today and upgraded side by side, so the customer sees exactly what changes and why.}
+
+\textbf{Worked example (P10001, the brief's home).} Rating E, gas boiler, single glazing, 50 mm loft and no solar give \hl{24/100, Very poor}.
+Six feasible upgrades in install order (loft, solid wall, glazing, controls, heat pump, solar) save a net \hl{13,595 kWh/yr}: gas falls by
+16,169 kWh while electricity rises by 2,574 kWh, and interactions take 5,513 kWh off the sum of the single upgrades. That is \hl{2.58 t CO$_2$e/yr}
+and an indicative value change of \hl{+9.7\% to +20.3\%} (rating E to A), with a score of 94 after the plan.
+
+\section{Results on the held-out test split}
+\begin{minipage}[t]{0.555\linewidth}\vspace{0pt}
+\small
+\begin{tabularx}{\linewidth}{@{}Xlrr@{}}
+\toprule
+\textbf{Model} & \textbf{Metric} & \textbf{Ours} & \textbf{Baseline}\\
+\midrule
+EPC rating (stack) & MAE, SAP points & \textbf{4.02} & 6.55\\
+EPC rating & R$^2$ / same band & \textbf{0.80 / 70\%} & 0.43 / 57\%\\
+Space-heating demand & R$^2$ (log) & \textbf{0.83} & 0.13\\
+Retrofit relevance (6) & ROC-AUC & \textbf{0.95 to 0.99} & 0.69 to 0.95\\
+Metered gas (fallback) & MAE kWh & \textbf{4,110} & 4,361\\
+Metered electricity (fallback) & MAE kWh & \textbf{1,566} & 1,607\\
+Property value (5 models) & MAPE / R$^2$ & \textbf{17.2\% / 0.83} & 26.7\% / 0.54\\
+Improvement-potential rank & Spearman $\rho$ & \textbf{0.365} & 0.265\\
+Rating after plan vs EPC & MAE, SAP points & \textbf{6.18} & 13.67\\
+\bottomrule
+\end{tabularx}
+\figcap{Baselines: medians by type and decade, type and heating, or district and type; one rule per measure; ranking by worse SAP; predicting no
+change. The pipeline checks use 1,000 held-out EPC homes, with the EPC's own potential figures as reference labels.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.43\linewidth}\vspace{0pt}
+\begin{tikzpicture}
+\begin{axis}[ybar, width=\linewidth, height=5.5cm, bar width=4.6pt, ymin=0.6, ymax=1.02, ylabel={ROC-AUC},
+  symbolic x coords={Loft,Cavity,Solid,Glazing,Controls,Solar}, xtick=data, legend columns=2,
+  legend style={at={(0.5,1.03)},anchor=south}, ymajorgrids, grid style={mut!20}]
+\addplot[fill=spruce, draw=none] coordinates {(Loft,0.979) (Cavity,0.981) (Solid,0.987) (Glazing,0.951) (Controls,0.986) (Solar,0.990)};
+\addplot[fill=mut!40, draw=none] coordinates {(Loft,0.870) (Cavity,0.857) (Solid,0.945) (Glazing,0.694) (Controls,0.874) (Solar,0.927)};
+\legend{our classifier, rule baseline}
+\end{axis}
+\end{tikzpicture}
+\figcap{Figure 6. Retrofit relevance on held-out homes against one documented rule per measure.}
+\end{minipage}
+
+\vspace{3pt}
+\begin{minipage}[t]{0.325\linewidth}\vspace{0pt}
+\begin{tikzpicture}
+\begin{axis}[ybar, width=\linewidth, height=6.85cm, bar width=7pt, ymin=0, ymax=18, ylabel={\% of annual fuel saved},
+  symbolic x coords={Loft,Cavity wall,Solar PV}, xtick=data, enlarge x limits=0.25, legend columns=2,
+  legend style={at={(0.5,1.03)},anchor=south}, ymajorgrids, grid style={mut!20}]
+\addplot[fill=mut!45, draw=none] coordinates {(Loft,5.5) (Cavity wall,15.7)};
+\addplot[fill=spruce, draw=none, error bars/.cd, y dir=both, y explicit] coordinates {(Loft,4.8) +- (0,1.1) (Cavity wall,12.4) +- (0,1.1) (Solar PV,12.5) +- (0,3.9)};
+\legend{EPC model, NEED metered (95\% CI)}
+\end{axis}
+\end{tikzpicture}
+\figcap{Figure 7. Metered evidence corrects the performance gap: loft $k=0.86$ and cavity $k=0.79$ (3,040 and 2,010 homes).}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.325\linewidth}\vspace{0pt}
+\begin{tikzpicture}
+\begin{axis}[ybar, width=\linewidth, height=6.85cm, bar width=9pt, ymin=0, ymax=128, ylabel={AI calls logged},
+  symbolic x coords={Explain,Chat,What-if,Parse}, xtick=data, enlarge x limits=0.18, ymajorgrids, grid style={mut!20},
+  nodes near coords, nodes near coords style={font=\tiny}]
+\addplot[fill=spruce, draw=none] coordinates {(Explain,108) (Chat,35) (What-if,16) (Parse,18)};
+\end{axis}
+\end{tikzpicture}
+\figcap{Figure 8. Live AI log in Neon: 177 calls, 100\% of numbers grounded, no reply with an unsupported number, 1.3 to 2.5 s on average.}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.325\linewidth}\vspace{0pt}
+\begin{tikzpicture}
+\begin{axis}[ybar, width=\linewidth, height=6.85cm, bar width=9pt, ymin=0, ymax=115, ylabel={homes},
+  symbolic x coords={Highly eff.,Good,Moderate,Poor,Very poor}, xtick={Highly eff.,Good,Moderate,Poor,Very poor},
+  x tick label style={rotate=25,anchor=east}, enlarge x limits=0.14, ymajorgrids, grid style={mut!20},
+  nodes near coords, nodes near coords style={font=\tiny}]
+\addplot[fill=spruce, draw=none, bar shift=0pt] coordinates {(Highly eff.,1) (Good,7) (Moderate,97)};
+\addplot[fill=clay, draw=none, bar shift=0pt] coordinates {(Poor,50) (Very poor,3)};
+\end{axis}
+\end{tikzpicture}
+\figcap{Figure 9. Lender view of 158 example homes: 53 flagged. Average score 52.7 today and 75.5 with each home's plan; median potential 56\%.}
+\end{minipage}
+
+\section{Business impact, responsible AI and limitations}
+\begin{minipage}[t]{0.49\linewidth}\vspace{0pt}
+\paragraph{Business impact} The twin turns a vague intention into a costed plan the customer can act on and then track. The 53 flagged
+example homes alone could cut about 67.5 t CO$_2$e and 353 MWh a year with their plans. For Lloyds that means a qualified lead for a green
+further advance (cost and grant are already known), a measurable route to lower financed emissions, and a reason for customers to come back
+through points, levels and the leaderboard. Ranking packages by savings per pound keeps the advice honest about budgets: a \pounds380 controls
+upgrade can beat a \pounds24k full plan on payback, and the twin says so, including when a heat pump would raise bills at today's prices.
+\end{minipage}\hfill
+\begin{minipage}[t]{0.49\linewidth}\vspace{0pt}
+\paragraph{Responsible AI} Open data only, addresses dropped after linking, each user's data isolated in the API (it fails closed), and the
+AI never sees identifiers. Every figure is labelled an estimate, value is an association rather than a causal effect, and inputs, ranges
+and memory stay visible and editable, so a person is always in control.
+\paragraph{Limitations} The NEED energy model is weak for a single home because behaviour dominates, so it is only a labelled fallback.
+Heat-pump and solar effects are averages; bill prices (Ofgem cap, autumn 2025) and grants are configurable assumptions; relevance labels
+partly mirror RdSAP rules. Next we will hand-label AI answers for factual accuracy and add per-roof solar yield.
+\end{minipage}
+
+\vspace{3pt}
+{\scriptsize\color{mut} Reproducibility: \path{backend/training/} rebuilds every derived file from the raw downloads with fixed seeds. Metrics: \path{backend/reports/*.json}. Held-out predictions: \path{backend/reports/test_predictions_*.csv}. Tests: pytest, 106 passing. Code: \url{https://github.com/IIIT-ECell/megathon26-byte-masters}. Demo: \url{https://megathon26-byte-masters.vercel.app/}.}
+
+\end{document}

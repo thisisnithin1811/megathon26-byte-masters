@@ -1,0 +1,661 @@
+{
+  "$defs": {
+    "CompletedRetrofit": {
+      "properties": {
+        "retrofit": {
+          "title": "Retrofit",
+          "type": "string"
+        },
+        "completion_date": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Completion Date"
+        }
+      },
+      "required": [
+        "retrofit"
+      ],
+      "title": "CompletedRetrofit",
+      "type": "object"
+    },
+    "Constraints": {
+      "properties": {
+        "listed_building": {
+          "default": false,
+          "title": "Listed Building",
+          "type": "boolean"
+        },
+        "conservation_area": {
+          "default": false,
+          "title": "Conservation Area",
+          "type": "boolean"
+        },
+        "outdoor_space_for_heat_pump": {
+          "anyOf": [
+            {
+              "type": "boolean"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Outdoor Space For Heat Pump"
+        },
+        "roof_orientation": {
+          "default": "unknown",
+          "enum": [
+            "south",
+            "east_west",
+            "north",
+            "unknown"
+          ],
+          "title": "Roof Orientation",
+          "type": "string"
+        },
+        "budget_gbp": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Budget Gbp"
+        }
+      },
+      "title": "Constraints",
+      "type": "object"
+    },
+    "CurrentValue": {
+      "properties": {
+        "estimate_gbp": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Current value estimate used as the BASELINE (not a historical sale price)",
+          "title": "Estimate Gbp"
+        },
+        "valuation_date": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Valuation Date"
+        },
+        "source": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "e.g. 'hedonic model v0', 'HPI-indexed last sale'",
+          "title": "Source"
+        }
+      },
+      "title": "CurrentValue",
+      "type": "object"
+    },
+    "EnergyRating": {
+      "properties": {
+        "band": {
+          "anyOf": [
+            {
+              "enum": [
+                "A",
+                "B",
+                "C",
+                "D",
+                "E",
+                "F",
+                "G"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Recorded EPC band (A-G)",
+          "title": "Band"
+        },
+        "sap_score": {
+          "anyOf": [
+            {
+              "maximum": 120,
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Recorded SAP points, if known",
+          "title": "Sap Score"
+        },
+        "certificate_date": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "ISO date of the EPC",
+          "title": "Certificate Date"
+        }
+      },
+      "title": "EnergyRating",
+      "type": "object"
+    },
+    "Glazing": {
+      "properties": {
+        "type": {
+          "default": "unknown",
+          "enum": [
+            "single",
+            "secondary",
+            "partial_double",
+            "double",
+            "triple",
+            "unknown"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "glazed_proportion_pct": {
+          "anyOf": [
+            {
+              "maximum": 100,
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Share of windows with multiple glazing",
+          "title": "Glazed Proportion Pct"
+        }
+      },
+      "title": "Glazing",
+      "type": "object"
+    },
+    "Heating": {
+      "properties": {
+        "system": {
+          "anyOf": [
+            {
+              "enum": [
+                "heat_pump",
+                "condensing_gas_boiler",
+                "non_condensing_gas_boiler",
+                "electric_storage",
+                "direct_electric",
+                "oil_boiler",
+                "lpg_boiler",
+                "community",
+                "solid_fuel",
+                "other",
+                "none"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "System"
+        },
+        "fuel": {
+          "anyOf": [
+            {
+              "enum": [
+                "gas",
+                "electricity",
+                "oil",
+                "lpg",
+                "solid",
+                "biomass",
+                "community",
+                "none"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Fuel"
+        },
+        "boiler_age_years": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Boiler Age Years"
+        }
+      },
+      "title": "Heating",
+      "type": "object"
+    },
+    "Insulation": {
+      "properties": {
+        "roof_type": {
+          "default": "unknown",
+          "enum": [
+            "pitched",
+            "flat",
+            "dwelling_above",
+            "unknown"
+          ],
+          "title": "Roof Type",
+          "type": "string"
+        },
+        "loft_mm": {
+          "anyOf": [
+            {
+              "maximum": 600,
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Loft insulation depth in mm",
+          "title": "Loft Mm"
+        },
+        "wall_type": {
+          "default": "unknown",
+          "enum": [
+            "cavity_filled",
+            "cavity_unfilled",
+            "solid_insulated",
+            "solid_uninsulated",
+            "unknown"
+          ],
+          "title": "Wall Type",
+          "type": "string"
+        }
+      },
+      "title": "Insulation",
+      "type": "object"
+    },
+    "MonthlyUsage": {
+      "properties": {
+        "month": {
+          "description": "YYYY-MM",
+          "pattern": "^\\d{4}-\\d{2}$",
+          "title": "Month",
+          "type": "string"
+        },
+        "electricity_kwh": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Grid electricity imported",
+          "title": "Electricity Kwh"
+        },
+        "gas_kwh": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Gas Kwh"
+        }
+      },
+      "required": [
+        "month"
+      ],
+      "title": "MonthlyUsage",
+      "type": "object"
+    },
+    "PropertyInput": {
+      "description": "Everything the engines need about one home. All fields are available at prediction time.",
+      "properties": {
+        "property_id": {
+          "title": "Property Id",
+          "type": "string"
+        },
+        "customer_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Customer Id"
+        },
+        "property_type": {
+          "anyOf": [
+            {
+              "enum": [
+                "detached",
+                "semi_detached",
+                "terraced",
+                "flat",
+                "bungalow"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Property Type"
+        },
+        "year_built": {
+          "anyOf": [
+            {
+              "maximum": 2030,
+              "minimum": 1700,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Year Built"
+        },
+        "floor_area_m2": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Floor Area M2"
+        },
+        "bedrooms": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Bedrooms"
+        },
+        "region": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "ONS region name (e.g. 'North West') or code (e.g. 'E12000002')",
+          "title": "Region"
+        },
+        "postcode_district": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Outward code, e.g. 'LS8'. Used by the value model",
+          "title": "Postcode District"
+        },
+        "energy_rating": {
+          "$ref": "#/$defs/EnergyRating",
+          "default": {
+            "band": null,
+            "sap_score": null,
+            "certificate_date": null
+          }
+        },
+        "heating": {
+          "$ref": "#/$defs/Heating",
+          "default": {
+            "system": null,
+            "fuel": null,
+            "boiler_age_years": null
+          }
+        },
+        "insulation": {
+          "$ref": "#/$defs/Insulation",
+          "default": {
+            "roof_type": "unknown",
+            "loft_mm": null,
+            "wall_type": "unknown"
+          }
+        },
+        "glazing": {
+          "$ref": "#/$defs/Glazing",
+          "default": {
+            "type": "unknown",
+            "glazed_proportion_pct": null
+          }
+        },
+        "renewables": {
+          "$ref": "#/$defs/Renewables",
+          "default": {
+            "solar_pv_kwp": 0.0,
+            "solar_thermal": false,
+            "pv_self_consumed_kwh": null
+          }
+        },
+        "smart_controls": {
+          "default": "unknown",
+          "enum": [
+            "none",
+            "programmer",
+            "programmer_roomstat",
+            "programmer_roomstat_trvs",
+            "smart_thermostat",
+            "smart_zoned",
+            "unknown"
+          ],
+          "title": "Smart Controls",
+          "type": "string"
+        },
+        "current_value": {
+          "$ref": "#/$defs/CurrentValue",
+          "default": {
+            "estimate_gbp": null,
+            "valuation_date": null,
+            "source": null
+          }
+        },
+        "energy_usage": {
+          "items": {
+            "$ref": "#/$defs/MonthlyUsage"
+          },
+          "title": "Energy Usage",
+          "type": "array"
+        },
+        "constraints": {
+          "$ref": "#/$defs/Constraints",
+          "default": {
+            "listed_building": false,
+            "conservation_area": false,
+            "outdoor_space_for_heat_pump": null,
+            "roof_orientation": "unknown",
+            "budget_gbp": null
+          }
+        },
+        "completed_retrofits": {
+          "items": {
+            "$ref": "#/$defs/CompletedRetrofit"
+          },
+          "title": "Completed Retrofits",
+          "type": "array"
+        },
+        "data_label": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "e.g. 'synthetic demo record'",
+          "title": "Data Label"
+        }
+      },
+      "required": [
+        "property_id"
+      ],
+      "title": "PropertyInput",
+      "type": "object"
+    },
+    "Renewables": {
+      "properties": {
+        "solar_pv_kwp": {
+          "default": 0.0,
+          "minimum": 0,
+          "title": "Solar Pv Kwp",
+          "type": "number"
+        },
+        "solar_thermal": {
+          "default": false,
+          "title": "Solar Thermal",
+          "type": "boolean"
+        },
+        "pv_self_consumed_kwh": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Metered/estimated PV used on site per year",
+          "title": "Pv Self Consumed Kwh"
+        }
+      },
+      "title": "Renewables",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "property_id": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Use a stored property ...",
+      "title": "Property Id"
+    },
+    "property": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/PropertyInput"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "... or send the full property"
+    },
+    "retrofits": {
+      "description": "Retrofit ids for the proposed scenario",
+      "items": {
+        "type": "string"
+      },
+      "title": "Retrofits",
+      "type": "array"
+    },
+    "question": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "Customer's what-if question in plain words",
+      "title": "Question"
+    }
+  },
+  "required": [
+    "retrofits"
+  ],
+  "title": "WhatIfRequest",
+  "type": "object"
+}

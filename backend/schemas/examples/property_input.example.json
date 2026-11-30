@@ -1,0 +1,111 @@
+{
+  "property_id": "P10001",
+  "customer_id": "C10001",
+  "property_type": "semi_detached",
+  "year_built": 1954,
+  "floor_area_m2": 88.0,
+  "bedrooms": 3,
+  "region": "Yorkshire and The Humber",
+  "postcode_district": "LS8",
+  "energy_rating": {
+    "band": "E",
+    "sap_score": 47,
+    "certificate_date": "2024-03-12"
+  },
+  "heating": {
+    "system": "non_condensing_gas_boiler",
+    "fuel": "gas",
+    "boiler_age_years": 19
+  },
+  "insulation": {
+    "roof_type": "pitched",
+    "loft_mm": 50,
+    "wall_type": "solid_uninsulated"
+  },
+  "glazing": {
+    "type": "single",
+    "glazed_proportion_pct": 0.0
+  },
+  "renewables": {
+    "solar_pv_kwp": 0.0,
+    "solar_thermal": false,
+    "pv_self_consumed_kwh": null
+  },
+  "smart_controls": "programmer",
+  "current_value": {
+    "estimate_gbp": 350000.0,
+    "valuation_date": "2026-09-30",
+    "source": "placeholder baseline (synthetic)"
+  },
+  "energy_usage": [
+    {
+      "month": "2025-10",
+      "electricity_kwh": 413.7,
+      "gas_kwh": 1100.1
+    },
+    {
+      "month": "2025-11",
+      "electricity_kwh": 445.7,
+      "gas_kwh": 1925.2
+    },
+    {
+      "month": "2025-12",
+      "electricity_kwh": 565.1,
+      "gas_kwh": 2854.6
+    },
+    {
+      "month": "2026-01",
+      "electricity_kwh": 473.9,
+      "gas_kwh": 2451.9
+    },
+    {
+      "month": "2026-02",
+      "electricity_kwh": 404.8,
+      "gas_kwh": 2122.8
+    },
+    {
+      "month": "2026-03",
+      "electricity_kwh": 396.5,
+      "gas_kwh": 1898.5
+    },
+    {
+      "month": "2026-04",
+      "electricity_kwh": 365.8,
+      "gas_kwh": 1200.2
+    },
+    {
+      "month": "2026-05",
+      "electricity_kwh": 365.4,
+      "gas_kwh": 745.8
+    },
+    {
+      "month": "2026-06",
+      "electricity_kwh": 326.6,
+      "gas_kwh": 499.4
+    },
+    {
+      "month": "2026-07",
+      "electricity_kwh": 346.4,
+      "gas_kwh": 392.1
+    },
+    {
+      "month": "2026-08",
+      "electricity_kwh": 346.3,
+      "gas_kwh": 420.7
+    },
+    {
+      "month": "2026-09",
+      "electricity_kwh": 354.2,
+      "gas_kwh": 557.6
+    }
+  ],
+  "constraints": {
+    "listed_building": false,
+    "conservation_area": false,
+    "outdoor_space_for_heat_pump": true,
+    "roof_orientation": "south",
+    "budget_gbp": null
+  },
+  "completed_retrofits": [],
+  "data_label": "synthetic demo record"
+}

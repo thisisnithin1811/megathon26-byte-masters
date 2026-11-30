@@ -1,0 +1,25 @@
+{
+  "_doc": "Money assumptions used ONLY by the package optimiser (engines/optimise.py) to turn per-fuel kWh savings into bill savings and to net grants off installation costs. Installation costs themselves come from retrofit_catalogue.json (EPC indicative costs). Edit this file to update prices; every report states the values it used.",
+  "unit_rates_gbp_per_kwh": {
+    "electricity": 0.2635,
+    "gas": 0.0629
+  },
+  "unit_rates_source": "Ofgem energy price cap, 1 October to 31 December 2025, GB average unit rates for direct debit customers including VAT (electricity 26.35 p/kWh, gas 6.29 p/kWh). Standing charges are not counted: they stay the same unless the home leaves the gas grid, which we do not assume.",
+  "grants": [
+    {
+      "id": "boiler_upgrade_scheme",
+      "name": "Boiler Upgrade Scheme",
+      "retrofit": "heat_pump",
+      "amount_gbp": 7500,
+      "regions_excluded": ["Scotland", "Northern Ireland"],
+      "source": "UK Government Boiler Upgrade Scheme: £7,500 towards an air source heat pump for homes in England and Wales (Ofgem administers it). Eligibility (including a valid EPC) must be checked before relying on it."
+    }
+  ],
+  "suitability_factor": {"High": 1.0, "Medium": 0.85, "Low": 0.6},
+  "balanced_weights": {
+    "savings_per_pound": 0.30,
+    "energy_saved": 0.25,
+    "carbon_cut": 0.25,
+    "score_gain": 0.20
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "lightgbm_backend": "lightgbm",
+  "electricity": {
+    "model": {
+      "n": 6734,
+      "mae": 1565.570031610885,
+      "rmse": 2568.580748541218,
+      "r2": 0.07351165202925036,
+      "mape_pct": 54.07129466741931,
+      "mdape_pct": 38.09296498502032
+    },
+    "baseline": {
+      "n": 6734,
+      "mae": 1607.083457083457,
+      "rmse": 2676.443427545111,
+      "r2": -0.005934380255877336,
+      "mape_pct": 53.70144198790109,
+      "mdape_pct": 39.53488372093023
+    },
+    "baseline_name": "median by property type x floor-area band (train split)",
+    "reported_mae": 1565.570031610885
+  },
+  "gas": {
+    "model": {
+      "n": 5470,
+      "mae": 4109.9904786283505,
+      "rmse": 5776.289544196371,
+      "r2": 0.2831243348193806,
+      "mape_pct": 50.08076904467451,
+      "mdape_pct": 30.61765797945062
+    },
+    "baseline": {
+      "n": 5470,
+      "mae": 4360.767824497258,
+      "rmse": 6033.599175682544,
+      "r2": 0.21783416817557177,
+      "mape_pct": 55.9181707803163,
+      "mdape_pct": 32.55813953488372
+    },
+    "baseline_name": "median by property type x floor-area band (train split)",
+    "reported_mae": 4109.9904786283505
+  }
+}

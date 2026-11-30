@@ -1,0 +1,11 @@
+{
+  "_doc": "Multiply EPC-model space-heating reductions by k to match metered NEED evidence (performance gap). Loft and cavity: own NEED comparison. Others: mean of the two (assumption).",
+  "k": {
+    "loft_insulation": 0.8618630039170702,
+    "cavity_wall_insulation": 0.7870045165925783,
+    "solid_wall_insulation": 0.8244337602548242,
+    "double_glazing": 0.8244337602548242,
+    "smart_heating_controls": 0.8244337602548242
+  },
+  "k_mean_of_measured": 0.8244337602548242
+}
