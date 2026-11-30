@@ -1,5 +1,4 @@
 import { auth, currentUser } from "@clerk/nextjs/server";
-import { clerkEnabled, DEMO_USER_ID } from "@/lib/auth-config";
 
 // Backend-for-frontend: the browser only ever talks to this route. It resolves the signed-in Clerk
 // user on the server and forwards the request to the Python engine with that identity and the
@@ -26,7 +25,6 @@ function engineUrl(sub: string, search: string): URL {
 const ALLOWED = /^(health|properties|assess|whatif|portfolio|retrofits|methodology|metrics|me|db|chat)(\/|$)/;
 
 async function identity(): Promise<{ id: string | null; email?: string }> {
-  if (!clerkEnabled) return { id: DEMO_USER_ID };
   const { userId } = await auth();
   if (!userId) return { id: null };
   const user = await currentUser();

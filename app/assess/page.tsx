@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import { AssessFormLazy } from "@/components/app/assess-form-lazy";
 import { RequireAuth } from "@/components/app/require-auth";
-import { clerkEnabled } from "@/lib/auth-config";
 
 export const metadata: Metadata = { title: "Home details · Green Home Score" };
 
 export default function AssessPage() {
   return (
-    <RequireAuth enabled={clerkEnabled}>
+    <RequireAuth>
       <main id="main">
         <div className="page-head">
           <div>

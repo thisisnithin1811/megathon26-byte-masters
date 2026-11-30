@@ -7,7 +7,6 @@ import { Suspense, type ReactNode } from "react";
 import { AuthControls } from "@/components/app/auth-controls";
 import { ChatGate } from "@/components/app/chat-gate";
 import { NavLinks } from "@/components/app/nav-links";
-import { clerkEnabled } from "@/lib/auth-config";
 import "./globals.css";
 
 const display = Bricolage_Grotesque({
@@ -55,13 +54,13 @@ function Shell({ children }: { children: ReactNode }) {
         </Suspense>
         <div className="topbar-right">
           <Suspense fallback={<span className="skeleton" style={{ width: 120, height: 32 }} />}>
-            <AuthControls enabled={clerkEnabled} />
+            <AuthControls />
           </Suspense>
         </div>
       </header>
       {children}
       <Suspense fallback={null}>
-        <ChatGate clerkEnabled={clerkEnabled} />
+        <ChatGate />
       </Suspense>
       <footer className="foot">
         Model estimates, not guarantees or valuations. UK open data (EPC, NEED, HM Land Registry, DESNZ), Open Government Licence v3.0.
@@ -74,26 +73,22 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en-GB" className={`${display.variable} ${body.variable}`}>
       <body className="min-h-full flex flex-col">
-        {clerkEnabled ? (
-          <ClerkProvider
-            appearance={{
-              theme: shadcn,
-              // The shadcn theme reads --muted as a background and --input as the field fill, but in our
-              // design system --muted is grey TEXT and --input is a border colour. Point Clerk at surfaces.
-              variables: {
-                colorPrimary: "var(--spruce)",
-                colorMuted: "var(--muted-surface)",
-                colorInput: "var(--surface)",
-                colorInputForeground: "var(--ink)",
-                fontFamily: "var(--body)",
-              },
-            }}
-          >
-            <Shell>{children}</Shell>
-          </ClerkProvider>
-        ) : (
+        <ClerkProvider
+          appearance={{
+            theme: shadcn,
+            // The shadcn theme reads --muted as a background and --input as the field fill, but in our
+            // design system --muted is grey TEXT and --input is a border colour. Point Clerk at surfaces.
+            variables: {
+              colorPrimary: "var(--spruce)",
+              colorMuted: "var(--muted-surface)",
+              colorInput: "var(--surface)",
+              colorInputForeground: "var(--ink)",
+              fontFamily: "var(--body)",
+            },
+          }}
+        >
           <Shell>{children}</Shell>
-        )}
+        </ClerkProvider>
       </body>
     </html>
   );

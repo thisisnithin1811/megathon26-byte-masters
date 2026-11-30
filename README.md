@@ -23,7 +23,7 @@ npm ci
 copy .env.local.example .env.local
 npm run dev
 ```
-Open http://localhost:3000. Without Clerk keys the app runs in demo mode (one shared demo user).
+Open http://localhost:3000. Clerk keys are required; sign-in is mandatory.
 
 ## Environment variables
 | Variable | File | Get it from | Without it |
@@ -31,7 +31,7 @@ Open http://localhost:3000. Without Clerk keys the app runs in demo mode (one sh
 | `GEMINI_API_KEY` | `backend/.env` | https://aistudio.google.com/apikey | template explanations, keyword what-if parser, chat off |
 | `DATABASE_URL` | `backend/.env` | Neon console → Connect → pooled connection string | local JSON files |
 | `INTERNAL_API_KEY` | both files, same value | any random string | engine trusts identity headers from anyone (local only) |
-| `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`, `CLERK_SECRET_KEY` | `.env.local` | https://dashboard.clerk.com | demo mode |
+| `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`, `CLERK_SECRET_KEY` | `.env.local` | https://dashboard.clerk.com | required |
 | `VAPI_PRIVATE_KEY` | `backend/.env` | Vapi dashboard (private key) | no voice tools |
 | `NEXT_PUBLIC_VAPI_PUBLIC_KEY` | `.env.local` | Vapi dashboard (public key) | no microphone button |
 

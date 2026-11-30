@@ -2,14 +2,7 @@
 
 import { Show, SignInButton, SignUpButton, UserButton } from "@clerk/nextjs";
 
-export function AuthControls({ enabled }: { enabled: boolean }) {
-  if (!enabled) {
-    return (
-      <span className="demo-chip" title="Add the sign-in keys to .env.local to switch on accounts">
-        Demo mode<span className="demo-chip-more">, no sign-in</span>
-      </span>
-    );
-  }
+export function AuthControls() {
   return (
     <>
       <Show when="signed-out">
